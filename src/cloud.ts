@@ -17,9 +17,9 @@ export type FeedItem = { id: string; user_id: string; kind: 'workout' | 'record'
 export type Player = { user_id: string; team: number; accepted: boolean; points: number | null; place: number | null; confirmed_by: string[] };
 export type Duel = { id: string; crew_id: string; creator: string; kind: 'strength' | 'progress' | 'consistency' | 'reps'; ex: string | null; ex_name: string | null; starts: string; ends: string; stake: string | null; challenge: boolean; duel_players: Player[] };
 export type LiveRow = { user_id: string; since: string; ex: string | null; title: string | null; artist: string | null; app: string | null };
-type C = { session: Session | null; ready: boolean; busy: boolean; online: boolean; last?: number; crews: { id: string; name: string; code: string; owner: string }[]; members: { crew_id: string; user_id: string }[]; people: Record<string, Profile>; feed: FeedItem[]; duels: Duel[]; live: LiveRow[] };
-const EMPTY: Omit<C, 'ready'> = { session: null, busy: false, online: true, crews: [], members: [], people: {}, feed: [], duels: [], live: [] };
-let c: C = { ...EMPTY, ready: false }, sb: SupabaseClient | null = null, made = '';
+type C = { session: Session | null; google: boolean; ready: boolean; busy: boolean; online: boolean; last?: number; crews: { id: string; name: string; code: string; owner: string }[]; members: { crew_id: string; user_id: string }[]; people: Record<string, Profile>; feed: FeedItem[]; duels: Duel[]; live: LiveRow[] };
+const EMPTY: Omit<C, 'ready' | 'google'> = { session: null, busy: false, online: true, crews: [], members: [], people: {}, feed: [], duels: [], live: [] };
+let c: C = { ...EMPTY, google: false, ready: false }, sb: SupabaseClient | null = null, made = '';
 const subs = new Set<() => void>(); const set = (p: Partial<C>) => { c = { ...c, ...p }; subs.forEach(f => f()); };
 export const useCloud = () => useSyncExternalStore(f => { subs.add(f); return () => { subs.delete(f); }; }, () => c, () => c);
 export const getCloud = () => c;
@@ -38,10 +38,13 @@ export const hasServer = () => /^https:\/\/[^/]+/.test(server().url) && server()
 export const secretKey = (k: string) => { if (/^sb_secret_/.test(k)) return true; try { return JSON.parse(globalThis.atob(k.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))).role === 'service_role'; } catch { return false; } };
 let timer: ReturnType<typeof setTimeout> | undefined;
 export function initCloud() {
-  const s = server(), id = s.url + s.key; if (id === made && sb) return; made = id; sb?.auth.stopAutoRefresh(); sb = null; if (!hasServer()) return set({ ...EMPTY, ready: true });
+  const s = server(), id = s.url + s.key; if (id === made && sb) return; made = id; sb?.auth.stopAutoRefresh(); sb = null; if (!hasServer()) return set({ ...EMPTY, google: false, ready: true });
   sb = createClient(s.url, s.key, { auth: { storage: store, persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, flowType: 'pkce' } }); const mine = sb;
+  askGoogle();
   sb.auth.onAuthStateChange((_e, session) => { if (mine !== sb) return; const was = me(); set({ session, ready: true }); if (session && session.user.id !== was) setTimeout(() => { firstSync().catch(() => {}); }, 0); if (!session && was) set({ ...EMPTY }); });
 }
+/** Die Google-Taste erscheint erst, wenn Google auf dem Server eingeschaltet ist. */
+export function askGoogle() { const s = server(), id = made; fetch(s.url + '/auth/v1/settings', { headers: { apikey: s.key } }).then(r => r.json()).then(j => { if (id === made) set({ google: !!j?.external?.google }); }).catch(() => {}); }
 let started = false;
 export function startCloud() { initCloud(); if (started) return; started = true; setDirtyHook(() => { clearTimeout(timer); timer = setTimeout(() => sync().catch(() => {}), 4000); }); AppState.addEventListener('change', s => { if (s === 'active') { sb?.auth.startAutoRefresh(); sync().catch(() => {}); } else sb?.auth.stopAutoRefresh(); }); setInterval(() => { pulse().catch(() => {}); }, 60e3); }
 

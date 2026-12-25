@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "Gymro", "slug": "gymro", "scheme": "gymro", "version": "1.2.0", "orientation": "portrait",
+    "name": "Gymro", "slug": "gymro", "scheme": "gymro", "version": "1.3.0", "orientation": "portrait",
     "icon": "./assets/icon.png", "userInterfaceStyle": "automatic", "backgroundColor": "#161514",
     "android": {
-      "package": "app.gymro", "versionCode": 3, "allowBackup": false,
+      "package": "app.gymro", "versionCode": 4, "allowBackup": false,
       "adaptiveIcon": { "backgroundColor": "#FFD21F", "foregroundImage": "./assets/android-icon-foreground.png", "monochromeImage": "./assets/android-icon-monochrome.png" },
       "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW", "android.permission.READ_EXTERNAL_STORAGE", "android.permission.WRITE_EXTERNAL_STORAGE"]
     },

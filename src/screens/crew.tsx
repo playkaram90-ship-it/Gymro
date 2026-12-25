@@ -22,10 +22,11 @@ export const invite = (c: { name: string; code: string }) => shareMsg(t('inviteM
 
 export function Login() {
   const C = useC(), [open, setOpen] = useState(false), [em, setEm] = useState(''), [pw, setPw] = useState(''), [neu, setNeu] = useState(false), [busy, setBusy] = useState(''), go = async (k: string, f: () => Promise<unknown>, ok?: string) => { setBusy(k); if ((await run(f, ok)) && K.me()) setOpen(false); setBusy(''); };
+  const { google } = K.useCloud(); useEffect(() => { if (K.hasServer()) K.askGoogle(); }, []);
   if (!K.hasServer()) return <Empty title={t('noServer')} text={t('noServerText')}><Btn title={t('serverSet')} onPress={() => nav.push('server')} /></Empty>;
   return (
     <Empty title={t('signIn')} text={t('signInText')}>
-      <Btn kind="ink" size="l" busy={busy === 'g'} title={t('google')} onPress={() => go('g', K.google)} /><Btn title={t('withMail')} onPress={() => setOpen(true)} /><Tx v="s" mut>{t('signInPriv')}</Tx>
+      {google && <Btn kind="ink" size="l" busy={busy === 'g'} title={t('google')} onPress={() => go('g', K.google)} />}<Btn kind={google ? 'line' : 'go'} size={google ? 'm' : 'l'} title={t('withMail')} onPress={() => setOpen(true)} /><Tx v="s" mut>{t('signInPriv')}</Tx>
       <Sheet open={open} onClose={() => setOpen(false)} title={neu ? t('newAccount') : t('signIn')}><SheetBody><Field label={t('email')} value={em} onChangeText={setEm} autoCapitalize="none" keyboardType="email-address" autoComplete="email" /><Field label={t('password')} value={pw} onChangeText={setPw} secureTextEntry autoCapitalize="none" autoComplete={neu ? 'new-password' : 'current-password'} />{neu && <Tx v="s" mut>{t('pwHint')}</Tx>}<Btn kind="go" busy={busy === 'm'} disabled={!/.@.+\../.test(em) || pw.length < 8} title={neu ? t('createAccount') : t('signIn')} onPress={() => go('m', () => K.mail(em, pw, neu))} /><Btn kind="text" title={neu ? t('haveAccount') : t('newAccount')} onPress={() => setNeu(!neu)} />{!neu && <Btn kind="text" title={t('forgot')} disabled={!/.@.+\../.test(em)} onPress={() => go('r', () => K.resetPassword(em), t('mailSent'))} />}</SheetBody></Sheet>
     </Empty>
   );
