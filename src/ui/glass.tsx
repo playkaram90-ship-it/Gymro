@@ -12,8 +12,8 @@ const OLD = Platform.OS === 'android' && Number(Platform.Version) < 31;
 export function Glass({ r, style, children }: { r: number; style?: StyleProp<ViewStyle>; children: React.ReactNode }) {
   const C = useC(), fill = { position: 'absolute' as const, left: 0, right: 0, top: 0, bottom: 0, borderRadius: r };
   return (
-    <View style={[{ borderRadius: r }, style]}>
-      <View style={[fill, { shadowColor: '#000', shadowOpacity: 0.2, shadowRadius: 18, shadowOffset: { width: 0, height: 8 }, overflow: 'hidden' }]}>
+    <View style={[{ borderRadius: r, boxShadow: `0px 6px 22px rgba(0,0,0,${C.dark ? 0.5 : 0.2}), 0px 0px 1px rgba(0,0,0,${C.dark ? 0.6 : 0.35})` }, style]}>
+      <View style={[fill, { overflow: 'hidden' }]}>
         {!OLD && <GlassView radius={r} style={fill} />}
         <View style={[fill, { backgroundColor: C.dark ? `rgba(34,31,29,${OLD ? 0.96 : 0.62})` : `rgba(255,255,255,${OLD ? 0.97 : 0.62})` }]} />
         {/* Lichtkante: oben hell, unten kaum */}

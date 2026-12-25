@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ScrollView, Text, useWindowDimensions, View } from 'react-native';
 import Animated, { cancelAnimation, Easing, FadeIn, ReduceMotion, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -25,7 +25,7 @@ export function AutoScreen({ day: id }: { day?: string }) {
   const n = steps.filter(x => x.kind === 'work').length, min = Math.round(steps.reduce((a, x) => a + x.s, 0) / 60), own = items.some(x => s.tempo[x.ex]);
   const set = (ids: string[], w?: number, r?: number) => { const next = { ...s.tempo }; items.forEach((x, i) => { if (ids.includes(x.ex)) next[x.ex] = [w ?? times[i][0], r ?? times[i][1]]; }); setCfg({ tempo: next }); };
   const Two = ({ ids, w, r }: { ids: string[]; w: number; r: number }) => <View style={{ gap: 8, paddingBottom: 12 }}><Stepper label={t('autoWork')} value={short(w)} sub={t('autoWork')} onStep={d => set(ids, Math.max(5, Math.min(300, w + d * 5)))} /><Stepper label={t('tRest')} value={short(r)} sub={t('tRest')} onStep={d => set(ids, undefined, Math.max(0, Math.min(900, r + d * 15)))} /></View>;
-  const go = () => { if (!l) A.startWorkout(day); A.beginAuto(); buzz('big'); if (l && nav.has('live')) nav.pop(); else nav.replace('live'); };
+  const went = useRef(false), go = () => { if (went.current) return; went.current = true; if (!l) A.startWorkout(day); A.beginAuto(); buzz('big'); if (l && nav.has('live')) nav.pop(); else nav.replace('live'); };
   const Line = ({ k, title, sub, children }: { k: string; title: string; sub: string; children: React.ReactNode }) => <View style={{ borderBottomWidth: 1, borderColor: C.line }}><Tap label={title} scale={0.985} onPress={() => setOpen(open === k ? null : k)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 64, paddingVertical: 8 }}><View style={{ flex: 1 }}><Tx v="b">{title}</Tx><Tx v="s" mut>{sub}</Tx></View>{open === k ? <I.Up color={C.mut} size={20} /> : <I.Down color={C.mut} size={20} />}</Tap>{open === k && children}</View>;
   return (
     <View style={{ flex: 1 }}><Head title={t('autoTitle')} />
