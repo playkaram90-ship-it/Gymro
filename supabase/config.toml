@@ -1,0 +1,5 @@
+project_id = "gymro"
+
+[functions.coach]
+# Die Funktion prüft die Anmeldung selbst (auth.getUser).
+verify_jwt = false

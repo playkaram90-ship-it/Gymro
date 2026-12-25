@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Gymro", "slug": "gymro", "scheme": "gymro", "version": "1.0.0", "orientation": "portrait",
+    "icon": "./assets/icon.png", "userInterfaceStyle": "automatic", "backgroundColor": "#161514",
+    "android": {
+      "package": "app.gymro", "versionCode": 1, "allowBackup": false,
+      "adaptiveIcon": { "backgroundColor": "#FFD21F", "foregroundImage": "./assets/android-icon-foreground.png", "monochromeImage": "./assets/android-icon-monochrome.png" },
+      "blockedPermissions": ["android.permission.RECORD_AUDIO", "android.permission.SYSTEM_ALERT_WINDOW", "android.permission.READ_EXTERNAL_STORAGE", "android.permission.WRITE_EXTERNAL_STORAGE"]
+    },
+    "web": { "favicon": "./assets/favicon.png" },
+    "plugins": [
+      ["expo-font", { "fonts": ["./assets/fonts/Barlow_400Regular.ttf", "./assets/fonts/Barlow_500Medium.ttf", "./assets/fonts/Barlow_600SemiBold.ttf", "./assets/fonts/BarlowCondensed_600SemiBold.ttf", "./assets/fonts/BarlowCondensed_700Bold.ttf"] }],
+      ["expo-localization", { "supportsRTL": true, "supportedLocales": ["de", "en", "tr", "ar", "fr", "es"] }],
+      ["expo-build-properties", { "android": { "minSdkVersion": 26 } }],
+      ["expo-splash-screen", { "backgroundColor": "#FFD21F", "image": "./assets/splash-icon.png", "imageWidth": 180 }],
+      "expo-sqlite", "expo-secure-store", "expo-web-browser", "expo-sharing",
+      ["expo-image-picker", { "microphonePermission": false }]
+    ]
+  }
+}

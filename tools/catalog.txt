@@ -1,0 +1,199 @@
+# id|art|haupt|neben|lo-hi (s = Sekunden)|schritt|pause|de|en|tr|ar|fr|es
+pullup|belt|lats|biceps,upback|4-6|2.5|180|Weighted Pull-ups|Weighted Pull-ups|Ağırlıklı barfiks|عقلة بوزن إضافي|Tractions lestées|Dominadas lastradas
+dip|belt|chest,triceps|front|4-6|2.5|180|Weighted Dips|Weighted Dips|Ağırlıklı dips|متوازي بوزن إضافي|Dips lestés|Fondos lastrados
+bench|bar|chest|triceps,front|5-8|2.5|180|Bankdrücken|Bench Press|Bench press|ضغط الصدر بالبار|Développé couché|Press de banca
+ohp|db|front|side,triceps|6-10|2|150|Schulterdrücken Kurzhantel|Dumbbell Shoulder Press|Dumbbell omuz press|ضغط الكتف بالدمبل|Développé épaules haltères|Press de hombros con mancuernas
+row|stack|upback,lats|biceps,rear|6-10|5|120|Rudern eng (Maschine)|Close-Grip Machine Row|Dar tutuş makine row|تجديف ضيق على الجهاز|Rowing machine prise serrée|Remo en máquina agarre cerrado
+tbar|side|upback,lats|biceps,rear|6-10|2.5|120|T-Bar Row, pro Seite|T-Bar Row, per side|T-bar row, taraf başına|تجديف تي بار، لكل جهة|Rowing T-bar, par côté|Remo en T, por lado
+hspu|body|front|triceps,side|3-8|0|150|Handstand-Push-ups|Handstand Push-ups|Amuda şınavı|ضغط الوقوف على اليدين|Pompes en équilibre|Flexiones en pino
+hspudef|body|front|triceps,side|3-8|0|150|Handstand-Push-ups erhöht|Deficit Handstand Push-ups|Yükseltilmiş amuda şınavı|ضغط الوقوف على اليدين مرتفع|Pompes en équilibre surélevées|Flexiones en pino con déficit
+muscleup|body|lats|chest,triceps,biceps|3-5|0|150|Muscle-ups|Muscle-ups|Muscle-up|ماسل أب|Muscle-ups|Muscle-ups
+wmuscleup|belt|lats|chest,triceps,biceps|1-5|2.5|180|Weighted Muscle-ups|Weighted Muscle-ups|Ağırlıklı muscle-up|ماسل أب بوزن إضافي|Muscle-ups lestés|Muscle-ups lastrados
+ringmu|body|lats|chest,triceps|2-6|0|150|Muscle-ups an Ringen|Ring Muscle-ups|Halkada muscle-up|ماسل أب على الحلق|Muscle-ups aux anneaux|Muscle-ups en anillas
+widepull|belt|lats|upback,biceps|8-12|2.5|120|Weite Pull-ups|Wide-Grip Pull-ups|Geniş tutuş barfiks|عقلة واسعة|Tractions prise large|Dominadas agarre ancho
+pullbw|body|lats|biceps,upback|8-15|0|120|Klimmzüge ohne Gewicht|Bodyweight Pull-ups|Ağırlıksız barfiks|عقلة بوزن الجسم|Tractions au poids du corps|Dominadas sin peso
+chinup|belt|lats,biceps|upback|5-8|2.5|150|Chin-ups|Chin-ups|Ters tutuş barfiks|عقلة بقبضة معكوسة|Tractions supination|Dominadas supinas
+neutralpull|belt|lats|biceps,upback|5-8|2.5|150|Klimmzüge neutraler Griff|Neutral-Grip Pull-ups|Nötr tutuş barfiks|عقلة بقبضة محايدة|Tractions prise neutre|Dominadas agarre neutro
+archer|body|lats|biceps|3-8|0|120|Archer Pull-ups|Archer Pull-ups|Okçu barfiks|عقلة الرامي|Tractions archer|Dominadas arquero
+oap|body|lats|biceps|1-5|0|180|Einarmige Klimmzüge|One-Arm Pull-ups|Tek kol barfiks|عقلة بذراع واحدة|Tractions à un bras|Dominadas a un brazo
+explpull|body|lats|biceps|3-6|0|150|Explosive Klimmzüge|Explosive Pull-ups|Patlayıcı barfiks|عقلة انفجارية|Tractions explosives|Dominadas explosivas
+negpull|body|lats|biceps|3-6|0|120|Negative Klimmzüge|Negative Pull-ups|Negatif barfiks|عقلة سلبية|Tractions négatives|Dominadas negativas
+bandpull|body|lats|biceps|6-12|0|120|Klimmzüge mit Band|Band-Assisted Pull-ups|Bantlı barfiks|عقلة بمساعدة المطاط|Tractions avec élastique|Dominadas con banda
+scappull|body|upback|lats|8-12|0|60|Scapula Pull-ups|Scapular Pull-ups|Kürek kemiği barfiksi|عقلة لوح الكتف|Tractions scapulaires|Dominadas escapulares
+ausrow|body|upback|biceps,rear|8-15|0|90|Australian Pull-ups|Inverted Rows|Avustralya barfiksi|تجديف معكوس|Rowing inversé|Remo invertido
+ringrow|body|upback|biceps,rear|8-15|0|90|Rudern an Ringen|Ring Rows|Halkada row|تجديف بالحلق|Rowing aux anneaux|Remo en anillas
+deadhang|body|forearms|lats|20-60s|0|60|Hängen an der Stange|Dead Hang|Barda asılma|التعلق بالبار|Suspension à la barre|Colgarse de la barra
+dipbw|body|chest,triceps|front|10-20|0|120|Dips ohne Gewicht|Bodyweight Dips|Ağırlıksız dips|متوازي بوزن الجسم|Dips au poids du corps|Fondos sin peso
+ringdip|body|chest,triceps|front|6-12|0|120|Dips an Ringen|Ring Dips|Halkada dips|متوازي على الحلق|Dips aux anneaux|Fondos en anillas
+sbdip|body|chest,triceps|front|6-12|0|120|Dips an gerader Stange|Straight Bar Dips|Düz bar dips|متوازي على بار مستقيم|Dips à la barre droite|Fondos en barra recta
+benchdip|body|triceps|front|10-20|0|75|Bank-Dips|Bench Dips|Sehpa dips|ديبس على المقعد|Dips sur banc|Fondos en banco
+pushup|body|chest|triceps,front|10-25|0|60|Push-ups|Push-ups|Şınav|تمرين الضغط|Pompes|Flexiones
+wpushup|bar|chest|triceps,front|8-15|2.5|90|Push-ups mit Gewicht|Weighted Push-ups|Ağırlıklı şınav|ضغط بوزن إضافي|Pompes lestées|Flexiones lastradas
+diapush|body|triceps|chest|8-20|0|60|Diamant-Push-ups|Diamond Push-ups|Elmas şınav|ضغط الماسة|Pompes diamant|Flexiones diamante
+widepush|body|chest|front|10-20|0|60|Weite Push-ups|Wide Push-ups|Geniş şınav|ضغط واسع|Pompes larges|Flexiones abiertas
+incpush|body|chest|triceps|10-20|0|60|Push-ups erhöht (leichter)|Incline Push-ups|Eğimli şınav|ضغط مائل للأعلى|Pompes inclinées|Flexiones inclinadas
+decpush|body|chest,front|triceps|10-20|0|60|Push-ups Füße hoch|Decline Push-ups|Ayaklar yüksek şınav|ضغط والقدمان مرفوعتان|Pompes pieds surélevés|Flexiones declinadas
+archpush|body|chest|triceps|5-10|0|90|Archer Push-ups|Archer Push-ups|Okçu şınavı|ضغط الرامي|Pompes archer|Flexiones arquero
+oapush|body|chest|triceps,obliques|3-8|0|120|Einarmige Push-ups|One-Arm Push-ups|Tek kol şınav|ضغط بذراع واحدة|Pompes à un bras|Flexiones a un brazo
+ppush|body|front,chest|triceps|5-12|0|120|Pseudo-Planche-Push-ups|Pseudo Planche Push-ups|Psödo planche şınav|ضغط شبه البلانش|Pompes pseudo planche|Flexiones pseudo plancha
+pike|body|front|triceps|8-15|0|90|Pike-Push-ups|Pike Push-ups|Pike şınav|ضغط بايك|Pompes piquées|Flexiones pica
+ringpush|body|chest|triceps,front|8-15|0|90|Push-ups an Ringen|Ring Push-ups|Halkada şınav|ضغط على الحلق|Pompes aux anneaux|Flexiones en anillas
+clappush|body|chest|triceps|5-12|0|90|Klatsch-Push-ups|Clapping Push-ups|Alkışlı şınav|ضغط مع التصفيق|Pompes claquées|Flexiones con palmada
+handstand|body|front|side,abs|20-60s|0|90|Handstand|Handstand|Amuda|الوقوف على اليدين|Équilibre sur les mains|Pino
+wallhs|body|front|side,abs|30-60s|0|90|Handstand an der Wand|Wall Handstand|Duvarda amuda|الوقوف على اليدين على الحائط|Équilibre contre le mur|Pino en la pared
+hswalk|body|front|side,abs|10-40s|0|90|Handstand-Lauf|Handstand Walk|Amuda yürüyüşü|المشي على اليدين|Marche sur les mains|Caminar en pino
+press2hs|body|front|abs|1-5|0|150|Press zum Handstand|Press to Handstand|Amudaya press|الضغط إلى الوقوف على اليدين|Montée en force à l'équilibre|Press a pino
+lsit|body|abs|triceps,quads|15-30s|0|60|L-Sit|L-Sit|L-sit|وضعية L|L-sit|L-sit
+vsit|body|abs|triceps|5-15s|0|90|V-Sit|V-Sit|V-sit|وضعية V|V-sit|V-sit
+tuckplanche|body|front|chest,abs|8-20s|0|120|Tuck Planche|Tuck Planche|Toplu planche|بلانش مضموم|Planche groupée|Plancha agrupada
+advtuckpl|body|front|chest,abs|6-15s|0|150|Advanced Tuck Planche|Advanced Tuck Planche|İleri toplu planche|بلانش مضموم متقدم|Planche groupée avancée|Plancha agrupada avanzada
+stradpl|body|front|chest,abs|3-10s|0|180|Straddle Planche|Straddle Planche|Açık bacak planche|بلانش بساقين مفتوحتين|Planche écart|Plancha abierta
+planche|body|front|chest,abs|2-8s|0|180|Full Planche|Full Planche|Tam planche|بلانش كامل|Planche complète|Plancha completa
+planchelean|body|front|chest,abs|15-30s|0|90|Planche Lean|Planche Lean|Planche eğilme|ميل البلانش|Planche lean|Inclinación de plancha
+tuckfl|body|lats|abs|8-20s|0|120|Tuck Front Lever|Tuck Front Lever|Toplu front lever|فرونت ليفر مضموم|Front lever groupé|Front lever agrupado
+advtuckfl|body|lats|abs|6-15s|0|150|Advanced Tuck Front Lever|Advanced Tuck Front Lever|İleri toplu front lever|فرونت ليفر مضموم متقدم|Front lever groupé avancé|Front lever agrupado avanzado
+frontlever|body|lats|abs,upback|3-10s|0|180|Front Lever|Front Lever|Front lever|فرونت ليفر|Front lever|Front lever
+flrow|body|lats|upback,abs|3-8|0|150|Front-Lever-Rudern|Front Lever Rows|Front lever row|تجديف فرونت ليفر|Rowing front lever|Remo en front lever
+flraise|body|lats|abs|3-8|0|150|Front-Lever-Raises|Front Lever Raises|Front lever kaldırış|رفع فرونت ليفر|Relevés front lever|Elevaciones front lever
+backlever|body|lats|chest,biceps|5-15s|0|150|Back Lever|Back Lever|Back lever|باك ليفر|Back lever|Back lever
+skincat|body|lats|abs,front|3-8|0|90|Skin the Cat|Skin the Cat|Skin the cat|دوران الحلق|Skin the cat|Skin the cat
+humanflag|body|obliques|lats,front|3-10s|0|150|Human Flag|Human Flag|İnsan bayrağı|العلم البشري|Drapeau humain|Bandera humana
+dragonflag|body|abs|lats|4-8|0|90|Dragon Flags|Dragon Flags|Dragon flag|علم التنين|Dragon flags|Dragon flags
+ironcross|body|chest,lats|front|3-8s|0|180|Kreuzhang|Iron Cross|Demir haç|الصليب الحديدي|Croix de fer|Cristo
+rto|body|triceps|front|15-40s|0|90|Ring-Stütz|Ring Support Hold|Halka destek duruşu|الثبات على الحلق|Appui aux anneaux|Apoyo en anillas
+incbench|bar|chest,front|triceps|6-10|2.5|150|Schrägbankdrücken|Incline Bench Press|Eğimli bench press|ضغط الصدر المائل بالبار|Développé incliné|Press inclinado
+incline|db|chest|front,triceps|8-12|2|120|Schrägbankdrücken Kurzhantel|Incline Dumbbell Press|Eğimli dumbbell press|ضغط مائل بالدمبل|Développé incliné haltères|Press inclinado con mancuernas
+decbench|bar|chest|triceps|6-10|2.5|150|Negativ-Bankdrücken|Decline Bench Press|Aşağı eğimli bench press|ضغط الصدر المنحدر|Développé décliné|Press declinado
+dbbench|db|chest|triceps,front|6-12|2|120|Bankdrücken Kurzhantel|Dumbbell Bench Press|Dumbbell bench press|ضغط الصدر بالدمبل|Développé couché haltères|Press de banca con mancuernas
+cgbench|bar|triceps|chest,front|6-10|2.5|150|Enges Bankdrücken|Close-Grip Bench Press|Dar tutuş bench press|ضغط ضيق بالبار|Développé couché prise serrée|Press de banca cerrado
+floorpress|bar|chest,triceps|front|5-8|2.5|150|Floor Press|Floor Press|Yerde press|ضغط من الأرض|Développé au sol|Press en el suelo
+smithbench|bar|chest|triceps,front|6-12|2.5|120|Bankdrücken Multipresse|Smith Machine Bench Press|Smith bench press|ضغط الصدر على سميث|Développé couché Smith|Press de banca en Smith
+smithinc|bar|chest,front|triceps|6-12|2.5|120|Schrägbank Multipresse|Smith Incline Press|Smith eğimli press|ضغط مائل على سميث|Développé incliné Smith|Press inclinado en Smith
+chestpress|stack|chest|triceps,front|8-12|5|120|Brustpresse|Chest Press Machine|Göğüs press makinesi|جهاز ضغط الصدر|Presse pectoraux|Press de pecho en máquina
+incpress|stack|chest,front|triceps|8-12|5|120|Schräge Brustpresse|Incline Chest Press Machine|Eğimli göğüs press makinesi|جهاز ضغط الصدر المائل|Presse inclinée|Press inclinado en máquina
+butterfly|stack|chest||12-15|5|75|Butterfly|Pec Deck|Pec deck|جهاز الفراشة|Pec deck|Contractora de pecho
+dbfly|db|chest|front|10-15|1|75|Fliegende Kurzhantel|Dumbbell Fly|Dumbbell fly|تفتيح بالدمبل|Écarté haltères|Aperturas con mancuernas
+incfly|db|chest|front|10-15|1|75|Fliegende Schrägbank|Incline Dumbbell Fly|Eğimli dumbbell fly|تفتيح مائل بالدمبل|Écarté incliné|Aperturas inclinadas
+cablefly|stack|chest|front|12-15|2.5|75|Kabelzug Brust|Cable Fly|Kablo fly|تفتيح بالكيبل|Écarté à la poulie|Cruce de poleas
+lowfly|stack|chest|front|12-15|2.5|75|Kabelzug von unten|Low-to-High Cable Fly|Alttan kablo fly|تفتيح بالكيبل من الأسفل|Écarté poulie basse|Cruce de polea baja
+pullover|db|chest,lats|triceps|10-15|2|90|Überzüge Kurzhantel|Dumbbell Pullover|Dumbbell pullover|بول أوفر بالدمبل|Pull-over haltère|Pullover con mancuerna
+bbrow|bar|upback,lats|biceps,rear,lowback|6-10|2.5|150|Langhantelrudern|Barbell Row|Barbell row|تجديف بالبار|Rowing barre|Remo con barra
+pendlay|bar|upback,lats|biceps,lowback|5-8|2.5|150|Pendlay-Rudern|Pendlay Row|Pendlay row|تجديف بندلاي|Rowing Pendlay|Remo Pendlay
+dbrow|db|lats,upback|biceps,rear|8-12|2|90|Kurzhantelrudern einarmig|One-Arm Dumbbell Row|Tek kol dumbbell row|تجديف بالدمبل بذراع واحدة|Rowing haltère un bras|Remo con mancuerna a un brazo
+csrow|db|upback|biceps,rear|8-12|2|90|Rudern auf Schrägbank|Chest-Supported Row|Göğüs destekli row|تجديف مع سند الصدر|Rowing buste appuyé|Remo con apoyo de pecho
+cablerow|stack|upback,lats|biceps,rear|10-12|5|90|Rudern am Kabel|Seated Cable Row|Kablo row|تجديف بالكيبل جالسًا|Tirage horizontal poulie|Remo sentado en polea
+widerow|stack|upback|rear,biceps|8-12|5|90|Rudern weit (Maschine)|Wide-Grip Machine Row|Geniş makine row|تجديف واسع على الجهاز|Rowing machine prise large|Remo en máquina agarre ancho
+hsrow|side|upback,lats|biceps|6-10|2.5|120|Rudern Hammer Strength, pro Seite|Plate-Loaded Row, per side|Plakalı row, taraf başına|تجديف بالأقراص، لكل جهة|Rowing convergent, par côté|Remo con discos, por lado
+latpull|stack|lats|biceps,upback|8-12|5|90|Latzug|Lat Pulldown|Lat pulldown|سحب علوي|Tirage vertical|Jalón al pecho
+latclose|stack|lats|biceps|8-12|5|90|Latzug eng|Close-Grip Lat Pulldown|Dar tutuş lat pulldown|سحب علوي ضيق|Tirage vertical serré|Jalón agarre cerrado
+latone|stack|lats|biceps|10-12|2.5|75|Latzug einarmig|Single-Arm Lat Pulldown|Tek kol lat pulldown|سحب علوي بذراع واحدة|Tirage vertical un bras|Jalón a un brazo
+straightpd|stack|lats|triceps|12-15|2.5|75|Latdrücken gestreckt|Straight-Arm Pulldown|Düz kol pulldown|سحب بذراعين مستقيمتين|Pull-over à la poulie|Jalón con brazos rectos
+assistpull|stack|lats|biceps|8-12|5|90|Klimmzugmaschine (Hilfe)|Assisted Pull-up Machine|Destekli barfiks makinesi|جهاز العقلة المساعد|Tractions assistées machine|Dominadas asistidas en máquina
+deadlift|bar|hams,glutes,lowback|quads,traps,forearms|3-6|5|180|Kreuzheben|Deadlift|Deadlift|الرفعة المميتة|Soulevé de terre|Peso muerto
+sumodl|bar|glutes,adduct|quads,hams,lowback|3-6|5|180|Sumo-Kreuzheben|Sumo Deadlift|Sumo deadlift|رفعة السومو|Soulevé de terre sumo|Peso muerto sumo
+trapdl|bar|quads,glutes|hams,lowback,traps|4-8|5|180|Kreuzheben Trap-Bar|Trap Bar Deadlift|Trap bar deadlift|رفعة مميتة ببار تراب|Soulevé trap bar|Peso muerto con barra hexagonal
+rackpull|bar|lowback,traps|glutes,upback|4-8|5|180|Rack Pulls|Rack Pulls|Rack pull|سحب من الرف|Rack pulls|Rack pulls
+backext|bar|lowback|glutes,hams|10-15|2.5|75|Rückenstrecker|Back Extension|Sırt ekstansiyonu|تمديد الظهر|Extensions lombaires|Extensión lumbar
+goodmorn|bar|hams,lowback|glutes|8-12|2.5|120|Good Mornings|Good Mornings|Good morning|جود مورنينج|Good morning|Buenos días
+shrug|db|traps|forearms|10-15|2|75|Shrugs|Dumbbell Shrugs|Dumbbell shrug|رفع الأكتاف بالدمبل|Haussements d'épaules|Encogimientos
+bbshrug|bar|traps|forearms|8-12|5|90|Shrugs Langhantel|Barbell Shrugs|Barbell shrug|رفع الأكتاف بالبار|Haussements à la barre|Encogimientos con barra
+bbohp|bar|front|side,triceps|5-8|2.5|150|Schulterdrücken Langhantel|Overhead Press|Overhead press|ضغط الكتف بالبار|Développé militaire|Press militar
+pushpress|bar|front|triceps,quads|3-6|2.5|150|Push Press|Push Press|Push press|بوش بريس|Push press|Push press
+arnold|db|front|side,triceps|8-12|2|120|Arnold Press|Arnold Press|Arnold press|ضغط أرنولد|Développé Arnold|Press Arnold
+shpress|stack|front|side,triceps|8-12|5|120|Schulterpresse|Shoulder Press Machine|Omuz press makinesi|جهاز ضغط الكتف|Presse épaules|Press de hombros en máquina
+smithohp|bar|front|side,triceps|6-12|2.5|120|Schulterdrücken Multipresse|Smith Shoulder Press|Smith omuz press|ضغط الكتف على سميث|Développé épaules Smith|Press de hombros en Smith
+landmine|bar|front|chest,triceps|8-12|2.5|90|Landmine Press|Landmine Press|Landmine press|ضغط لاندماين|Landmine press|Press landmine
+lateral|stack|side|traps|12-20|2.5|75|Seitheben am Kabel|Cable Lateral Raise|Kablo yana açış|رفرفة جانبية بالكيبل|Élévations latérales poulie|Elevaciones laterales en polea
+dblateral|db|side|traps|12-20|1|75|Seitheben Kurzhantel|Dumbbell Lateral Raise|Dumbbell yana açış|رفرفة جانبية بالدمبل|Élévations latérales haltères|Elevaciones laterales
+mlateral|stack|side||12-20|2.5|75|Seitheben Maschine|Lateral Raise Machine|Yana açış makinesi|جهاز الرفرفة الجانبية|Élévations latérales machine|Elevaciones laterales en máquina
+frontraise|db|front||10-15|1|75|Frontheben|Front Raise|Öne kaldırış|رفرفة أمامية|Élévations frontales|Elevaciones frontales
+upright|bar|side,traps|biceps|10-15|2.5|75|Aufrechtes Rudern|Upright Row|Dik row|تجديف عمودي|Rowing menton|Remo al mentón
+revfly|stack|rear|upback|12-20|5|75|Reverse Butterfly|Reverse Pec Deck|Ters pec deck|فراشة عكسية|Pec deck inversé|Contractora inversa
+dbrevfly|db|rear|upback|12-20|1|75|Reverse Flys Kurzhantel|Dumbbell Reverse Fly|Dumbbell ters fly|تفتيح عكسي بالدمبل|Oiseau haltères|Pájaros con mancuernas
+cablerear|stack|rear|upback|12-20|2.5|75|Reverse Flys Kabel|Cable Rear Delt Fly|Kablo arka omuz fly|تفتيح عكسي بالكيبل|Oiseau à la poulie|Pájaros en polea
+facepull|stack|rear|upback,side|15-20|2.5|60|Face Pulls|Face Pulls|Face pull|سحب إلى الوجه|Face pulls|Face pulls
+extrot|stack|rear||12-20|1|60|Außenrotation Kabel|Cable External Rotation|Kablo dış rotasyon|دوران خارجي بالكيبل|Rotation externe poulie|Rotación externa en polea
+curl|bar|biceps|forearms|8-12|2.5|75|SZ-Curls|EZ-Bar Curl|Z-bar curl|ثني العضد ببار متعرج|Curl barre EZ|Curl con barra Z
+bbcurl|bar|biceps|forearms|8-12|2.5|75|Langhantel-Curls|Barbell Curl|Barbell curl|ثني العضد بالبار|Curl barre|Curl con barra
+dbcurl|db|biceps|forearms|8-12|1|75|Kurzhantel-Curls|Dumbbell Curl|Dumbbell curl|ثني العضد بالدمبل|Curl haltères|Curl con mancuernas
+inccurl|db|biceps||10-12|1|75|Schrägbank-Curls|Incline Dumbbell Curl|Eğimli dumbbell curl|ثني مائل بالدمبل|Curl incliné|Curl inclinado
+hammer|db|biceps,forearms||10-12|1|60|Hammer Curls|Hammer Curl|Hammer curl|ثني المطرقة|Curl marteau|Curl martillo
+preacher|bar|biceps||8-12|2.5|75|Scott-Curls|Preacher Curl|Scott curl|ثني على مقعد سكوت|Curl au pupitre|Curl predicador
+mcurl|stack|biceps||10-15|2.5|75|Bizepsmaschine|Biceps Curl Machine|Biceps makinesi|جهاز البايسبس|Curl machine|Curl en máquina
+cablecurl|stack|biceps|forearms|10-15|2.5|60|Curls am Kabel|Cable Curl|Kablo curl|ثني بالكيبل|Curl à la poulie|Curl en polea
+bayesian|stack|biceps||10-15|2.5|60|Bayesian Curls|Bayesian Curl|Bayesian curl|ثني بايزيان|Curl bayésien|Curl bayesiano
+conccurl|db|biceps||10-15|1|60|Konzentrations-Curls|Concentration Curl|Konsantrasyon curl|ثني التركيز|Curl concentré|Curl concentrado
+revcurl|bar|forearms|biceps|10-15|2.5|60|Reverse Curls|Reverse Curl|Ters curl|ثني عكسي|Curl inversé|Curl inverso
+wristcurl|bar|forearms||12-20|2.5|60|Unterarm-Curls|Wrist Curl|Bilek curl|ثني الرسغ|Curl poignets|Curl de muñeca
+wrollup|bar|forearms||3-6|1|75|Wrist Roller|Wrist Roller|Bilek rulosu|لف الرسغ|Rouleau à poignets|Rodillo de muñeca
+farmers|db|forearms,traps|abs|20-60s|2|90|Farmer's Walk|Farmer's Walk|Çiftçi yürüyüşü|مشي المزارع|Marche du fermier|Paseo del granjero
+triceps|stack|triceps||10-15|2.5|60|Trizepsdrücken|Triceps Pushdown|Triceps pushdown|ضغط الترايسبس للأسفل|Extension triceps poulie|Extensión de tríceps
+rope|stack|triceps||10-15|2.5|60|Trizepsdrücken Seil|Rope Pushdown|Halat pushdown|ضغط الترايسبس بالحبل|Extension triceps corde|Extensión con cuerda
+ohtri|stack|triceps||10-15|2.5|75|Trizepsdrücken über Kopf|Overhead Cable Extension|Baş üstü kablo ekstansiyon|تمديد الترايسبس فوق الرأس|Extension triceps nuque|Extensión sobre la cabeza
+skull|bar|triceps||8-12|2.5|90|Skull Crushers|Skull Crushers|Skull crusher|سكل كراشر|Barre au front|Press francés
+dbohtri|db|triceps||10-15|2|75|Trizepsstrecken Kurzhantel|Dumbbell Overhead Extension|Dumbbell baş üstü ekstansiyon|تمديد فوق الرأس بالدمبل|Extension nuque haltère|Extensión con mancuerna
+kickback|db|triceps||12-15|1|60|Trizeps-Kickbacks|Triceps Kickback|Triceps kickback|كيك باك|Kickback triceps|Patada de tríceps
+dipmach|stack|triceps,chest|front|8-12|5|90|Dip-Maschine|Dip Machine|Dips makinesi|جهاز المتوازي|Machine à dips|Máquina de fondos
+bwtri|body|triceps|chest|6-12|0|90|Trizepsstrecken Körpergewicht|Bodyweight Triceps Extension|Vücut ağırlığı triceps|تمديد الترايسبس بوزن الجسم|Extension triceps poids du corps|Extensión de tríceps corporal
+abs|body|abs||10-20|0|60|Bauch|Abs|Karın|البطن|Abdos|Abdominales
+crunch|body|abs||15-25|0|45|Crunches|Crunches|Crunch|تمرين الكرنش|Crunchs|Crunches
+situp|body|abs||12-25|0|60|Sit-ups|Sit-ups|Mekik|تمرين الجلوس|Relevés de buste|Sit-ups
+cablecr|stack|abs||10-15|2.5|75|Cable Crunch|Cable Crunch|Kablo crunch|كرنش بالكيبل|Crunch à la poulie|Crunch en polea
+mcrunch|stack|abs||10-15|5|60|Bauchmaschine|Ab Crunch Machine|Karın makinesi|جهاز البطن|Machine à abdos|Máquina de abdominales
+hanglr|body|abs|forearms|10-15|0|60|Hängendes Beinheben|Hanging Leg Raise|Asılı bacak kaldırma|رفع الساقين معلقًا|Relevés de jambes suspendu|Elevación de piernas colgado
+t2b|body|abs|lats|6-12|0|75|Beinheben bis zur Stange|Toes to Bar|Ayakları bara değdirme|القدمان إلى البار|Pieds à la barre|Pies a la barra
+sideraise|body|obliques|abs|8-12|0|60|Beinheben im Hang zur Seite|Hanging Oblique Raise|Asılı yan bacak kaldırma|رفع جانبي معلقًا|Relevés obliques suspendu|Elevación oblicua colgado
+hangknee|body|abs||10-20|0|60|Knieheben im Hang|Hanging Knee Raise|Asılı diz kaldırma|رفع الركبتين معلقًا|Relevés de genoux suspendu|Elevación de rodillas colgado
+lyinglr|body|abs||12-20|0|60|Beinheben liegend|Lying Leg Raise|Yatarak bacak kaldırma|رفع الساقين مستلقيًا|Relevés de jambes au sol|Elevación de piernas tumbado
+windsh|body|obliques|abs,lats|5-12|0|90|Scheibenwischer|Windshield Wipers|Cam sileceği|ماسحات الزجاج|Essuie-glaces|Limpiaparabrisas
+plank|body|abs|obliques|30-90s|0|60|Planke|Plank|Plank|بلانك|Planche ventrale|Plancha abdominal
+sideplank|body|obliques|abs|20-60s|0|45|Seitliche Planke|Side Plank|Yan plank|بلانك جانبي|Gainage latéral|Plancha lateral
+hollow|body|abs||20-60s|0|60|Hollow Hold|Hollow Hold|Hollow hold|الثبات المجوف|Hollow hold|Hollow hold
+abwheel|body|abs|lats|8-15|0|75|Ab Wheel|Ab Wheel Rollout|Karın tekerleği|عجلة البطن|Roulette abdominale|Rueda abdominal
+russian|body|obliques|abs|15-30|0|45|Russian Twists|Russian Twists|Rus dönüşü|اللف الروسي|Russian twists|Giros rusos
+pallof|stack|obliques|abs|10-15|2.5|60|Pallof Press|Pallof Press|Pallof press|ضغط بالوف|Pallof press|Press Pallof
+woodchop|stack|obliques|abs|10-15|2.5|60|Holzhacker am Kabel|Cable Woodchop|Kablo oduncu|قطع الخشب بالكيبل|Bûcheron à la poulie|Leñador en polea
+mclimb|body|abs|quads|20-45s|0|45|Bergsteiger|Mountain Climbers|Dağ tırmanışı|متسلق الجبال|Mountain climbers|Escaladores
+bicycle|body|abs,obliques||15-30|0|45|Fahrrad-Crunches|Bicycle Crunches|Bisiklet crunch|كرنش الدراجة|Crunch vélo|Crunch bicicleta
+squat|bar|quads,glutes|hams,lowback|5-8|2.5|180|Kniebeuge|Back Squat|Squat|سكوات بالبار|Squat|Sentadilla
+frontsq|bar|quads|glutes,abs|5-8|2.5|180|Frontkniebeuge|Front Squat|Front squat|سكوات أمامي|Squat avant|Sentadilla frontal
+goblet|db|quads,glutes|abs|8-15|2|90|Goblet Squat|Goblet Squat|Goblet squat|سكوات الكأس|Goblet squat|Sentadilla goblet
+hacksq|side|quads|glutes|8-12|2.5|120|Hackenschmidt, pro Seite|Hack Squat, per side|Hack squat, taraf başına|هاك سكوات، لكل جهة|Hack squat, par côté|Hack squat, por lado
+smithsq|bar|quads,glutes|hams|6-12|2.5|120|Kniebeuge Multipresse|Smith Machine Squat|Smith squat|سكوات على سميث|Squat Smith|Sentadilla en Smith
+bwsquat|body|quads,glutes||15-30|0|60|Kniebeuge ohne Gewicht|Bodyweight Squat|Ağırlıksız squat|سكوات بوزن الجسم|Squat au poids du corps|Sentadilla sin peso
+pistol|body|quads,glutes|abs|3-10|0|90|Pistol Squats|Pistol Squats|Tek bacak squat|سكوات بساق واحدة|Pistol squats|Sentadilla pistol
+jumpsq|body|quads,glutes|calves|8-15|0|75|Sprung-Kniebeugen|Jump Squats|Zıplamalı squat|سكوات مع القفز|Squats sautés|Sentadillas con salto
+bulgarian|db|quads,glutes|hams|8-12|2|90|Bulgarische Kniebeuge|Bulgarian Split Squat|Bulgar split squat|سكوات بلغاري|Fente bulgare|Sentadilla búlgara
+lunge|db|quads,glutes|hams|10-12|2|90|Ausfallschritte|Dumbbell Lunges|Dumbbell lunge|طعنات بالدمبل|Fentes haltères|Zancadas con mancuernas
+walklunge|db|quads,glutes|hams|10-20|2|90|Ausfallschritte gehend|Walking Lunges|Yürüyen lunge|طعنات مع المشي|Fentes marchées|Zancadas caminando
+stepup|db|quads,glutes||8-12|2|75|Step-ups|Step-ups|Basamak çıkma|الصعود على الصندوق|Montées sur banc|Subidas al cajón
+legpress|stack|quads,glutes|hams|10-15|5|120|Beinpresse|Leg Press|Leg press|جهاز ضغط الساقين|Presse à cuisses|Prensa de piernas
+legext|stack|quads||10-15|5|75|Beinstrecker|Leg Extension|Leg extension|جهاز تمديد الساق|Leg extension|Extensión de cuádriceps
+legcurl|stack|hams|calves|10-15|5|75|Beinbeuger|Leg Curl|Leg curl|جهاز ثني الساق|Leg curl|Curl femoral
+seatcurl|stack|hams||10-15|5|75|Beinbeuger sitzend|Seated Leg Curl|Oturarak leg curl|ثني الساق جالسًا|Leg curl assis|Curl femoral sentado
+rdl|bar|hams,glutes|lowback|8-10|2.5|150|Rumänisches Kreuzheben|Romanian Deadlift|Romen deadlift|الرفعة الرومانية|Soulevé de terre roumain|Peso muerto rumano
+dbrdl|db|hams,glutes|lowback|8-12|2|120|Rumänisches Kreuzheben Kurzhantel|Dumbbell Romanian Deadlift|Dumbbell Romen deadlift|الرفعة الرومانية بالدمبل|Soulevé roumain haltères|Peso muerto rumano con mancuernas
+nordic|body|hams||3-8|0|120|Nordic Curls|Nordic Curls|Nordic curl|ثني نورديك|Nordic curls|Curl nórdico
+hipthrust|bar|glutes|hams|8-12|5|120|Hip Thrust|Hip Thrust|Hip thrust|هيب ثرست|Hip thrust|Hip thrust
+glutebr|body|glutes|hams|12-20|0|60|Glute Bridge|Glute Bridge|Kalça köprüsü|جسر الأرداف|Pont fessier|Puente de glúteos
+glutekick|stack|glutes|hams|10-15|2.5|60|Kickbacks am Kabel|Cable Kickback|Kablo kickback|كيك باك للأرداف بالكيبل|Kickback fessier poulie|Patada de glúteo en polea
+abduct|stack|glutes||12-20|5|60|Abduktoren|Hip Abduction Machine|Abduktör makinesi|جهاز إبعاد الورك|Abducteurs machine|Abductores en máquina
+adductm|stack|adduct||12-20|5|60|Adduktoren|Hip Adduction Machine|Addüktör makinesi|جهاز تقريب الورك|Adducteurs machine|Aductores en máquina
+calf|stack|calves||10-15|5|60|Wadenheben|Calf Raise Machine|Baldır makinesi|جهاز رفع السمانة|Mollets machine|Gemelos en máquina
+seatcalf|stack|calves||12-20|5|60|Wadenheben sitzend|Seated Calf Raise|Oturarak baldır|رفع السمانة جالسًا|Mollets assis|Gemelos sentado
+bwcalf|body|calves||15-30|0|45|Wadenheben ohne Gewicht|Bodyweight Calf Raise|Ağırlıksız baldır|رفع السمانة بوزن الجسم|Mollets au poids du corps|Gemelos sin peso
+boxjump|body|quads,glutes|calves|5-10|0|90|Box Jumps|Box Jumps|Kutu sıçraması|القفز على الصندوق|Sauts sur caisse|Saltos al cajón
+wallsit|body|quads||30-90s|0|60|Wandsitz|Wall Sit|Duvar oturuşu|الجلوس على الحائط|Chaise au mur|Sentadilla en pared
+kbswing|db|glutes,hams|lowback,abs|12-20|4|75|Kettlebell Swings|Kettlebell Swings|Kettlebell swing|أرجحة الكيتل بيل|Swings kettlebell|Swings con kettlebell
+tgu|db|abs,front|glutes|1-5|4|90|Turkish Get-up|Turkish Get-up|Türk kalkışı|النهوض التركي|Relevé turc|Levantada turca
+clean|bar|quads,glutes|traps,hams|1-5|2.5|180|Umsetzen|Power Clean|Power clean|باور كلين|Épaulé|Cargada
+cleanjerk|bar|quads,glutes|front,traps|1-3|2.5|180|Umsetzen und Stoßen|Clean and Jerk|Silkme|النتر|Épaulé-jeté|Dos tiempos
+snatch|bar|quads,glutes|traps,front|1-3|2.5|180|Reißen|Snatch|Koparma|الخطف|Arraché|Arrancada
+thruster|bar|quads,front|glutes,triceps|6-12|2.5|120|Thrusters|Thrusters|Thruster|ثرستر|Thrusters|Thrusters
+burpee|body|quads,chest|abs|8-20|0|60|Burpees|Burpees|Burpee|بيربي|Burpees|Burpees
+battlerope|body|front|abs,forearms|20-45s|0|60|Battle Ropes|Battle Ropes|Battle rope|حبال القتال|Cordes ondulatoires|Cuerdas de batalla
+ropejump|body|calves||30-120s|0|60|Seilspringen|Jump Rope|İp atlama|نط الحبل|Corde à sauter|Saltar la cuerda
+rower|body|upback,quads|hams|60-600s|0|60|Rudergerät|Rowing Machine|Kürek makinesi|جهاز التجديف|Rameur|Máquina de remo
+run|body|quads,calves|hams|300-1800s|0|60|Laufen|Running|Koşu|الجري|Course|Correr
+bike|body|quads|calves|300-1800s|0|60|Fahrrad|Cycling|Bisiklet|الدراجة|Vélo|Bicicleta
+neckcurl|bar|neck||12-20|1.25|60|Nackenbeugen|Neck Curl|Boyun curl|ثني الرقبة|Flexion du cou|Flexión de cuello

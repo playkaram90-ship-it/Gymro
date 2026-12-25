@@ -1,0 +1,160 @@
+muscles|Muskeln|Muscles|Kaslar|العضلات|Muscles|Músculos
+body|Körper|Body|Vücut|الجسم|Corps|Cuerpo
+bodyData|Körperwerte|Body data|Vücut ölçüleri|قياسات الجسم|Mesures|Medidas
+bodyweight|Körpergewicht|Body weight|Vücut ağırlığı|وزن الجسم|Poids de corps|Peso corporal
+onlyYou|Das siehst nur du.|Only you can see this.|Bunu sadece sen görürsün.|هذا لا يراه غيرك.|Toi seul vois ça.|Solo tú ves esto.
+waist|Bauchumfang|Waist|Bel çevresi|محيط الخصر|Tour de taille|Cintura
+chestM|Brustumfang|Chest|Göğüs çevresi|محيط الصدر|Tour de poitrine|Pecho
+arm|Armumfang|Arm|Kol çevresi|محيط الذراع|Tour de bras|Brazo
+leg|Beinumfang|Leg|Bacak çevresi|محيط الفخذ|Tour de cuisse|Pierna
+fat|Körperfett|Body fat|Vücut yağı|نسبة الدهون|Masse grasse|Grasa corporal
+photos|Fotos|Photos|Fotoğraflar|الصور|Photos|Fotos
+photosText|Bleiben nur auf diesem Handy.|They stay on this phone only.|Sadece bu telefonda kalır.|تبقى على هذا الهاتف فقط.|Elles restent sur ce téléphone.|Se quedan solo en este móvil.
+camera|Kamera|Camera|Kamera|الكاميرا|Appareil photo|Cámara
+gallery|Galerie|Gallery|Galeri|المعرض|Galerie|Galería
+deletePhoto|Foto löschen?|Delete photo?|Fotoğraf silinsin mi?|حذف الصورة؟|Supprimer la photo ?|¿Eliminar foto?
+noPermission|Dafür fehlt die Erlaubnis im Handy.|The phone hasn't allowed this.|Bunun için telefon izni yok.|لا يوجد إذن لهذا في الهاتف.|Le téléphone ne l'autorise pas.|Falta el permiso del móvil.
+noData|Noch keine Trainings|No workouts yet|Henüz antrenman yok|لا توجد تمارين بعد|Aucune séance|Aún no hay entrenos
+noDataText|Nach dem ersten Training siehst du hier deine Kurven.|After your first workout you'll see your charts here.|İlk antrenmandan sonra grafiklerin burada olur.|بعد أول تمرين سترى منحنياتك هنا.|Après ta première séance, tes courbes seront ici.|Tras tu primer entreno verás aquí tus curvas.
+nothingHere|Hier ist noch nichts.|Nothing here yet.|Burada henüz bir şey yok.|لا شيء هنا بعد.|Rien ici pour l'instant.|Aún no hay nada.
+showAll|Alle zeigen|Show all|Tümünü göster|عرض الكل|Tout afficher|Ver todo
+table|Tabelle|Table|Tablo|الجدول|Tableau|Tabla
+wall|Scheibenwand|Plate wall|Plaka duvarı|جدار الأقراص|Mur de disques|Pared de discos
+wallText|{a} von {b} Scheiben. Jedes Training hängt eine auf.|{a} of {b} plates. Every workout hangs one.|{a}/{b} plaka. Her antrenman bir tane asar.|{a} من {b} قرصًا. كل تمرين يعلق قرصًا.|{a} disques sur {b}. Chaque séance en accroche un.|{a} de {b} discos. Cada entreno cuelga uno.
+yearBack|Dein Jahr|Your year|Senin yılın|عامك|Ton année|Tu año
+yearNote|Gerechnet aus deinen gespeicherten Sätzen.|Calculated from your saved sets.|Kayıtlı setlerinden hesaplandı.|محسوب من مجموعاتك المحفوظة.|Calculé avec tes séries enregistrées.|Calculado con tus series guardadas.
+moved|bewegt|moved|kaldırıldı|تم رفعها|soulevées|movidas
+topMonth|stärkster Monat|top month|en iyi ay|أفضل شهر|meilleur mois|mejor mes
+stall|steht still|stalled|duraksadı|متوقف|stagne|estancado
+stallTip|Seit drei Trainings kein Fortschritt. Eine leichte Woche oder eine ähnliche Übung kann helfen.|No progress for three workouts. A light week or a similar exercise can help.|Üç antrenmandır ilerleme yok. Hafif bir hafta ya da benzer bir hareket yardımcı olabilir.|لا تقدم منذ ثلاثة تمارين. قد يساعد أسبوع خفيف أو تمرين مشابه.|Pas de progrès depuis trois séances. Une semaine légère ou un exercice proche peut aider.|Tres entrenos sin avanzar. Una semana ligera o un ejercicio parecido puede ayudar.
+sets7|Sätze in 7 Tagen|Sets in 7 days|7 günde set|مجموعات في 7 أيام|Séries en 7 jours|Series en 7 días
+last7|Letzte 7 Tage|Last 7 days|Son 7 gün|آخر 7 أيام|7 derniers jours|Últimos 7 días
+lastTrained|zuletzt trainiert|last trained|son çalışma|آخر تمرين|dernier entraînement|último entreno
+tapMuscle|Tippe auf einen Muskel.|Tap a muscle.|Bir kasa dokun.|اضغط على عضلة.|Touche un muscle.|Toca un músculo.
+perMuscle|Sätze pro Muskel|Sets per muscle|Kas başına set|مجموعات لكل عضلة|Séries par muscle|Series por músculo
+front|Vorn|Front|Ön|أمام|Face|Frente
+backSide|Hinten|Back|Arka|خلف|Dos|Detrás
+favorite|Favorit|Favorite|Favori|المفضلة|Favori|Favorito
+favorites|Favoriten|Favorites|Favoriler|المفضلة|Favoris|Favoritos
+best|Bestwert|Best|En iyi|الأفضل|Record|Mejor
+bests|Bestwerte|Bests|En iyiler|الأفضل|Records|Mejores
+maxEst|Maximum (geschätzt)|Max (estimated)|Maksimum (tahmini)|الحد الأقصى (تقديري)|Max (estimé)|Máximo (estimado)
+maxRough|Maximum (grob geschätzt)|Max (rough estimate)|Maksimum (kaba tahmin)|الحد الأقصى (تقدير تقريبي)|Max (estimation large)|Máximo (estimación vaga)
+estimated|Max. geschätzt|Est. max|Tahmini maks.|أقصى تقديري|Max estimé|Máx. estimado
+volume|Menge|Volume|Hacim|الحجم|Volume|Volumen
+volumeKg|Menge|Volume|Hacim|الحجم|Volume|Volumen
+startVal|Startwert|Start value|Başlangıç|قيمة البداية|Départ|Inicio
+deleteEx|Übung löschen|Delete exercise|Hareketi sil|حذف التمرين|Supprimer l'exercice|Eliminar ejercicio
+deleteExText|Gespeicherte Sätze bleiben erhalten.|Saved sets are kept.|Kayıtlı setler kalır.|تبقى المجموعات المحفوظة.|Les séries enregistrées sont gardées.|Las series guardadas se conservan.
+date|Datum|Date|Tarih|التاريخ|Date|Fecha
+type|Art|Type|Tür|النوع|Type|Tipo
+name|Name|Name|İsim|الاسم|Nom|Nombre
+note|Notiz|Note|Not|ملاحظة|Note|Nota
+noteHint|Wie lief es?|How did it go?|Nasıl geçti?|كيف كان؟|Comment ça s'est passé ?|¿Qué tal fue?
+d7|7 Tage|7 days|7 gün|7 أيام|7 jours|7 días
+d30|30 Tage|30 days|30 gün|30 يومًا|30 jours|30 días
+d90|90 Tage|90 days|90 gün|90 يومًا|90 jours|90 días
+allTime|Gesamt|All time|Tüm zamanlar|الكل|Total|Total
+thisWeek|Woche|This week|Bu hafta|الأسبوع|Semaine|Semana
+allSets|Alle Sätze|All sets|Tüm setler|كل المجموعات|Toutes les séries|Todas las series
+planWeek|Woche {a} von {b}|Week {a} of {b}|Hafta {a}/{b}|الأسبوع {a} من {b}|Semaine {a} sur {b}|Semana {a} de {b}
+planFrom|Start: {d}|Starts: {d}|Başlangıç: {d}|البداية: {d}|Début : {d}|Inicio: {d}
+lightWeek|Leichte Woche|Light week|Hafif hafta|أسبوع خفيف|Semaine légère|Semana ligera
+testWeek|Testwoche|Test week|Test haftası|أسبوع الاختبار|Semaine de test|Semana de prueba
+deloadWk|Woche mit weniger Gewicht|week with less weight|daha az ağırlıklı hafta|أسبوع بوزن أقل|semaine avec moins de poids|semana con menos peso
+testWk|Woche für neue Bestwerte|week for new bests|yeni rekorlar için hafta|أسبوع للأرقام الجديدة|semaine pour les records|semana para nuevos récords
+weeks|Wochen|Weeks|Hafta|أسابيع|Semaines|Semanas
+days|Tage|Days|Günler|الأيام|Jours|Días
+nDays|{n} Tage|{n} days|{n} gün|{n} أيام|{n} jours|{n} días
+dayN|Tag {n}|Day {n}|Gün {n}|اليوم {n}|Jour {n}|Día {n}
+emptyDay|Noch keine Übungen|No exercises yet|Henüz hareket yok|لا توجد تمارين بعد|Aucun exercice|Aún sin ejercicios
+emptyDayText|Füg unten Übungen dazu.|Add exercises below.|Aşağıdan hareket ekle.|أضف تمارين من الأسفل.|Ajoute des exercices ci-dessous.|Añade ejercicios abajo.
+sharePlan|Plan an Freunde schicken|Send plan to friends|Planı arkadaşlara gönder|إرسال الخطة للأصدقاء|Envoyer le programme à des amis|Enviar plan a amigos
+otherPlan|Anderer Plan|Another plan|Başka plan|خطة أخرى|Autre programme|Otro plan
+myPlans|Weitere Pläne|Other plans|Diğer planlar|خطط أخرى|Autres programmes|Otros planes
+myPlan|Mein Plan|My plan|Planım|خطتي|Mon programme|Mi plan
+emptyPlan|Leeren Plan anlegen|Create empty plan|Boş plan oluştur|إنشاء خطة فارغة|Créer un programme vide|Crear plan vacío
+planSet|Plan ist aktiv|Plan is active|Plan etkin|الخطة مفعّلة|Programme activé|Plan activo
+restartPlan|Neu ab dieser Woche starten|Restart from this week|Bu haftadan yeniden başlat|البدء من هذا الأسبوع|Recommencer cette semaine|Reiniciar esta semana
+deletePlan|Plan löschen?|Delete plan?|Plan silinsin mi?|حذف الخطة؟|Supprimer le programme ?|¿Eliminar plan?
+copyDay|Tag kopieren|Copy day|Günü kopyala|نسخ اليوم|Copier le jour|Copiar día
+deleteDay|Tag löschen|Delete day|Günü sil|حذف اليوم|Supprimer le jour|Eliminar día
+from|Von|From|Başlangıç|من|De|Desde
+to|Bis|To|Bitiş|إلى|À|Hasta
+repsFrom|Wdh. mindestens|reps at least|en az tekrar|أقل تكرارات|rép. minimum|reps mínimo
+repsTo|Wdh. höchstens|reps at most|en çok tekrar|أكثر تكرارات|rép. maximum|reps máximo
+secFrom|Sek. mindestens|sec. at least|en az sn|أقل ثوانٍ|sec. minimum|seg mínimo
+secTo|Sek. höchstens|sec. at most|en çok sn|أكثر ثوانٍ|sec. maximum|seg máximo
+tplText|Nimm einen Plan und ändere ihn, wie du willst. Die Gewichte findet die App mit dir im ersten Training.|Take a plan and change it as you like. You set the weights in your first workout.|Bir plan al, istediğin gibi değiştir. Ağırlıkları ilk antrenmanda belirlersin.|اختر خطة وعدّلها كما تشاء. تحدد الأوزان في أول تمرين.|Prends un programme et change-le comme tu veux. Tu règles les poids à la première séance.|Toma un plan y cámbialo a tu gusto. Pones los pesos en el primer entreno.
+tpl_wide|Breites Kreuz|Wide back|Geniş sırt|ظهر عريض|Dos large|Espalda ancha
+tpl_wide_t|Klimmzüge, Dips und Gewichte. Für breiten Rücken und Schultern.|Pull-ups, dips and weights. For a wide back and shoulders.|Barfiks, dips ve ağırlık. Geniş sırt ve omuz için.|عقلة ومتوازي وأوزان. لظهر وأكتاف عريضة.|Tractions, dips et poids. Pour un dos et des épaules larges.|Dominadas, fondos y pesas. Para espalda y hombros anchos.
+tpl_cali|Calisthenics|Calisthenics|Kalistenik|كاليسثنكس|Callisthénie|Calistenia
+tpl_cali_t|Nur Körpergewicht: Front Lever, Handstand, Pistol Squats.|Body weight only: front lever, handstand, pistol squats.|Sadece vücut ağırlığı: front lever, amuda kalkma, pistol squat.|وزن الجسم فقط: فرونت ليفر، وقوف على اليدين، سكوات برجل واحدة.|Poids du corps : front lever, équilibre, pistol squat.|Solo peso corporal: front lever, pino, pistol squat.
+tpl_ppl|Drücken, Ziehen, Beine|Push, pull, legs|İtiş, çekiş, bacak|دفع، سحب، أرجل|Pousser, tirer, jambes|Empuje, tirón, piernas
+tpl_ppl_t|Der Klassiker im Gym, drei- bis sechsmal pro Woche.|The gym classic, three to six times a week.|Salonun klasiği, haftada üç ila altı kez.|الكلاسيكي في النادي، من ثلاث إلى ست مرات أسبوعيًا.|Le classique de la salle, trois à six fois par semaine.|El clásico del gym, de tres a seis veces por semana.
+tpl_full|Ganzkörper für den Start|Full body for beginners|Başlangıç için tüm vücut|الجسم كامل للمبتدئين|Corps entier pour débuter|Cuerpo completo para empezar
+tpl_full_t|Zwei Tage im Wechsel, einfache Übungen.|Two alternating days, simple exercises.|Dönüşümlü iki gün, basit hareketler.|يومان بالتناوب، تمارين بسيطة.|Deux jours en alternance, exercices simples.|Dos días alternos, ejercicios sencillos.
+d_upA|Oberkörper schwer|Upper body heavy|Üst vücut ağır|الجزء العلوي ثقيل|Haut du corps lourd|Tren superior pesado
+d_upB|Oberkörper breit|Upper body wide|Üst vücut geniş|الجزء العلوي عريض|Haut du corps large|Tren superior ancho
+d_legs|Beine|Legs|Bacak|الأرجل|Jambes|Piernas
+d_shoulder|Schultern und Arme|Shoulders and arms|Omuz ve kol|الأكتاف والذراعان|Épaules et bras|Hombros y brazos
+d_push|Drücken|Push|İtiş|دفع|Pousser|Empuje
+d_pull|Ziehen|Pull|Çekiş|سحب|Tirer|Tirón
+d_fullA|Ganzkörper A|Full body A|Tüm vücut A|الجسم كامل أ|Corps entier A|Cuerpo completo A
+d_fullB|Ganzkörper B|Full body B|Tüm vücut B|الجسم كامل ب|Corps entier B|Cuerpo completo B
+swapFor|Statt {x}|Instead of {x}|{x} yerine|بدلًا من {x}|À la place de {x}|En vez de {x}
+newEx|Eigene Übung|Own exercise|Kendi hareketin|تمرين خاص|Exercice perso|Ejercicio propio
+makeOwn|Nicht gefunden? Leg sie selbst an.|Not found? Create it yourself.|Bulamadın mı? Kendin ekle.|لم تجده؟ أنشئه بنفسك.|Pas trouvé ? Crée-le toi-même.|¿No aparece? Créalo tú.
+gym|Gym|Gym|Salon|النادي|Salle|Gym
+stretch|Dehnen|Stretching|Esneme|إطالة|Étirements|Estirar
+addN|{n} dazu|Add {n}|{n} ekle|إضافة {n}|Ajouter {n}|Añadir {n}
+nameMuscle|Name und Hauptmuskel fehlen noch.|Name and main muscle are missing.|İsim ve ana kas eksik.|الاسم والعضلة الرئيسية مطلوبان.|Il manque le nom et le muscle principal.|Faltan nombre y músculo principal.
+isHold|Halten statt Wiederholungen|Hold instead of reps|Tekrar yerine tutma|ثبات بدل التكرارات|Maintien au lieu de répétitions|Aguantar en vez de reps
+isHoldText|Zählt Sekunden, zum Beispiel Planche.|Counts seconds, for example planche.|Saniye sayar, örneğin planche.|يحسب الثواني، مثل البلانش.|Compte les secondes, par exemple planche.|Cuenta segundos, por ejemplo plancha.
+kind|Womit?|With what?|Neyle?|بماذا؟|Avec quoi ?|¿Con qué?
+a_bar|Langhantel|Barbell|Halter|بار|Barre|Barra
+a_db|Kurzhantel|Dumbbell|Dambıl|دمبل|Haltère|Mancuerna
+a_stack|Gerät oder Kabel|Machine or cable|Makine veya kablo|جهاز أو كابل|Machine ou câble|Máquina o polea
+a_side|Scheiben pro Seite|Plates per side|Taraf başına plaka|أقراص لكل جانب|Disques par côté|Discos por lado
+a_belt|Zusatzgewicht|Added weight|Ek ağırlık|وزن إضافي|Lest|Lastre
+a_body|Körpergewicht|Body weight|Vücut ağırlığı|وزن الجسم|Poids du corps|Peso corporal
+stepKg|Kleinster Schritt in kg|Smallest step in kg|En küçük adım (kg)|أصغر زيادة بالكيلو|Plus petit pas en kg|Salto mínimo en kg
+mainM|Hauptmuskeln|Main muscles|Ana kaslar|العضلات الرئيسية|Muscles principaux|Músculos principales
+secM|Hilfsmuskeln|Helper muscles|Yardımcı kaslar|العضلات المساعدة|Muscles secondaires|Músculos secundarios
+pauses|Auszeiten|Breaks|Aralar|فترات التوقف|Pauses|Pausas
+pausesText|Krank oder im Urlaub? Trag es ein, dann bleibt deine Serie.|Ill or on holiday? Enter it and your streak stays.|Hasta mısın, tatilde misin? Yaz, serin bozulmasın.|مريض أو في إجازة؟ سجّل ذلك لتبقى سلسلتك.|Malade ou en vacances ? Note-le et ta série reste.|¿Enfermo o de vacaciones? Anótalo y tu racha sigue.
+ill|Krank|Ill|Hasta|مرض|Malade|Enfermo
+holiday|Urlaub|Holiday|Tatil|إجازة|Vacances|Vacaciones
+restD|Erholung|Recovery|Dinlenme|استشفاء|Récupération|Descanso
+hurt|Schmerzen|Pain|Ağrı|ألم|Douleur|Dolor
+hurtText|Bei Schmerzen: Pause machen und zum Arzt oder Physio gehen.|If something hurts: rest and see a doctor or physio.|Ağrın varsa: ara ver, doktora veya fizyoterapiste git.|عند الألم: توقف وراجع طبيبًا أو معالجًا فيزيائيًا.|En cas de douleur : repos et médecin ou kiné.|Si duele: para y ve al médico o fisio.
+wellDone|Training gespeichert|Workout saved|Antrenman kaydedildi|تم حفظ التمرين|Séance enregistrée|Entreno guardado
+duration|Dauer|Duration|Süre|المدة|Durée|Duración
+avgRest|Pause im Schnitt|Average rest|Ortalama dinlenme|متوسط الراحة|Repos moyen|Descanso medio
+deleteWorkout|Training löschen?|Delete workout?|Antrenman silinsin mi?|حذف التمرين؟|Supprimer la séance ?|¿Eliminar entreno?
+deleteWorkoutText|Alle Sätze darin werden gelöscht.|All its sets will be deleted.|İçindeki tüm setler silinir.|ستُحذف كل مجموعاته.|Toutes ses séries seront supprimées.|Se borrarán todas sus series.
+onlyFocus|Nur Muskeln bekannt: {l}. Sätze fehlen.|Only muscles known: {l}. No sets saved.|Sadece kaslar belli: {l}. Set yok.|العضلات فقط معروفة: {l}. لا مجموعات.|Seuls les muscles sont connus : {l}. Pas de séries.|Solo se conocen los músculos: {l}. Sin series.
+recordCard|Rekordkarte|Record card|Rekor kartı|بطاقة الرقم القياسي|Carte record|Tarjeta de récord
+typeWorkout|Per Text eintragen|Enter by text|Yazarak ekle|إدخال بالنص|Saisir par texte|Escribir entreno
+typeText|Schreib oder diktiere mit dem Mikrofon deiner Tastatur. Vor dem Speichern siehst du alles noch einmal.|Type or dictate with your keyboard's microphone. You check everything before saving.|Yaz ya da klavyendeki mikrofonla söyle. Kaydetmeden önce her şeyi görürsün.|اكتب أو أملِ بميكروفون لوحة المفاتيح. ستراجع كل شيء قبل الحفظ.|Écris ou dicte avec le micro du clavier. Tu vérifies tout avant d'enregistrer.|Escribe o dicta con el micro del teclado. Lo revisas todo antes de guardar.
+typeEx|Bankdrücken 80 Kilo 8 8 7, Klimmzüge 3 mal 10|Bench press 80 kg 8 8 7, pull-ups 3 times 10|Bench press 80 kilo 8 8 7, barfiks 3 kere 10|بنش برس 80 كيلو 8 8 7|Développé couché 80 kilos 8 8 7, tractions 3 fois 10|Press banca 80 kilos 8 8 7, dominadas 3 por 10
+understand|Auslesen|Read it|Oku|قراءة|Analyser|Leer
+understandAi|Mit KI auslesen|Read with AI|Yapay zekâ ile oku|قراءة بالذكاء الاصطناعي|Analyser avec l'IA|Leer con IA
+notUnderstood|Darin habe ich keine Übung gefunden.|No exercise found in that.|İçinde hareket bulamadım.|لم أجد أي تمرين.|Aucun exercice trouvé.|No encontré ningún ejercicio.
+checkThis|Stimmt das so?|Is this right?|Doğru mu?|هل هذا صحيح؟|C'est correct ?|¿Es correcto?
+whichEx|Welche Übung ist „{x}“?|Which exercise is “{x}”?|“{x}” hangi hareket?|أي تمرين هو «{x}»؟|Quel exercice est « {x} » ?|¿Qué ejercicio es «{x}»?
+repsPer|Wiederholungen je Satz|Reps per set|Set başına tekrar|التكرارات لكل مجموعة|Répétitions par série|Repeticiones por serie
+secPer|Sekunden je Satz|Seconds per set|Set başına saniye|الثواني لكل مجموعة|Secondes par série|Segundos por serie
+tabataText|8 Runden, 20 Sekunden Vollgas, 10 Sekunden Pause.|8 rounds, 20 seconds all out, 10 seconds rest.|8 tur, 20 saniye tam gaz, 10 saniye dinlenme.|8 جولات، 20 ثانية بأقصى جهد، 10 ثوانٍ راحة.|8 tours, 20 secondes à fond, 10 secondes de repos.|8 rondas, 20 segundos a tope, 10 de descanso.
+emomText|Jede Minute ein Satz. Der Rest der Minute ist Pause.|One set every minute. The rest of the minute is your break.|Her dakika bir set. Kalan süre dinlenme.|مجموعة كل دقيقة. باقي الدقيقة راحة.|Une série par minute. Le reste de la minute est du repos.|Una serie cada minuto. El resto es descanso.
+customText|Stell Arbeit, Pause und Runden selbst ein.|Set work, rest and rounds yourself.|Çalışma, dinlenme ve turu kendin ayarla.|اضبط التمرين والراحة والجولات بنفسك.|Règle effort, repos et tours toi-même.|Ajusta trabajo, descanso y rondas.
+rounds|Runden|Rounds|Tur|الجولات|Tours|Rondas
+minutes|Minuten|Minutes|Dakika|دقائق|Minutes|Minutos
+total|insgesamt|in total|toplam|الإجمالي|au total|en total
+calendar|Kalender|Calendar|Takvim|التقويم|Calendrier|Calendario
+duels|Duelle|Duels|Düellolar|التحديات|Duels|Duelos
+findEx|Übung suchen|Find exercise|Hareket bul|ابحث عن تمرين|Trouver un exercice|Buscar ejercicio
+favEx|Lieblingsübung|Favorite exercise|Favori hareket|التمرين المفضل|Exercice préféré|Ejercicio favorito
+keepGoing|Weitermachen|Keep going|Devam et|تابع|Continuer|Seguir
+lastEx|Letzte Übung|Last exercise|Son hareket|آخر تمرين|Dernier exercice|Último ejercicio
+newBest|Neue Bestzeit|New best time|Yeni en iyi süre|أفضل وقت جديد|Nouveau meilleur temps|Nuevo mejor tiempo

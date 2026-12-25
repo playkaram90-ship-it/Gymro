@@ -1,0 +1,176 @@
+today|Heute|Today|Bugün|اليوم|Aujourd'hui|Hoy
+yesterday|gestern|yesterday|dün|أمس|hier|ayer
+daysAgo|vor {n} Tagen|{n} days ago|{n} gün önce|قبل {n} أيام|il y a {n} jours|hace {n} días
+todayS|heute|today|bugün|اليوم|auj.|hoy
+progress|Fortschritt|Progress|Gelişim|التقدم|Progrès|Progreso
+crew|Crew|Crew|Ekip|الفريق|Équipe|Equipo
+duel|Duell|Duel|Düello|تحدٍّ|Duel|Duelo
+plan|Plan|Plan|Plan|الخطة|Plan|Plan
+g_back|Rücken|Back|Sırt|الظهر|Dos|Espalda
+g_chest|Brust|Chest|Göğüs|الصدر|Pectoraux|Pecho
+g_shoulders|Schultern|Shoulders|Omuz|الأكتاف|Épaules|Hombros
+g_biceps|Bizeps|Biceps|Biceps|البايسبس|Biceps|Bíceps
+g_triceps|Trizeps|Triceps|Triceps|الترايسبس|Triceps|Tríceps
+g_core|Rumpf|Core|Karın|الجذع|Tronc|Core
+g_legs|Beine|Legs|Bacak|الأرجل|Jambes|Piernas
+m_chest|Brust|Chest|Göğüs|الصدر|Pectoraux|Pecho
+m_lats|Latissimus|Lats|Kanat|العضلة الظهرية|Grand dorsal|Dorsales
+m_upback|Oberer Rücken|Upper back|Üst sırt|أعلى الظهر|Haut du dos|Espalda alta
+m_traps|Nacken (Trapez)|Traps|Trapez|شبه المنحرفة|Trapèzes|Trapecio
+m_lowback|Unterer Rücken|Lower back|Bel|أسفل الظهر|Lombaires|Zona lumbar
+m_front|Vordere Schulter|Front delts|Ön omuz|الكتف الأمامي|Épaule avant|Hombro anterior
+m_side|Seitliche Schulter|Side delts|Yan omuz|الكتف الجانبي|Épaule latérale|Hombro lateral
+m_rear|Hintere Schulter|Rear delts|Arka omuz|الكتف الخلفي|Épaule arrière|Hombro posterior
+m_biceps|Bizeps|Biceps|Biceps|البايسبس|Biceps|Bíceps
+m_triceps|Trizeps|Triceps|Triceps|الترايسبس|Triceps|Tríceps
+m_forearms|Unterarme|Forearms|Ön kol|الساعد|Avant-bras|Antebrazos
+m_abs|Bauch|Abs|Karın|البطن|Abdos|Abdominales
+m_obliques|Seitlicher Bauch|Obliques|Yan karın|البطن الجانبي|Obliques|Oblicuos
+m_glutes|Po|Glutes|Kalça|الأرداف|Fessiers|Glúteos
+m_quads|Oberschenkel vorn|Quads|Ön bacak|الفخذ الأمامي|Quadriceps|Cuádriceps
+m_hams|Oberschenkel hinten|Hamstrings|Arka bacak|الفخذ الخلفي|Ischio-jambiers|Isquios
+m_calves|Waden|Calves|Baldır|السمانة|Mollets|Gemelos
+m_adduct|Innere Oberschenkel|Adductors|İç bacak|الفخذ الداخلي|Adducteurs|Aductores
+m_neck|Hals|Neck|Boyun|الرقبة|Cou|Cuello
+settings|Einstellungen|Settings|Ayarlar|الإعدادات|Réglages|Ajustes
+timer|Timer|Timer|Zamanlayıcı|المؤقت|Minuteur|Temporizador
+weekOf|{n} von {g} diese Woche|{n} of {g} this week|Bu hafta {n}/{g}|{n} من {g} هذا الأسبوع|{n} sur {g} cette semaine|{n} de {g} esta semana
+weeksRow|{n} Wochen am Stück|{n} weeks in a row|{n} hafta üst üste|{n} أسابيع متتالية|{n} semaines d'affilée|{n} semanas seguidas
+freeWorkout|Freies Training|Free workout|Serbest antrenman|تمرين حر|Séance libre|Entreno libre
+noPlan|Noch kein Plan|No plan yet|Henüz plan yok|لا توجد خطة بعد|Pas encore de programme|Aún no hay plan
+noPlanT|Hol dir einen Plan oder trainiere frei.|Get a plan or train freely.|Bir plan seç ya da serbest çalış.|اختر خطة أو تمرّن بحرية.|Choisis un programme ou entraîne-toi librement.|Elige un plan o entrena libre.
+noPlanText|Nimm einen fertigen Plan oder starte ein freies Training.|Pick a ready-made plan or start a free workout.|Hazır bir plan seç ya da serbest antrenmana başla.|اختر خطة جاهزة أو ابدأ تمرينًا حرًا.|Prends un programme prêt ou lance une séance libre.|Elige un plan listo o empieza un entreno libre.
+noPlanLong|Hier stehen später deine Trainingstage mit Übungen, Sätzen und Pausen.|Your training days with exercises, sets and rests will be here.|Antrenman günlerin, hareketlerin, setlerin ve dinlenmelerin burada olacak.|ستظهر هنا أيام تمرينك مع التمارين والمجموعات والراحات.|Tes jours d'entraînement avec exercices, séries et repos seront ici.|Aquí verás tus días con ejercicios, series y descansos.
+running|Training läuft|Workout running|Antrenman sürüyor|التمرين جارٍ|Séance en cours|Entreno en curso
+duelsOn|{n} offene Duelle|{n} open duels|{n} açık düello|{n} تحديات مفتوحة|{n} duels en cours|{n} duelos abiertos
+pauseNow|Auszeit läuft. Deine Serie bleibt.|On a break. Your streak is safe.|Ara verdin. Serin korunuyor.|أنت في استراحة. سلسلتك محفوظة.|En pause. Ta série est gardée.|En pausa. Tu racha sigue.
+offer|Du warst länger weg. Leichter Einstieg?|You were away for a while. Ease back in?|Bir süre yoktun. Hafif başlayalım mı?|غبت لفترة. هل تبدأ بخفة؟|Tu as fait une longue pause. On reprend léger ?|Llevas tiempo sin venir. ¿Empezamos suave?
+firstTime|Diesen Tag hast du noch nie gemacht.|You haven't done this day yet.|Bu günü henüz yapmadın.|لم تقم بهذا اليوم بعد.|Tu n'as encore jamais fait ce jour.|Aún no has hecho este día.
+longest|Liegt am längsten zurück: {d}|Longest ago: {d}|En uzun süredir yapılmayan: {d}|الأقدم: {d}|Le plus ancien : {d}|Hace más tiempo: {d}
+wasOn|Zuletzt {d}|Last {d}|Son: {d}|آخر مرة {d}|Dernière fois {d}|Última vez {d}
+lastTime|Letztes Mal|Last time|Geçen sefer|آخر مرة|Dernière fois|Última vez
+lastNone|Noch keine Werte|No values yet|Henüz değer yok|لا قيم بعد|Pas encore de valeurs|Sin datos aún
+getPlan|Plan aussuchen|Choose a plan|Plan seç|اختر خطة|Choisir un programme|Elegir plan
+importData|Daten importieren|Import data|Veri içe aktar|استيراد البيانات|Importer des données|Importar datos
+resume|Weiter trainieren|Continue workout|Devam et|تابع التمرين|Reprendre|Seguir entrenando
+startWorkout|Training starten|Start workout|Antrenmana başla|ابدأ التمرين|Commencer|Empezar
+start|Start|Start|Başlat|ابدأ|Démarrer|Iniciar
+stop|Stopp|Stop|Dur|توقف|Stop|Parar
+cancel|Abbrechen|Cancel|Vazgeç|إلغاء|Annuler|Cancelar
+yes|Ja|Yes|Evet|نعم|Oui|Sí
+close|Schließen|Close|Kapat|إغلاق|Fermer|Cerrar
+done|Fertig|Done|Bitti|تم|Terminé|Listo
+save|Speichern|Save|Kaydet|حفظ|Enregistrer|Guardar
+saved|Gespeichert|Saved|Kaydedildi|تم الحفظ|Enregistré|Guardado
+add|Dazu|Add|Ekle|إضافة|Ajouter|Añadir
+edit|Ändern|Edit|Düzenle|تعديل|Modifier|Editar
+remove|Löschen|Delete|Sil|حذف|Supprimer|Eliminar
+deleted|Gelöscht|Deleted|Silindi|تم الحذف|Supprimé|Eliminado
+undo|Zurückholen|Undo|Geri al|تراجع|Annuler|Deshacer
+back|Zurück|Back|Geri|رجوع|Retour|Atrás
+next|Weiter|Next|İleri|التالي|Suivant|Siguiente
+more|Mehr|More|Daha fazla|المزيد|Plus|Más
+all|Alle|All|Tümü|الكل|Tous|Todos
+also|auch|also|ayrıca|أيضًا|aussi|también
+then|Dann|Then|Sonra|ثم|Ensuite|Luego
+own|Eigene|Own|Kendi|خاص|Perso|Propio
+up|Nach oben|Move up|Yukarı|إلى أعلى|Monter|Subir
+down|Nach unten|Move down|Aşağı|إلى أسفل|Descendre|Bajar
+use|Nehmen|Use|Kullan|استخدام|Choisir|Usar
+choose|Auswählen|Choose|Seç|اختر|Choisir|Elegir
+apply|Übernehmen|Apply|Uygula|تطبيق|Appliquer|Aplicar
+send|Senden|Send|Gönder|إرسال|Envoyer|Enviar
+share|Teilen|Share|Paylaş|مشاركة|Partager|Compartir
+create|Erstellen|Create|Oluştur|إنشاء|Créer|Crear
+search|Übung suchen|Search exercise|Hareket ara|ابحث عن تمرين|Chercher un exercice|Buscar ejercicio
+copied|Kopiert|Copied|Kopyalandı|تم النسخ|Copié|Copiado
+error|Das hat nicht geklappt. Versuch es noch einmal.|That didn't work. Try again.|Olmadı. Tekrar dene.|لم ينجح ذلك. حاول مرة أخرى.|Ça n'a pas marché. Réessaie.|No funcionó. Inténtalo otra vez.
+retry|Neu laden|Reload|Yeniden yükle|إعادة التحميل|Recharger|Recargar
+oops|Da ist etwas schiefgelaufen|Something went wrong|Bir şeyler ters gitti|حدث خطأ ما|Un problème est survenu|Algo salió mal
+oopsText|Deine Trainings sind gespeichert.|Your workouts are saved.|Antrenmanların kayıtlı.|تمارينك محفوظة.|Tes séances sont enregistrées.|Tus entrenos están guardados.
+endEmpty|Training beenden?|End workout?|Antrenman bitsin mi?|إنهاء التمرين؟|Terminer la séance ?|¿Terminar el entreno?
+endEmptyText|Du hast noch keinen Satz gespeichert.|You haven't saved a set yet.|Henüz set kaydetmedin.|لم تحفظ أي مجموعة بعد.|Tu n'as enregistré aucune série.|Aún no has guardado ninguna serie.
+discard|Verwerfen|Discard|Sil|تجاهل|Abandonner|Descartar
+endAsk|Training beenden?|End workout?|Antrenman bitsin mi?|إنهاء التمرين؟|Terminer la séance ?|¿Terminar el entreno?
+endAskText|Es sind noch Sätze offen. Gespeicherte Sätze bleiben.|Some sets are still open. Saved sets are kept.|Hâlâ açık setler var. Kaydedilenler kalır.|ما زالت هناك مجموعات متبقية. المجموعات المحفوظة تبقى.|Il reste des séries. Celles enregistrées sont gardées.|Quedan series. Las guardadas se conservan.
+endWorkout|Training beenden|End workout|Antrenmanı bitir|إنهاء التمرين|Terminer la séance|Terminar entreno
+emptyLive|Womit fängst du an?|What do you start with?|Neyle başlıyorsun?|بماذا تبدأ؟|Tu commences par quoi ?|¿Con qué empiezas?
+emptyLiveText|Such dir eine Übung aus. Gewicht und Wiederholungen merkt sich die App.|Pick an exercise. The app remembers weight and reps.|Bir hareket seç. Ağırlığı ve tekrarları uygulama hatırlar.|اختر تمرينًا. يتذكر التطبيق الوزن والتكرارات.|Choisis un exercice. L'appli retient poids et répétitions.|Elige un ejercicio. La app recuerda peso y repeticiones.
+exOf|Übung {a} von {b}|Exercise {a} of {b}|Hareket {a}/{b}|التمرين {a} من {b}|Exercice {a} sur {b}|Ejercicio {a} de {b}
+setOf|Satz {a} von {b}|Set {a} of {b}|Set {a}/{b}|المجموعة {a} من {b}|Série {a} sur {b}|Serie {a} de {b}
+setN|Satz {n}|Set {n}|Set {n}|المجموعة {n}|Série {n}|Serie {n}
+setS|Satz|Set|Set|المجموعة|Série|Serie
+setsDone|{a} von {b} Sätzen|{a} of {b} sets|{a}/{b} set|{a} من {b} مجموعات|{a} séries sur {b}|{a} de {b} series
+nSets|{n} Sätze|{n} sets|{n} set|{n} مجموعات|{n} séries|{n} series
+sets|Sätze|Sets|Set|المجموعات|Séries|Series
+reps|Wiederholungen|Reps|Tekrar|التكرارات|Répétitions|Repeticiones
+weight|Gewicht|Weight|Ağırlık|الوزن|Poids|Peso
+seconds|Sekunden|Seconds|Saniye|ثوانٍ|Secondes|Segundos
+goal|Ziel|Goal|Hedef|الهدف|Objectif|Objetivo
+goalReps|Ziel Wdh.|Goal reps|Hedef tekrar|التكرارات المستهدفة|Objectif rép.|Reps objetivo
+goals|Ziele|Goals|Hedefler|الأهداف|Objectifs|Objetivos
+goalText|Was willst du schaffen?|What do you want to reach?|Neye ulaşmak istiyorsun?|ما الذي تريد تحقيقه؟|Que veux-tu atteindre ?|¿Qué quieres lograr?
+setGoal|Ziel setzen|Set goal|Hedef koy|حدد هدفًا|Fixer un objectif|Fijar objetivo
+warmSet|Aufwärmsatz|Warm-up set|Isınma seti|مجموعة إحماء|Série d'échauffement|Serie de calentamiento
+dropSet|Dropsatz|Drop set|Drop set|مجموعة تنازلية|Série dégressive|Serie descendente
+extraSet|Zusatzsatz|Extra set|Ek set|مجموعة إضافية|Série en plus|Serie extra
+warmup|Aufwärmen|Warm-up|Isınma|إحماء|Échauff.|Calentar
+drop|Dropsatz|Drop set|Drop set|تنازلية|Drop set|Drop set
+warmDone|Aufwärmsatz fertig|Warm-up done|Isınma bitti|انتهى الإحماء|Échauffement fait|Calentamiento hecho
+dropDone|Dropsatz fertig|Drop set done|Drop set bitti|انتهت التنازلية|Dégressive faite|Descendente hecha
+setDone|Satz fertig|Set done|Set bitti|انتهت المجموعة|Série faite|Serie hecha
+saveSet|Speichern|Save|Kaydet|حفظ|Enregistrer|Guardar
+undoSet|Satz zurücknehmen|Undo set|Seti geri al|تراجع عن المجموعة|Annuler la série|Deshacer serie
+kgFirst|Gewicht einstellen|Set your weight|Ağırlığı ayarla|حدد الوزن|Règle le poids|Pon el peso
+kgBar|gesamt mit Stange|total with bar|bar dahil toplam|الإجمالي مع البار|total avec barre|total con barra
+kgPlain|nur Scheiben|plates only|sadece plakalar|الأقراص فقط|disques seuls|solo discos
+kgBelt|Zusatzgewicht|added weight|ek ağırlık|وزن إضافي|lest ajouté|lastre añadido
+kgDb|pro Hantel|per dumbbell|dambıl başına|لكل دمبل|par haltère|por mancuerna
+kgSide|pro Seite|per side|taraf başına|لكل جانب|par côté|por lado
+kgStack|am Gerät|on the machine|makinede|على الجهاز|sur la machine|en la máquina
+guidedStart|Ganze Übung mit Timer|Whole exercise with timer|Tüm hareket zamanlayıcıyla|التمرين كله مع المؤقت|Exercice complet au minuteur|Ejercicio entero con timer
+swapEx|Übung tauschen|Swap exercise|Hareketi değiştir|استبدال التمرين|Changer d'exercice|Cambiar ejercicio
+skipEx|Später machen|Do later|Sonra yap|لاحقًا|Faire plus tard|Hacer luego
+superOn|Mit nächster Übung als Supersatz|Superset with next exercise|Sonrakiyle süper set|سوبرست مع التمرين التالي|Superset avec le suivant|Superserie con el siguiente
+superOff|Supersatz lösen|Undo superset|Süper seti kaldır|إلغاء السوبرست|Séparer le superset|Quitar superserie
+superset|Supersatz|Superset|Süper set|سوبرست|Superset|Superserie
+editSets|Sätze ändern|Edit sets|Setleri düzenle|تعديل المجموعات|Modifier les séries|Editar series
+showHistory|Verlauf ansehen|View history|Geçmişi gör|عرض السجل|Voir l'historique|Ver historial
+history|Verlauf|History|Geçmiş|السجل|Historique|Historial
+restAfter|Pause nach jedem Satz|Rest after each set|Her setten sonra dinlenme|راحة بعد كل مجموعة|Repos après chaque série|Descanso tras cada serie
+addEx|Übung dazu|Add exercise|Hareket ekle|إضافة تمرين|Ajouter un exercice|Añadir ejercicio
+bestTime|Bestzeit|Best time|En iyi süre|أفضل وقت|Meilleur temps|Mejor tiempo
+holdHint|Tippe auf Start und geh in Position|Tap start and get in position|Başlata dokun, pozisyon al|اضغط ابدأ وخذ وضعيتك|Appuie sur démarrer et place-toi|Toca iniciar y colócate
+tPrep|Vorbereiten|Get ready|Hazırlan|استعد|Prépare-toi|Prepárate
+tWork|Arbeit|Work|Çalış|تمرين|Effort|Trabajo
+tRest|Pause|Rest|Dinlen|راحة|Repos|Descanso
+tGo|Weiter geht's|Go again|Devam|هيا|C'est reparti|Vamos
+tDone|Geschafft|Finished|Tamamlandı|انتهى|Terminé|Terminado
+tOver|drüber|over|fazla|زيادة|en plus|de más
+restOver|Pause vorbei|Rest is over|Dinlenme bitti|انتهت الراحة|Repos terminé|Fin del descanso
+restLong|Lange Pause|Long rest|Uzun dinlenme|راحة طويلة|Long repos|Descanso largo
+allDone|Alle Übungen geschafft|All exercises done|Tüm hareketler bitti|انتهت كل التمارين|Tous les exercices faits|Todos los ejercicios hechos
+allDoneShort|alles geschafft|all done|hepsi bitti|انتهى كل شيء|tout est fait|todo hecho
+nextEx|Nächste Übung|Next exercise|Sonraki hareket|التمرين التالي|Exercice suivant|Siguiente ejercicio
+nextSet|Nächster Satz|Next set|Sonraki set|المجموعة التالية|Série suivante|Siguiente serie
+skip|Überspringen|Skip|Atla|تخطٍّ|Passer|Saltar
+stopTimer|Timer beenden|Stop timer|Zamanlayıcıyı durdur|إيقاف المؤقت|Arrêter le minuteur|Parar temporizador
+sort|Reihenfolge ändern|Change order|Sırayı değiştir|تغيير الترتيب|Changer l'ordre|Cambiar orden
+workout|Training|Workout|Antrenman|تمرين|Séance|Entreno
+workouts|Trainings|Workouts|Antrenmanlar|التمارين|Séances|Entrenos
+nWorkouts|{n} Trainings|{n} workouts|{n} antrenman|{n} تمارين|{n} séances|{n} entrenos
+exercise|Übung|Exercise|Hareket|التمرين|Exercice|Ejercicio
+exercises|Übungen|Exercises|Hareketler|التمارين|Exercices|Ejercicios
+nExercises|{n} Übungen|{n} exercises|{n} hareket|{n} تمرين|{n} exercices|{n} ejercicios
+allExercises|Alle {n} Übungen|All {n} exercises|Tüm {n} hareket|كل التمارين ({n})|Les {n} exercices|Los {n} ejercicios
+allEx|Alle Übungen|All exercises|Tüm hareketler|كل التمارين|Tous les exercices|Todos los ejercicios
+newRecord|Neuer Rekord|New record|Yeni rekor|رقم قياسي جديد|Nouveau record|Nuevo récord
+records|Rekorde|Records|Rekorlar|أرقام قياسية|Records|Récords
+before|vorher|before|önceki|سابقًا|avant|antes
+whyUp|+{kg}, weil du überall das Ziel geschafft hast|+{kg} because you hit the goal in every set|Her sette hedefi tutturduğun için +{kg}|+{kg} لأنك حققت الهدف في كل مجموعة|+{kg} car objectif atteint à chaque série|+{kg} porque lograste el objetivo en cada serie
+whyDown|Etwas leichter, dann wieder hoch|A bit lighter, then back up|Biraz hafif, sonra tekrar yukarı|أخف قليلًا ثم نعود للزيادة|Un peu plus léger, puis on remonte|Un poco menos y volvemos a subir
+whyBreak|Leichter nach langer Pause|Lighter after a long break|Uzun aradan sonra hafif|أخف بعد انقطاع طويل|Plus léger après une longue pause|Más ligero tras una pausa larga
+whySame|Gleich bleiben|Stay the same|Aynı kal|ابقَ كما أنت|Rester pareil|Mantener
+whyUpS|Mehr Gewicht|More weight|Daha fazla ağırlık|وزن أكثر|Plus de poids|Más peso
+noStart|Noch kein Wert|No value yet|Henüz değer yok|لا قيمة بعد|Pas de valeur|Sin valor aún
+nextStep|Nächster Schritt|Next step|Sonraki adım|الخطوة التالية|Prochaine étape|Siguiente paso
