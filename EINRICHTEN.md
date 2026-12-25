@@ -9,7 +9,7 @@ Für Crew, Duelle mit Freunden und den KI-Coach **in** der App machst du einmal 
 2. Links **SQL Editor** öffnen. Den ganzen Inhalt von `supabase/migrations/0001_gymro.sql` einfügen und **Run** drücken.
 3. Unter **Authentication → URL Configuration → Redirect URLs** eintragen: `gymro://login`
 4. Unter **Project Settings → API Keys** den **publishable** Schlüssel (oder „anon public“) kopieren, dazu die Projekt-Adresse `https://….supabase.co`.
-5. In der App: **Einstellungen → Server verbinden**, beides einfügen, speichern.
+5. In der App: **Einstellungen → Konto → Server verbinden**, beides einfügen, speichern.
 
 Den **secret**- oder **service_role**-Schlüssel nie in die App oder ins Git. Die App lehnt ihn ab.
 
@@ -24,13 +24,26 @@ Damit deine Freunde nichts eintippen müssen, kommen Adresse und öffentlicher S
 
 Ohne Google geht auch E-Mail und Passwort.
 
-## 3. KI-Coach in der App (kostet Geld nach Verbrauch)
+## 3. KI verbinden (kostet Geld nach Verbrauch)
 
-1. Auf https://platform.claude.com ein Konto anlegen, Guthaben laden und einen API-Schlüssel erstellen. Dort ein Monatslimit setzen.
-2. Bei Supabase unter **Edge Functions → Secrets** anlegen: Name `ANTHROPIC_API_KEY`, Wert dein Schlüssel.
-3. **Edge Functions → Deploy a new function → Via Editor**, Name `coach`, Inhalt von `supabase/functions/coach/index.ts` einfügen, deployen. „Verify JWT“ ausschalten, die Funktion prüft die Anmeldung selbst.
-4. In der App unter **Einstellungen → KI-Coach** einschalten.
+Reden mit der App geht auch ohne KI. Mit KI versteht sie auch lange, freie Sätze und beantwortet jede Frage zu deinem Training.
 
-Jeder hat 20 Fragen am Tag. Ändern: Secret `AI_DAILY_LIMIT`.
+**Nur für dich (5 Minuten, kein Server nötig)**
 
-Ohne diesen Schritt schickt der Coach deine Frage samt Trainingswerten über „Teilen“ an die Claude- oder ChatGPT-App auf dem Handy. Das kostet nichts extra.
+1. Auf https://platform.claude.com ein Konto anlegen, Guthaben laden und ein Monatslimit setzen.
+2. Einen API-Schlüssel erstellen.
+3. In der App: **Einstellungen → Reden und KI**, Schlüssel einfügen, **Testen und verbinden**.
+
+Der Schlüssel liegt danach verschlüsselt nur auf deinem Handy. Schick ihn niemandem, auch nicht deinen Freunden.
+
+**Für die ganze Crew (über den Server aus Schritt 1)**
+
+1. Bei Supabase unter **Edge Functions → Secrets** anlegen: Name `ANTHROPIC_API_KEY`, Wert dein Schlüssel.
+2. **Edge Functions → Deploy a new function → Via Editor**, Name `coach`. Inhalt von `supabase/functions/coach/index.ts` einfügen. Dann eine zweite Datei `talk.ts` anlegen und den Inhalt von `supabase/functions/coach/talk.ts` einfügen. Deployen. „Verify JWT“ ausschalten, die Funktion prüft die Anmeldung selbst.
+3. Jeder schaltet in der App unter **Einstellungen → Reden und KI** „KI vom gemeinsamen Server“ ein.
+
+Jeder hat 60 Nachrichten am Tag. Ändern: Secret `AI_DAILY_LIMIT`.
+
+## Schon mit Version 1.0 eingerichtet?
+
+Dann einmal den Inhalt von `supabase/migrations/0002_bild.sql` im SQL Editor ausführen (für Profilbilder in der Crew).

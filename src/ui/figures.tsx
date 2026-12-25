@@ -1,4 +1,5 @@
 import React from 'react';
+import { Image, View } from 'react-native';
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
 import type { Muscle } from '../core/types';
 import { INK } from './theme';
@@ -37,6 +38,17 @@ export function BodyMap({ back, load, sel, onSel, soft, line, skin, height = 380
 }
 
 /* Zwölf Figuren im Stil der Scheiben. Mit jeder Stufe kommt etwas dazu. */
+/* Eigene Figur: alle Teile in einer Zahl, damit Freunde sie ohne neue Tabelle sehen. */
+export const KINDS = ['short', 'fade', 'curls', 'bald', 'cap', 'long', 'tail', 'bun', 'braids', 'scarf'] as const;
+export const SKINS = ['#f3cfb3', '#e8b98f', '#e0ac7e', '#d79c6c', '#c68a5c', '#8d5836', '#7a4a2c', '#5b3620'], HAIRS = ['#17110e', '#3a2417', '#6b3f22', '#a34a1f', '#d9a441', '#9a9a9a', '#cf1b2b', '#1450c8'], CLOTH = ['#ffd21f', '#cf1b2b', '#1450c8', '#138a4b', '#161412', '#ffffff', '#f28c1b'];
+export type Look = { skin: number; hair: number; bg: number; top: number; kind: number; beard: number; glasses: number };
+const PARTS: [keyof Look, number][] = [['skin', 8], ['hair', 8], ['bg', 7], ['top', 7], ['kind', 10], ['beard', 2], ['glasses', 2]];
+export const packLook = (l: Look) => PARTS.reduceRight((n, [k, m]) => n * m + (((l[k] % m) + m) % m), 0) + 100;
+export function readLook(id: number): Look {
+  if (id >= 100) { let n = id - 100; return Object.fromEntries(PARTS.map(([k, m]) => { const v = n % m; n = Math.floor(n / m); return [k, v]; })) as Look; }
+  const a = AVATARS[((id % 12) + 12) % 12], at = (l: readonly string[], c: string) => Math.max(0, l.indexOf(c)); return { skin: at(SKINS, a.skin), hair: at(HAIRS, a.hair), bg: at(CLOTH, a.bg), top: at(CLOTH, a.top), kind: at(KINDS, a.kind), beard: a.beard ? 1 : 0, glasses: a.glasses ? 1 : 0 };
+}
+const fromLook = (l: Look): A => ({ skin: SKINS[l.skin], hair: HAIRS[l.hair], bg: CLOTH[l.bg], top: CLOTH[l.top], kind: KINDS[l.kind], beard: !!l.beard, glasses: !!l.glasses });
 type A = { skin: string; hair: string; bg: string; top: string; kind: 'short' | 'fade' | 'bun' | 'long' | 'scarf' | 'curls' | 'bald' | 'tail' | 'braids' | 'cap'; beard?: boolean; glasses?: boolean };
 export const AVATARS: A[] = [
   { skin: '#e0ac7e', hair: '#241a15', bg: '#ffd21f', top: '#1450c8', kind: 'fade', beard: true }, { skin: '#f3cfb3', hair: '#6b3f22', bg: '#138a4b', top: '#ffffff', kind: 'tail' }, { skin: '#c68a5c', hair: '#1450c8', bg: '#ffffff', top: '#cf1b2b', kind: 'scarf' },
@@ -44,8 +56,9 @@ export const AVATARS: A[] = [
   { skin: '#e8b98f', hair: '#17110e', bg: '#f7b500', top: '#cf1b2b', kind: 'bun' }, { skin: '#5b3620', hair: '#17110e', bg: '#138a4b', top: '#161412', kind: 'bald', beard: true }, { skin: '#e8b98f', hair: '#161412', bg: '#cf1b2b', top: '#ffffff', kind: 'scarf', glasses: true },
   { skin: '#d79c6c', hair: '#3a2417', bg: '#1450c8', top: '#ffd21f', kind: 'long' }, { skin: '#f3cfb3', hair: '#a34a1f', bg: '#9a9a9a', top: '#1450c8', kind: 'short', beard: true, glasses: true }, { skin: '#c68a5c', hair: '#17110e', bg: '#ffd21f', top: '#138a4b', kind: 'cap' },
 ];
-export function Avatar({ id, size = 56, level = 0 }: { id: number; size?: number; level?: number }) {
-  const a = AVATARS[((id % 12) + 12) % 12], s = { stroke: INK, strokeWidth: 3, strokeLinejoin: 'round' as const };
+export function Avatar({ id, size = 56, level = 0, pic }: { id: number; size?: number; level?: number; pic?: string | null }) {
+  const a = id >= 100 ? fromLook(readLook(id)) : AVATARS[((id % 12) + 12) % 12], s = { stroke: INK, strokeWidth: 3, strokeLinejoin: 'round' as const };
+  if (pic) return <View style={{ width: size, height: size, borderRadius: size / 2, borderWidth: Math.max(1.5, size * 0.03), borderColor: INK, overflow: 'hidden', backgroundColor: a.bg }}><Image source={{ uri: pic }} style={{ flex: 1 }} /></View>;
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
       <Circle cx={50} cy={50} r={48} fill={a.bg} {...s} />

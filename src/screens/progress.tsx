@@ -117,7 +117,7 @@ function History() {
   return (
     <>
       <Sec title={t('calendar')}><Calendar onDay={x => setD(x === d ? undefined : x)} sel={d} /></Sec>
-      <Sec title={d ? dLong(d) : t('workouts')} right={d ? <Btn size="s" title={t('showAll')} onPress={() => setD(undefined)} /> : <Btn size="s" icon={<I.Plus color={C.ink} size={18} />} title={t('add')} onPress={() => nav.push('enter')} />}>
+      <Sec title={d ? dLong(d) : t('workouts')} right={d ? <Btn size="s" title={t('showAll')} onPress={() => setD(undefined)} /> : <Btn size="s" icon={<I.Plus color={C.ink} size={18} />} title={t('add')} onPress={() => nav.push('talk')} />}>
         {!l.length && <Tx mut>{t('nothingHere')}</Tx>}
         {l.slice(0, n).map((w, i) => { const s = setsOf(w.id); return <In key={w.id} i={i}><Tap label={wTitle(w)} scale={0.985} onPress={() => nav.push('summary', { id: w.id })} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 10, borderBottomWidth: 1, borderColor: C.line }}><View style={{ flex: 1 }}><Tx v="b">{wTitle(w)}</Tx><Tx v="s" mut>{dLong(w.date)}{w.end && w.start ? ` · ${Math.round((w.end - w.start) / 6e4)} min` : ''}</Tx></View><Tx v="b">{s.length ? t('nSets', { n: s.filter(isWork).length }) : ''}</Tx><I.Go color={C.mut} size={20} /></Tap></In>; })}
         {l.length > n && <Btn title={t('showAll')} onPress={() => setN(9999)} />}

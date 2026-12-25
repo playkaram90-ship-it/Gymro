@@ -16,13 +16,18 @@ class GymroNativeModule : Module() {
   private val ctx get() = appContext.reactContext!!.applicationContext
   private fun send(a: String) = ContextCompat.startForegroundService(ctx, Intent(ctx, TimerService::class.java).setAction(a))
 
+  private val voice by lazy { Voice(ctx) { sendEvent("onVoice", it) } }
+
   override fun definition() = ModuleDefinition {
     Name("GymroNative")
-    Events("onTimer")
+    Events("onTimer", "onVoice")
     OnCreate { TimerService.foreground = true; TimerService.listener = { s -> sendEvent("onTimer", mapOf("state" to s)) } }
-    OnDestroy { TimerService.listener = null }
+    OnDestroy { TimerService.listener = null; voice.close() }
     OnActivityEntersForeground { TimerService.foreground = true }
-    OnActivityEntersBackground { TimerService.foreground = false }
+    OnActivityEntersBackground { TimerService.foreground = false; voice.stop(true) }
+
+    View(GlassTarget::class) { Name("GlassTarget") }
+    View(GlassView::class) { Name("GlassView"); Prop("radius") { v: GlassView, r: Float -> v.radius = r } }
 
     Function("startTimer") { s: String -> TimerService.save(ctx, JSONObject(s)); try { send(TimerService.START); true } catch (_: Exception) { false } }
     Function("stopTimer") { if (TimerService.raw(ctx) != null) { try { send(TimerService.STOP) } catch (_: Exception) { TimerService.save(ctx, null) } } }
@@ -31,6 +36,12 @@ class GymroNativeModule : Module() {
     Function("getTimer") { TimerService.raw(ctx) }
 
     Function("setWidget") { top: String, title: String, sub: String -> TodayWidget.set(ctx, top, title, sub) }
+
+    Function("voiceAvailable") { voice.available() }
+    Function("voiceStart") { tag: String -> voice.start(tag) }
+    Function("voiceFinish") { voice.finish() }
+    Function("voiceStop") { voice.stop(false) }
+    Function("voiceSpeak") { s: String, tag: String -> voice.speak(s, tag) }
 
     Function("mediaAllowed") { Media.allowed(ctx) }
     Function("nowPlaying") { Media.now(ctx) }

@@ -10,7 +10,13 @@
   <uses-permission android:name="android.permission.health.READ_WEIGHT"/>
   <uses-permission android:name="android.permission.health.READ_STEPS"/>
   <uses-permission android:name="android.permission.health.READ_RESTING_HEART_RATE"/>
-  <queries><package android:name="com.google.android.apps.healthdata"/></queries>
+  <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+  <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+  <queries>
+    <package android:name="com.google.android.apps.healthdata"/>
+    <intent><action android:name="android.speech.RecognitionService"/></intent>
+    <intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>
+  </queries>
   <application>
     <service android:name=".TimerService" android:exported="false" android:foregroundServiceType="specialUse">
       <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started workout rest timer that must alert on the exact second"/>

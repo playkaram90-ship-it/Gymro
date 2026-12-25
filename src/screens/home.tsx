@@ -9,7 +9,7 @@ import { ago, dDay, exName, kgText, ltr, repsText, secText, t } from '../i18n';
 import { activePlan, all, cfg, ex, getLive, today, trainings, useStore, weekDates } from '../store';
 import { ArtStill, WeekChain } from '../ui/art';
 import * as I from '../ui/icons';
-import { Btn, Chip, IconBtn, In, Row, Tap, Tx } from '../ui/kit';
+import { Btn, buzz, Chip, IconBtn, In, Row, Tap, Tx } from '../ui/kit';
 import { nav } from '../ui/nav';
 import { INK, useC } from '../ui/theme';
 import { cloudDuels, useCloud } from '../cloud';
@@ -47,11 +47,9 @@ export default function Home() {
         <View style={{ padding: 18, gap: 10 }}>
           {!plan && <><Btn kind="ink" title={t('getPlan')} onPress={() => nav.push('templates')} /><Btn title={t('importData')} onPress={() => nav.push('data')} /></>}
           {!live && !!plan && <Btn kind="line" title={t('freeWorkout')} icon={<I.Plus color={C.ink} size={20} />} onPress={() => { A.startWorkout(); nav.push('live'); }} />}
-          <Btn kind="line" title={t('typeWorkout')} icon={<I.Mic color={C.ink} size={20} />} onPress={() => nav.push('enter')} />
-          <Btn kind="line" title={t('coach')} icon={<I.Brain color={C.ink} size={20} />} onPress={() => nav.push('coach')} />
         </View>
       </ScrollView>
-      <View pointerEvents="box-none" style={{ position: 'absolute', left: 16, right: 16, bottom: ins.bottom + 92 }}><Btn testID="start" kind="go" size="l" title={live ? t('resume') : plan ? t('startWorkout') : t('freeWorkout')} onPress={go} style={{ shadowColor: '#000', shadowOpacity: 0.25, shadowRadius: 14, shadowOffset: { width: 0, height: 6 }, elevation: 8 }} /></View>
+      <View pointerEvents="box-none" style={{ position: 'absolute', left: 16, right: 16, bottom: ins.bottom + 92, flexDirection: 'row', gap: 8 }}><Btn testID="start" kind="go" size="l" title={live ? t('resume') : plan ? t('startWorkout') : t('freeWorkout')} onPress={go} style={{ flex: 1, shadowColor: '#000', shadowOpacity: 0.25, shadowRadius: 14, shadowOffset: { width: 0, height: 6 }, elevation: 8 }} />{(live ? live.items.length > 0 : items.length > 0) && <Tap testID="auto" label={t('auto2')} onPress={() => { buzz(); if (live?.auto) nav.push('live'); else nav.push('auto', { day: day?.id }); }} style={{ width: 76, height: 68, borderRadius: 20, backgroundColor: C.ink, alignItems: 'center', justifyContent: 'center', gap: 2, elevation: 8, shadowColor: '#000', shadowOpacity: 0.25, shadowRadius: 14, shadowOffset: { width: 0, height: 6 } }}><I.Timer color={C.bg} size={24} strokeWidth={2.4} /><Tx v="s" c={C.bg} numberOfLines={1} maxFontSizeMultiplier={1} style={{ fontFamily: 'Barlow_600SemiBold', fontSize: 13, lineHeight: 17 }}>{t('auto2')}</Tx></Tap>}</View>
     </View>
   );
 }

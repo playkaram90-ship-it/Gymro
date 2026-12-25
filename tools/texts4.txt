@@ -1,0 +1,138 @@
+talk|Reden|Talk|Konuş|تحدّث|Parler|Hablar
+talkAi|Reden und KI|Talk and AI|Konuşma ve yapay zekâ|التحدث والذكاء الاصطناعي|Parole et IA|Voz e IA
+talkAsk|Frag die App|Ask the app|Uygulamaya sor|اسأل التطبيق|Demande à l'appli|Pregunta a la app
+talkHi|Sag einfach, was du gemacht hast|Just say what you did|Ne yaptığını söyle|قل ببساطة ماذا فعلت|Dis simplement ce que tu as fait|Di simplemente lo que hiciste
+talkHiText|Die App schreibt mit und trägt es ein. Du schaust kurz drüber und speicherst.|The app takes notes and fills it in. You take a quick look and save.|Uygulama not alır ve doldurur. Sen kısaca bakıp kaydedersin.|يكتب التطبيق ويملأ البيانات. ألقِ نظرة ثم احفظ.|L'appli note et remplit tout. Tu vérifies et tu enregistres.|La app toma nota y lo rellena. Tú revisas y guardas.
+talkEx1|„Bankdrücken 80 Kilo, 8, 8, 7. Dann Dips mit 20 Kilo, 10, 9, 8.“|“Bench press 80 kilos, 8, 8, 7. Then dips with 20 kilos, 10, 9, 8.”|“Bench press 80 kilo, 8, 8, 7. Sonra dips 20 kilo, 10, 9, 8.”|«بنش برس 80 كيلو، 8، 8، 7. ثم ديبس 20 كيلو، 10، 9، 8.»|« Développé couché 80 kilos, 8, 8, 7. Puis dips 20 kilos, 10, 9, 8. »|«Press de banca 80 kilos, 8, 8, 7. Luego fondos 20 kilos, 10, 9, 8.»
+talkEx2|„Nein, 85 Kilo.“ „Lösch das.“ „Speichern.“|“No, 85 kilos.” “Delete that.” “Save.”|“Hayır, 85 kilo.” “Sil.” “Kaydet.”|«لا، 85 كيلو.» «احذف.» «احفظ.»|« Non, 85 kilos. » « Supprime. » « Enregistrer. »|«No, 85 kilos.» «Borra.» «Guardar.»
+talkOrAsk|Oder frag etwas|Or ask something|Ya da bir şey sor|أو اسأل شيئًا|Ou pose une question|O pregunta algo
+talkType|Oder tippen|Or type|Ya da yaz|أو اكتب|Ou écris|O escribe
+talkDraft|Das trage ich ein|I'll log this|Bunu kaydediyorum|سأسجّل هذا|Je note ceci|Voy a anotar esto
+talkAs|Zählt als „{d}“ aus deinem Plan.|Counts as “{d}” from your plan.|Planındaki “{d}” olarak sayılır.|يُحسب كيوم «{d}» من خطتك.|Compte comme « {d} » de ton programme.|Cuenta como «{d}» de tu plan.
+talkJoins|Kommt zu „{d}“ vom selben Tag.|Added to “{d}” from the same day.|Aynı günkü “{d}” antrenmanına eklenir.|يُضاف إلى «{d}» من اليوم نفسه.|S'ajoute à « {d} » du même jour.|Se añade a «{d}» del mismo día.
+talkNew|Lieber extra speichern|Save separately instead|Ayrı kaydet|احفظه منفصلًا|Enregistrer à part|Guardar aparte
+talkGot|Notiert:|Got it:|Not aldım:|سجّلت:|Noté :|Anotado:
+talkFixed|Geändert:|Changed:|Değiştirdim:|غيّرت:|Modifié :|Cambiado:
+talkUndone|Der letzte Eintrag ist weg.|The last entry is gone.|Son kayıt silindi.|حُذف آخر إدخال.|La dernière entrée est supprimée.|La última entrada se ha borrado.
+talkName|{x}. Wie viel Gewicht und wie viele Wiederholungen?|{x}. How much weight and how many reps?|{x}. Kaç kilo ve kaç tekrar?|{x}. كم الوزن وكم تكرارًا؟|{x}. Quel poids et combien de répétitions ?|{x}. ¿Cuánto peso y cuántas repeticiones?
+talkReps|{x}: Wie viele Wiederholungen?|{x}: How many reps?|{x}: Kaç tekrar?|{x}: كم تكرارًا؟|{x} : combien de répétitions ?|{x}: ¿cuántas repeticiones?
+talkWho|„{x}“ kenne ich nicht. Tipp drauf und such die Übung aus.|I don't know “{x}”. Tap it and pick the exercise.|“{x}” bilmiyorum. Dokun ve egzersizi seç.|لا أعرف «{x}». اضغط عليه واختر التمرين.|Je ne connais pas « {x} ». Touche et choisis l'exercice.|No conozco «{x}». Tócalo y elige el ejercicio.
+talkDay|Gut, das war {d}.|Okay, that was {d}.|Tamam, {d}.|حسنًا، كان ذلك {d}.|D'accord, c'était {d}.|Vale, fue el {d}.
+talkCheck|Schau kurz drüber und speichere.|Take a quick look and save.|Kısaca bak ve kaydet.|ألقِ نظرة سريعة ثم احفظ.|Vérifie et enregistre.|Échale un vistazo y guarda.
+talkBye|Alles klar.|All right.|Tamamdır.|حسنًا.|C'est bon.|Muy bien.
+talkNothing|Es steht noch nichts zum Speichern da.|There is nothing to save yet.|Henüz kaydedilecek bir şey yok.|لا يوجد شيء للحفظ بعد.|Il n'y a encore rien à enregistrer.|Aún no hay nada que guardar.
+talkHuh|Das habe ich nicht verstanden. Sag Übung, Gewicht und Wiederholungen.|I didn't get that. Say exercise, weight and reps.|Anlamadım. Egzersiz, ağırlık ve tekrar söyle.|لم أفهم. قل التمرين والوزن والتكرارات.|Je n'ai pas compris. Dis l'exercice, le poids et les répétitions.|No lo he entendido. Di ejercicio, peso y repeticiones.
+talkNoAi|Das kann ich ohne KI nicht beantworten. Verbinden kannst du sie unter Einstellungen, Reden und KI.|I can't answer that without AI. You can connect it in Settings, Talk and AI.|Bunu yapay zekâ olmadan cevaplayamam. Ayarlar, Konuşma ve yapay zekâ altında bağlayabilirsin.|لا أستطيع الإجابة دون ذكاء اصطناعي. يمكنك ربطه في الإعدادات، التحدث والذكاء الاصطناعي.|Je ne peux pas répondre sans IA. Tu peux la connecter dans Réglages, Parole et IA.|No puedo responder sin IA. Puedes conectarla en Ajustes, Voz e IA.
+talkFree|Reden geht schon ohne KI|Talking already works without AI|Konuşma yapay zekâsız da çalışır|التحدث يعمل دون ذكاء اصطناعي|Parler marche déjà sans IA|Hablar ya funciona sin IA
+talkFreeText|Die App versteht Übungen, Gewichte und Wiederholungen selbst. Mit KI versteht sie auch lange, freie Sätze und beantwortet jede Frage zu deinem Training.|The app understands exercises, weights and reps by itself. With AI it also gets long, free sentences and answers any question about your training.|Uygulama egzersiz, ağırlık ve tekrarı kendisi anlar. Yapay zekâ ile uzun, serbest cümleleri de anlar ve antrenman sorularını cevaplar.|يفهم التطبيق التمارين والأوزان والتكرارات بنفسه. ومع الذكاء الاصطناعي يفهم أيضًا الجمل الطويلة ويجيب عن أسئلة تدريبك.|L'appli comprend seule les exercices, poids et répétitions. Avec l'IA, elle comprend aussi les longues phrases et répond à tes questions sur l'entraînement.|La app entiende sola ejercicios, pesos y repeticiones. Con IA entiende también frases largas y responde a tus preguntas de entrenamiento.
+voiceNote|Aus deiner Stimme macht die Spracherkennung deines Handys Text, meist über Google. Gymro nimmt nichts auf.|Your phone's speech recognition turns your voice into text, usually through Google. Gymro records nothing.|Sesini telefonunun konuşma tanıması yazıya çevirir, genelde Google üzerinden. Gymro kayıt yapmaz.|يحوّل هاتفك صوتك إلى نص، غالبًا عبر Google. لا يسجّل Gymro شيئًا.|La reconnaissance vocale du téléphone transforme ta voix en texte, souvent via Google. Gymro n'enregistre rien.|El reconocimiento de voz del móvil convierte tu voz en texto, normalmente con Google. Gymro no graba nada.
+listening|Ich höre zu|I'm listening|Dinliyorum|أستمع إليك|J'écoute|Te escucho
+listenHint|Rede ganz normal|Just talk normally|Normal konuş|تحدّث بشكل عادي|Parle normalement|Habla normal
+thinking|Moment|One moment|Bir saniye|لحظة|Un instant|Un momento
+speaking|Ich antworte|Answering|Cevaplıyorum|أجيب|Je réponds|Respondo
+startTalk|Losreden|Start talking|Konuşmaya başla|ابدأ التحدث|Commencer à parler|Empezar a hablar
+stopTalk|Aufhören|Stop|Durdur|توقف|Arrêter|Parar
+talkSend|Senden|Send|Gönder|إرسال|Envoyer|Enviar
+speakUp|Antworten vorlesen|Read answers aloud|Cevapları sesli oku|قراءة الإجابات بصوت عالٍ|Lire les réponses|Leer respuestas en voz alta
+speakText|Gut mit Kopfhörern.|Good with headphones.|Kulaklıkla iyi olur.|مناسب مع السماعات.|Pratique avec un casque.|Ideal con auriculares.
+speakOn|Antworten werden vorgelesen.|Answers are read aloud.|Cevaplar sesli okunur.|ستُقرأ الإجابات.|Les réponses sont lues.|Las respuestas se leen en voz alta.
+speakOff|Antworten nur als Text.|Answers as text only.|Cevaplar sadece yazılı.|الإجابات نصية فقط.|Réponses en texte seulement.|Respuestas solo en texto.
+on|An|On|Açık|مفعّل|Activé|Activado
+off|Aus|Off|Kapalı|متوقف|Désactivé|Desactivado
+noVoice|Auf diesem Handy fehlt die Spracherkennung. Installiere „Google“ aus dem Play Store oder tippe.|This phone has no speech recognition. Install “Google” from the Play Store or type.|Bu telefonda konuşma tanıma yok. Play Store'dan “Google” yükle ya da yaz.|لا يوجد تعرّف على الكلام في هذا الهاتف. ثبّت «Google» من المتجر أو اكتب.|Ce téléphone n'a pas de reconnaissance vocale. Installe « Google » depuis le Play Store ou écris.|Este móvil no tiene reconocimiento de voz. Instala «Google» desde Play Store o escribe.
+micNo|Gymro darf das Mikrofon noch nicht benutzen. Erlaube es in den Handy-Einstellungen.|Gymro can't use the microphone yet. Allow it in your phone settings.|Gymro henüz mikrofonu kullanamıyor. Telefon ayarlarından izin ver.|لا يمكن لـ Gymro استخدام الميكروفون بعد. اسمح بذلك في إعدادات الهاتف.|Gymro ne peut pas encore utiliser le micro. Autorise-le dans les réglages du téléphone.|Gymro aún no puede usar el micrófono. Permítelo en los ajustes del móvil.
+voiceNet|Die Spracherkennung hat gerade kein Internet. Tippen geht immer.|Speech recognition has no internet right now. Typing always works.|Konuşma tanımanın şu an interneti yok. Yazmak her zaman çalışır.|لا يوجد إنترنت للتعرّف على الكلام الآن. الكتابة تعمل دائمًا.|La reconnaissance vocale n'a pas d'internet. Écrire marche toujours.|El reconocimiento de voz no tiene internet ahora. Escribir funciona siempre.
+voiceLang|Diese Sprache fehlt in der Spracherkennung deines Handys. Lade sie in den Handy-Einstellungen unter Spracheingabe.|Your phone's speech recognition is missing this language. Download it in your phone settings under voice input.|Telefonunun konuşma tanımasında bu dil yok. Telefon ayarlarında sesli giriş altından indir.|هذه اللغة غير متوفرة في هاتفك. نزّلها من إعدادات الإدخال الصوتي.|Cette langue manque sur ton téléphone. Télécharge-la dans les réglages, saisie vocale.|Falta este idioma en tu móvil. Descárgalo en los ajustes, entrada de voz.
+voiceFail|Die Spracherkennung hat nicht geantwortet. Versuch es noch einmal.|Speech recognition did not respond. Try again.|Konuşma tanıma cevap vermedi. Tekrar dene.|لم يستجب التعرّف على الكلام. حاول مجددًا.|La reconnaissance vocale n'a pas répondu. Réessaie.|El reconocimiento de voz no respondió. Inténtalo otra vez.
+ansNever|{x} hast du noch nie eingetragen.|You have never logged {x}.|{x} hiç kaydetmedin.|لم تسجّل {x} من قبل.|Tu n'as jamais noté {x}.|Nunca has anotado {x}.
+ansBest|Dein bester Satz bei {x}: {v}.|Your best set of {x}: {v}.|{x} en iyi setin: {v}.|أفضل مجموعة لك في {x}: {v}.|Ta meilleure série en {x} : {v}.|Tu mejor serie de {x}: {v}.
+ansLast|{x}, {d}: {v}.|{x}, {d}: {v}.|{x}, {d}: {v}.|{x}، {d}: {v}.|{x}, {d} : {v}.|{x}, {d}: {v}.
+ansNext|Nimm bei {x}: {v}.|For {x} take: {v}.|{x} için: {v}.|في {x} خذ: {v}.|En {x}, prends : {v}.|En {x} usa: {v}.
+ansRunning|Du bist gerade mitten im Training.|You are in the middle of a workout.|Şu an antrenmanın ortasındasın.|أنت في منتصف التمرين الآن.|Tu es en plein entraînement.|Estás en mitad del entreno.
+ansToday|Heute passt „{d}“.|“{d}” fits today.|Bugün “{d}” uygun.|يناسب اليوم «{d}».|Aujourd'hui, « {d} » convient.|Hoy toca «{d}».
+ansGroups|Am längsten her: {l}. Das passt heute.|Longest ago: {l}. That fits today.|En uzun zaman önce: {l}. Bugün uygun.|الأقدم: {l}. هذا مناسب اليوم.|Le plus ancien : {l}. Ça convient aujourd'hui.|Lo más antiguo: {l}. Encaja hoy.
+ansMonth|In den letzten 30 Tagen: {n} Trainingstage und {s} Arbeitssätze.|In the last 30 days: {n} training days and {s} working sets.|Son 30 günde: {n} antrenman günü ve {s} çalışma seti.|في آخر 30 يومًا: {n} أيام تدريب و{s} مجموعات عمل.|Ces 30 derniers jours : {n} jours d'entraînement et {s} séries de travail.|En los últimos 30 días: {n} días de entreno y {s} series efectivas.
+ansStallTip|Geh dort einmal 10 Prozent runter und arbeite dich wieder hoch.|Drop 10 percent there once and work back up.|Orada bir kez yüzde 10 düş ve tekrar yüksel.|خفّف 10 بالمئة مرة واحدة ثم ارتفع من جديد.|Baisse une fois de 10 pour cent, puis remonte.|Baja un 10 por ciento una vez y vuelve a subir.
+ansNoStall|Gerade hängst du nirgends fest.|You are not stuck anywhere right now.|Şu an hiçbir yerde takılmadın.|لست متوقفًا في أي تمرين الآن.|Tu ne stagnes nulle part en ce moment.|Ahora no estás estancado en nada.
+ansMissing|In deinem Plan fehlt: {l}.|Missing in your plan: {l}.|Planında eksik: {l}.|ينقص خطتك: {l}.|Il manque dans ton programme : {l}.|En tu plan falta: {l}.
+ansComplete|In deinem Plan ist jede Muskelgruppe dabei.|Your plan covers every muscle group.|Planında tüm kas grupları var.|خطتك تشمل كل المجموعات العضلية.|Ton programme couvre tous les groupes musculaires.|Tu plan incluye todos los grupos musculares.
+profile|Profil|Profile|Profil|الملف الشخصي|Profil|Perfil
+profileSub|Name, Bild, Figur|Name, picture, avatar|Ad, resim, karakter|الاسم والصورة والشخصية|Nom, photo, avatar|Nombre, foto, avatar
+dataSub|Einlesen, sichern, löschen|Import, back up, delete|İçe aktar, yedekle, sil|استيراد ونسخ وحذف|Importer, sauvegarder, supprimer|Importar, guardar, borrar
+signedOut|Nicht angemeldet|Not signed in|Giriş yapılmadı|لم تسجّل الدخول|Non connecté|Sin iniciar sesión
+connected|KI ist verbunden|AI is connected|Yapay zekâ bağlı|الذكاء الاصطناعي متصل|L'IA est connectée|La IA está conectada
+notConnected|Reden geht, KI noch nicht verbunden|Talking works, AI not connected yet|Konuşma çalışır, yapay zekâ bağlı değil|التحدث يعمل، الذكاء الاصطناعي غير متصل|Parler marche, IA pas connectée|Hablar funciona, IA sin conectar
+aiLink|Claude direkt verbinden|Connect Claude directly|Claude'u doğrudan bağla|ربط Claude مباشرة|Connecter Claude directement|Conectar Claude directamente
+aiLinkText|Dafür brauchst du ein Konto mit Guthaben bei Anthropic. Du zahlst nur, was du redest, meist deutlich unter 1 Cent pro Nachricht. Schlüssel erstellen, hier einfügen, fertig.|You need an account with credit at Anthropic. You only pay for what you use, usually well under 1 cent per message. Create a key, paste it here, done.|Anthropic'te bakiyeli bir hesap gerekir. Sadece kullandığın kadar ödersin, mesaj başına genelde 1 sentten çok daha az. Anahtar oluştur, buraya yapıştır.|تحتاج إلى حساب به رصيد لدى Anthropic. تدفع مقابل الاستخدام فقط، غالبًا أقل بكثير من سنت لكل رسالة. أنشئ مفتاحًا والصقه هنا.|Il faut un compte avec du crédit chez Anthropic. Tu paies à l'usage, souvent bien moins d'un centime par message. Crée une clé et colle-la ici.|Necesitas una cuenta con saldo en Anthropic. Pagas solo lo que usas, normalmente mucho menos de 1 céntimo por mensaje. Crea una clave y pégala aquí.
+aiGet|Schlüssel holen|Get a key|Anahtar al|احصل على مفتاح|Obtenir une clé|Obtener clave
+aiKey|Dein Schlüssel|Your key|Anahtarın|مفتاحك|Ta clé|Tu clave
+aiConnect|Testen und verbinden|Test and connect|Dene ve bağla|اختبار وربط|Tester et connecter|Probar y conectar
+aiUnlink|KI trennen, Schlüssel löschen|Disconnect AI, delete key|Yapay zekâyı ayır, anahtarı sil|افصل الذكاء الاصطناعي واحذف المفتاح|Déconnecter l'IA, supprimer la clé|Desconectar IA, borrar clave
+aiKeySafe|Der Schlüssel liegt verschlüsselt nur auf diesem Handy. Gib ihn nie weiter und setz bei Anthropic ein Monatslimit.|The key is stored encrypted on this phone only. Never share it and set a monthly limit at Anthropic.|Anahtar sadece bu telefonda şifreli durur. Kimseyle paylaşma ve Anthropic'te aylık limit koy.|يُحفظ المفتاح مشفرًا على هذا الهاتف فقط. لا تشاركه أبدًا وضع حدًا شهريًا لدى Anthropic.|La clé reste chiffrée sur ce téléphone. Ne la partage jamais et fixe une limite mensuelle chez Anthropic.|La clave queda cifrada solo en este móvil. No la compartas y pon un límite mensual en Anthropic.
+aiBadKey|Dieser Schlüssel geht nicht. Er fängt mit sk-ant- an.|This key doesn't work. It starts with sk-ant-.|Bu anahtar çalışmıyor. sk-ant- ile başlar.|هذا المفتاح لا يعمل. يبدأ بـ sk-ant-.|Cette clé ne marche pas. Elle commence par sk-ant-.|Esta clave no funciona. Empieza por sk-ant-.
+aiCrew|KI vom gemeinsamen Server|AI from the shared server|Ortak sunucudaki yapay zekâ|الذكاء الاصطناعي من الخادم المشترك|IA du serveur commun|IA del servidor común
+aiCrewText|Wenn deine Crew sie eingerichtet hat, brauchst du keinen Schlüssel.|If your crew has set it up, you don't need a key.|Ekibin kurduysa anahtara gerek yok.|إذا أعدّه فريقك فلا تحتاج إلى مفتاح.|Si ta crew l'a installée, pas besoin de clé.|Si tu crew la ha configurado, no necesitas clave.
+lookOwn|Selbst bauen oder Foto|Build your own or photo|Kendin yap ya da fotoğraf|صمّم بنفسك أو صورة|Créer la tienne ou photo|Crea la tuya o foto
+ownPic|Eigenes Bild|Own picture|Kendi resmin|صورتك|Ta photo|Tu foto
+picChoose|Bild aussuchen|Choose picture|Resim seç|اختر صورة|Choisir une photo|Elegir foto
+picOther|Anderes Bild|Different picture|Başka resim|صورة أخرى|Autre photo|Otra foto
+picTake|Foto machen|Take photo|Fotoğraf çek|التقط صورة|Prendre une photo|Hacer foto
+picDrop|Bild entfernen|Remove picture|Resmi kaldır|إزالة الصورة|Supprimer la photo|Quitar foto
+picText|Das Bild bleibt auf deinem Handy, bis du es für deine Crew freigibst.|The picture stays on your phone until you share it with your crew.|Ekibinle paylaşana kadar resim telefonunda kalır.|تبقى الصورة على هاتفك حتى تشاركها مع فريقك.|La photo reste sur ton téléphone tant que tu ne la partages pas.|La foto se queda en tu móvil hasta que la compartas con tu crew.
+picCrew|Crew darf mein Bild sehen|Crew can see my picture|Ekip resmimi görebilir|يمكن للفريق رؤية صورتي|La crew voit ma photo|La crew puede ver mi foto
+picCrewText|Sonst sehen sie deine Figur.|Otherwise they see your avatar.|Yoksa karakterini görürler.|وإلا سيرون شخصيتك.|Sinon, elle voit ton avatar.|Si no, ven tu avatar.
+l_ready|Fertige Figuren|Ready-made|Hazır karakterler|شخصيات جاهزة|Avatars prêts|Avatares listos
+l_kind|Frisur und Kopf|Hair and headwear|Saç ve baş|الشعر وغطاء الرأس|Coiffure et tête|Peinado y cabeza
+l_skin|Haut|Skin|Ten|البشرة|Peau|Piel
+l_hair|Haarfarbe|Hair colour|Saç rengi|لون الشعر|Couleur des cheveux|Color de pelo
+l_top|Shirt|Shirt|Tişört|القميص|T-shirt|Camiseta
+l_bg|Hintergrund|Background|Arka plan|الخلفية|Fond|Fondo
+l_beard|Bart|Beard|Sakal|لحية|Barbe|Barba
+l_glasses|Brille|Glasses|Gözlük|نظارة|Lunettes|Gafas
+p7|Wenn du mit der App redest, wandelt die Spracherkennung deines Handys die Stimme in Text um. Gymro speichert keinen Ton. Mit verbundener KI gehen der Text und deine Trainingswerte an Claude von Anthropic.|When you talk to the app, your phone's speech recognition turns your voice into text. Gymro stores no audio. With AI connected, the text and your training numbers go to Claude by Anthropic.|Uygulamayla konuşunca telefonunun konuşma tanıması sesi yazıya çevirir. Gymro ses saklamaz. Yapay zekâ bağlıysa yazı ve antrenman değerlerin Anthropic'in Claude'una gider.|عند التحدث يحوّل هاتفك الصوت إلى نص. لا يحفظ Gymro أي صوت. ومع ربط الذكاء الاصطناعي يُرسل النص وقيم تدريبك إلى Claude من Anthropic.|Quand tu parles, ton téléphone transforme ta voix en texte. Gymro ne garde aucun son. Avec l'IA connectée, le texte et tes valeurs d'entraînement vont à Claude d'Anthropic.|Cuando hablas, tu móvil convierte la voz en texto. Gymro no guarda audio. Con la IA conectada, el texto y tus datos de entreno van a Claude de Anthropic.
+tabProgress|Werte|Stats|Gelişim|التقدم|Progrès|Progreso
+auto2|Geführt|Guided|Rehberli|موجّه|Guidé|Guiado
+autoTitle|Geführtes Training|Guided workout|Rehberli antrenman|تمرين موجّه|Séance guidée|Entreno guiado
+autoRest|Rest geführt trainieren|Do the rest guided|Kalanı rehberli yap|أكمل الباقي موجّهًا|Finir en mode guidé|Seguir en modo guiado
+autoSum|{n} Sätze, geschätzt {m} min|{n} sets, estimated {m} min|{n} set, tahmini {m} dk|{n} مجموعات، تقديريًا {m} دقيقة|{n} séries, {m} min estimées|{n} series, {m} min estimados
+autoText|Die App führt dich durch: Ausführung, Pause, nächster Satz. In der Pause bestätigst du kurz.|The app leads you: lift, rest, next set. You confirm during the rest.|Uygulama seni yönlendirir: uygula, dinlen, sonraki set. Molada kısaca onaylarsın.|يقودك التطبيق: أداء، راحة، ثم المجموعة التالية. وتؤكد سريعًا أثناء الراحة.|L'appli te guide : effort, repos, série suivante. Tu confirmes pendant le repos.|La app te guía: ejecución, descanso, siguiente serie. Confirmas en el descanso.
+autoSay|Laut ansagen|Say it out loud|Sesli söyle|أعلن بصوت عالٍ|Annoncer à voix haute|Decirlo en voz alta
+autoSayText|Übung und Zeiten, solange die App offen ist.|Exercise and times while the app is open.|Uygulama açıkken hareket ve süreler.|التمرين والأوقات ما دام التطبيق مفتوحًا.|Exercice et temps, tant que l'appli est ouverte.|Ejercicio y tiempos mientras la app está abierta.
+autoTimes|Zeiten|Times|Süreler|الأوقات|Temps|Tiempos
+autoByApp|Bestimmt die App|Chosen by the app|Uygulama belirler|يحددها التطبيق|Choisis par l'appli|Los elige la app
+autoReset|App bestimmt|Let the app choose|Uygulama belirlesin|دع التطبيق يحدد|L'appli choisit|Que elija la app
+autoAll|Für alle gleich|Same for all|Hepsi için aynı|نفسها للكل|Pareil pour tous|Igual para todos
+autoAllText|Einmal einstellen, gilt für jede Übung|Set once, applies to every exercise|Bir kez ayarla, her hareket için geçerli|اضبطها مرة واحدة لكل التمارين|Un seul réglage pour tous les exercices|Un ajuste para todos los ejercicios
+autoWork|Ausführung|Lifting time|Uygulama süresi|مدة الأداء|Durée d'effort|Ejecución
+autoLeft|Noch {n} Sätze|{n} sets left|{n} set kaldı|بقي {n} مجموعات|Encore {n} séries|Quedan {n} series
+autoStop|Führung beenden|Stop guiding|Rehberi bitir|إيقاف التوجيه|Arrêter le guide|Parar la guía
+autoStopText|Dein Training läuft normal weiter. Nicht bestätigte Sätze bleiben offen.|Your workout goes on as normal. Unconfirmed sets stay open.|Antrenmanın normal devam eder. Onaylanmayan setler açık kalır.|يستمر تمرينك بشكل عادي. وتبقى المجموعات غير المؤكدة مفتوحة.|Ta séance continue normalement. Les séries non confirmées restent ouvertes.|Tu entreno sigue normal. Las series sin confirmar quedan abiertas.
+autoMore|noch {n} offen|{n} more open|{n} tane daha açık|بقي {n} للتأكيد|encore {n} à confirmer|quedan {n} por confirmar
+autoLeave|Weglassen|Leave out|Atla|تجاهل|Ignorer|Omitir
+autoSaveAll|Alle {n} so gemacht, speichern|Did all {n} like this, save|{n} seti böyle yaptım, kaydet|أديت كل الـ{n} هكذا، احفظ|Les {n} faites ainsi, enregistrer|Hice las {n} así, guardar
+oneMin|1 Minute|1 minute|1 dakika|دقيقة واحدة|1 minute|1 minuto
+nMin|{n} Minuten|{n} minutes|{n} dakika|{n} دقائق|{n} minutes|{n} minutos
+nSec|{n} Sekunden|{n} seconds|{n} saniye|{n} ثانية|{n} secondes|{n} segundos
+sayWork|{x}. {s}. Los!|{x}. {s}. Go!|{x}. {s}. Başla!|{x}. {s}. ابدأ!|{x}. {s}. C'est parti !|{x}. {s}. ¡Vamos!
+sayRest|Pause, {s}. Danach {x}.|Rest, {s}. Then {x}.|Dinlen, {s}. Sonra {x}.|راحة، {s}. بعدها {x}.|Repos, {s}. Ensuite {x}.|Descanso, {s}. Luego {x}.
+sayPrep|Gleich kommt {x}.|Next up: {x}.|Sırada {x}.|التالي {x}.|Prochain : {x}.|Ahora viene {x}.
+tourTitle|Kurze Einführung|Quick tour|Kısa tur|جولة سريعة|Visite rapide|Visita rápida
+tourOf|{a} von {b}|{a} of {b}|{a}/{b}|{a} من {b}|{a} sur {b}|{a} de {b}
+tourNext|Weiter|Next|İleri|التالي|Suivant|Siguiente
+tourSkip|Überspringen|Skip|Geç|تخطٍّ|Passer|Saltar
+tourStart|Hier startest du|Start here|Buradan başla|ابدأ من هنا|Commence ici|Empieza aquí
+tourStartT|Satz machen, einmal tippen, fertig. Die Pause läuft von selbst.|Do your set, tap once, done. The rest timer starts by itself.|Seti yap, bir kez dokun, tamam. Mola kendiliğinden başlar.|أدِّ المجموعة واضغط مرة واحدة. وتبدأ الراحة تلقائيًا.|Fais ta série, touche une fois, c'est tout. Le repos démarre seul.|Haz la serie, toca una vez y listo. El descanso empieza solo.
+tourAuto|Oder lass dich führen|Or let it guide you|Ya da yönlendirsin|أو دع التطبيق يقودك|Ou laisse-toi guider|O déjate guiar
+tourAutoT|Die App sagt dir Übung, Ausführung und Pause an. Die Zeiten kannst du vorher einstellen.|The app calls out exercise, lifting time and rest. You can set the times first.|Uygulama hareketi, süreyi ve molayı söyler. Süreleri önceden ayarlayabilirsin.|يخبرك التطبيق بالتمرين ومدة الأداء والراحة. ويمكنك ضبط الأوقات مسبقًا.|L'appli annonce l'exercice, l'effort et le repos. Tu peux régler les temps avant.|La app te dice ejercicio, ejecución y descanso. Puedes ajustar los tiempos antes.
+tourTalk|Einfach reden|Just talk|Sadece konuş|تحدّث فقط|Parle, tout simplement|Solo habla
+tourTalkT|Sag, was du gemacht hast. Die App trägt es ein.|Say what you did. The app logs it.|Ne yaptığını söyle. Uygulama kaydeder.|قل ماذا فعلت، والتطبيق يسجّله.|Dis ce que tu as fait. L'appli le note.|Di lo que has hecho. La app lo apunta.
+tourProgress|Deine Werte|Your stats|Gelişimin|أرقامك|Tes progrès|Tus datos
+tourProgressT|Rekorde, Kurven und alle alten Trainings.|Records, charts and all past workouts.|Rekorlar, grafikler ve eski antrenmanların.|الأرقام القياسية والرسوم وكل تمارينك السابقة.|Records, courbes et toutes tes séances passées.|Récords, gráficas y todos tus entrenos pasados.
+tourCrew|Deine Freunde|Your friends|Arkadaşların|أصدقاؤك|Tes amis|Tus amigos
+tourCrewT|Hier lädst du Freunde ein und siehst, wer trainiert hat.|Invite friends here and see who trained.|Arkadaşlarını buradan davet et, kim antrenman yaptı gör.|ادعُ أصدقاءك من هنا وشاهد من تمرّن.|Invite tes amis ici et vois qui s'est entraîné.|Invita a tus amigos aquí y mira quién ha entrenado.
+tourDuel|Gegeneinander|Head to head|Birbirinize karşı|واحد ضد واحد|Face à face|Cara a cara
+tourDuelT|Fordere jemanden heraus. Geht auch zu zweit an einem Handy.|Challenge someone. Also works for two on one phone.|Birine meydan oku. Tek telefonda iki kişi de olur.|تحدَّ شخصًا آخر. ويمكن لاثنين على هاتف واحد.|Défie quelqu'un. Marche aussi à deux sur un téléphone.|Reta a alguien. También sirve para dos en un móvil.
+tourPlan|Dein Plan|Your plan|Planın|خطتك|Ton programme|Tu plan
+tourPlanT|Tage, Übungen, Sätze und Pausen. Alles lässt sich ändern.|Days, exercises, sets and rests. You can change it all.|Günler, hareketler, setler ve molalar. Hepsi değiştirilebilir.|الأيام والتمارين والمجموعات والراحة. وكلها قابلة للتغيير.|Jours, exercices, séries et repos. Tout se modifie.|Días, ejercicios, series y descansos. Todo se puede cambiar.
+tourMe|Du und deine App|You and your app|Sen ve uygulaman|أنت وتطبيقك|Toi et ton appli|Tú y tu app
+tourMeT|Eigenes Bild oder Figur, Anmelden, Sprache und KI. Die Einführung findest du hier wieder.|Your photo or avatar, sign-in, language and AI. You can replay this tour here.|Kendi resmin veya karakterin, giriş, dil ve yapay zekâ. Bu turu da burada bulursun.|صورتك أو شخصيتك وتسجيل الدخول واللغة والذكاء الاصطناعي. وتجد هذه الجولة هنا أيضًا.|Ta photo ou ton avatar, connexion, langue et IA. Tu retrouves cette visite ici.|Tu foto o avatar, inicio de sesión, idioma e IA. Aquí puedes repetir esta visita.

@@ -12,6 +12,7 @@ import { cfg, ex, get, getLive, put, remove, setCfg, setsOf, useStore } from '..
 import { getTimer, phaseLen, shift, skipPhase, startGuided, startRest, stopTimer, useTick, useTimer } from '../timer';
 import { ArtLive, ArtStill, CountUp, RecordArt, Tally } from '../ui/art';
 import * as I from '../ui/icons';
+import { AutoRun } from './auto';
 import { ask, Btn, buzz, Chip, Fade, Field, IconBtn, In, Row, Sheet, SheetBody, Stepper, Tap, toast, Tx } from '../ui/kit';
 import { nav, useBack } from '../ui/nav';
 import { F, INK, useC } from '../ui/theme';
@@ -41,7 +42,7 @@ export default function Live() {
   const done = A.doneOf(it), body = e.art === 'body', step = e.step || 1;
   const last = A.lastSession(it.ex), lw = last?.sets.filter(isWork) ?? [], ls = lw[Math.min(done, lw.length - 1)], hasL = done < lw.length;
   const save = (sec?: number, noRest?: boolean) => { const r = A.saveSet(sec, noRest); if (!r) return; buzz(r.record ? 'big' : 'ok'); setSaved(Date.now()); if (r.record) setRec(r.record); };
-  const showRest = !!timer && !peek && !rec;
+  const showRest = !!timer && !peek && !rec && !l.auto;
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>
       {cfg().awake && <Awake />}
@@ -72,15 +73,17 @@ export default function Live() {
         <Row style={{ gap: 8 }}>
           <Btn size="s" kind={l.type === 'w' ? 'ink' : 'soft'} title={t('warmup')} onPress={() => A.setType(l.type === 'w' ? 'n' : 'w')} style={{ flex: 1 }} />
           <Btn size="s" kind={l.type === 'd' ? 'ink' : 'soft'} title={t('drop')} onPress={() => A.setType(l.type === 'd' ? 'n' : 'd')} style={{ flex: 1 }} />
-          <Btn size="s" kind="soft" title={t('allEx')} onPress={() => setList(true)} style={{ flex: 1.2 }} />
+          <Btn size="s" kind="soft" icon={<I.Mic color={C.ink} size={18} />} title={t('talk')} onPress={() => nav.push('talk', { auto: true })} style={{ flex: 1.2 }} />
         </Row>
       </View>
       {!!timer && peek && <Tap label={t('tRest')} onPress={() => setPeek(false)} style={{ position: 'absolute', top: ins.top + 56, alignSelf: 'center', backgroundColor: INK, borderRadius: 22, paddingHorizontal: 18, minHeight: 44, justifyContent: 'center' }}><MiniClock /></Tap>}
       {showRest && <Rest key={timer.start} onPeek={() => setPeek(true)} onSave={() => save(undefined, true)} saved={saved} />}
+      {!!l.auto && !rec && <AutoRun l={l} onRec={setRec} onEnd={finish} onOut={() => nav.pop()} />}
       {rec && <Record r={rec} onClose={() => setRec(undefined)} />}
       <Sheet open={list} onClose={() => setList(false)} title={l.day ?? t('freeWorkout')} full><ExList onClose={() => setList(false)} onAdd={() => { setList(false); add(); }} onEnd={() => { setList(false); setTimeout(finish, 250); }} /></Sheet>
       <Sheet open={more} onClose={() => setMore(false)} title={exName(e)}><SheetBody>
         <Btn kind="soft" icon={<I.Play color={C.ink} size={20} />} title={t('guidedStart')} onPress={() => { setMore(false); startGuided(Math.max(1, it.sets - done), e.hold ? it.sec ?? 30 : e.work ?? workSeconds(it.lo, it.hi), it.rest, exName(e)); }} />
+        <Btn kind="soft" icon={<I.Timer color={C.ink} size={20} />} title={t('autoRest')} onPress={() => { setMore(false); nav.push('auto'); }} />
         <Btn kind="soft" icon={<I.Swap color={C.ink} size={20} />} title={t('swapEx')} onPress={() => { setMore(false); nav.push('catalog', { pick: true, single: true, like: it.ex, onPick: (ids: string[]) => A.swapItem(l.cur, ids[0]) }); }} />
         <Btn kind="soft" icon={<I.Go color={C.ink} size={20} />} title={t('skipEx')} onPress={() => { setMore(false); if (l.cur < l.items.length - 1) A.goTo(l.cur + 1); else toast(t('lastEx')); }} />
         <Btn kind={it.ss ? 'ink' : 'soft'} icon={<I.Link color={it.ss ? C.bg : C.ink} size={20} />} title={it.ss ? t('superOff') : t('superOn')} disabled={l.cur >= l.items.length - 1} onPress={() => A.patchItem(l.cur, { ss: !it.ss })} />

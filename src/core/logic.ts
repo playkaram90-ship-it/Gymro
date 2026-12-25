@@ -189,3 +189,24 @@ export function stalled(ex: Exercise, sessions: Session[], bw: (d: string) => nu
   if (v.length < 5) return false;
   return Math.max(...v.slice(-4)) <= Math.max(...v.slice(0, -4));
 }
+
+/** Ganzes Training am Stück: Ausführung und Pause für jeden offenen Satz. Supersätze wechseln ohne Pause, nur mit kurzem Umbau. */
+export type AutoItem = { sets: number; done: number; work: number; rest: number; ss?: boolean };
+export type AutoStep = { kind: PhaseKind; s: number; item: number; n: number };
+export function autoPlan(items: AutoItem[], prep = 5): AutoStep[] {
+  const o: AutoStep[] = [], move = Math.max(5, prep); if (prep > 0) o.push({ kind: 'prep', s: prep, item: 0, n: 0 });
+  for (let a = 0; a < items.length;) {
+    let b = a; while (items[b].ss && b < items.length - 1) b++;
+    const g = items.slice(a, b + 1), max = Math.max(...g.map(x => x.sets));
+    for (let n = 1; n <= max; n++) {
+      let last: AutoItem | null = null;
+      g.forEach((x, k) => { if (n <= x.done || n > x.sets) return; if (last) o.push({ kind: 'prep', s: move, item: 0, n: 0 }); o.push({ kind: 'work', s: x.work, item: a + k, n }); last = x; });
+      if (last) { const r = (last as AutoItem).rest; o.push(r > 0 ? { kind: 'rest', s: r, item: 0, n: 0 } : { kind: 'prep', s: move, item: 0, n: 0 }); }
+    }
+    a = b + 1;
+  }
+  while (o.length && o[o.length - 1].kind !== 'work') o.pop();
+  // Pausen zeigen, was danach kommt
+  for (let i = o.length - 2; i >= 0; i--) if (o[i].kind !== 'work') { o[i].item = o[i + 1].item; o[i].n = o[i + 1].n; }
+  return o;
+}

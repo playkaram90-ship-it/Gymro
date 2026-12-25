@@ -12,7 +12,7 @@ const D = (n: number) => { const d = new Date(Date.now() + n * 864e5); return d.
 const training = (id: string, date: string, ex: string, kg: number | null, reps: number, extra = {}) => { const e = Date.now(); return [row('workout', id, { date, start: e - 36e5, end: e, note: 'geheim', ...extra }), ...[1, 2, 3].map(i => row('set', id + i, { w: id, ex, type: 'n', kg, reps }))]; };
 before(async () => {
   await db.exec(`create role anon; create role authenticated; create role service_role; create schema auth; create table auth.users (id uuid primary key); create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('request.uid', true), '')::uuid $$; grant usage on schema auth, public to anon, authenticated, service_role; grant execute on function auth.uid() to anon, authenticated;`);
-  await db.exec(fs.readFileSync(new URL('../supabase/migrations/0001_gymro.sql', import.meta.url), 'utf8'));
+  await db.exec(fs.readFileSync(new URL('../supabase/migrations/0001_gymro.sql', import.meta.url), 'utf8')); await db.exec(fs.readFileSync(new URL('../supabase/migrations/0002_bild.sql', import.meta.url), 'utf8'));
   for (const [u, n] of [[A, 'Ada'], [B, 'Ben'], [X, 'Fremd']]) { await db.query('insert into auth.users values ($1)', [u]); await as(u, 'insert into profiles (id, name, goal) values ($1, $2, 2)', [u, n]); }
   const c = (await as(A, `select * from new_crew('Montag')`))[0]; crew = c.id; code = c.code;
 });

@@ -1,8 +1,8 @@
 import N from '../modules/gymro-native';
-import { isRecord, nextStep, phaseAt, rankDays, stalled, topSet, weightAt, e1rm, isWork, diffDays, type Session } from './core/logic';
+import { autoPlan, workSeconds, isRecord, nextStep, phaseAt, rankDays, stalled, topSet, weightAt, e1rm, isWork, diffDays, type Session } from './core/logic';
 import type { Exercise, PlanDay, PlanItem, SetRow, SetType, Workout } from './core/types';
 import { activePlan, all, cfg, ex, get, getLive, lastByGroup, put, remove, sessionsOf, setLive, setsOf, today, trainings, uuid, weekDates, type Live, type LiveItem } from './store';
-import { getTimer, startRest, stopTimer } from './timer';
+import { startAuto, getTimer, startRest, stopTimer } from './timer';
 import { exName, kgText, repsText, secText, t, ago } from './i18n';
 
 export const bwAt = (d = today()) => weightAt(all('body'), d);
@@ -81,6 +81,21 @@ export function finishWorkout(): string | null {
   put('workout', { ...w, end: Date.now(), recs: l.recs, avgRest: l.rests.length ? Math.round(l.rests.reduce((a, b) => a + b, 0) / l.rests.length) : undefined } as Workout); setLive(null); widget(); return w.id;
 }
 export function discardWorkout() { const l = getLive(); if (!l) return; for (const s of setsOf(l.w)) remove('set', s.id); remove('workout', l.w); stopTimer(); setLive(null); widget(); }
+/* Geführtes Training: Zeiten kommen aus dem Plan oder aus der eigenen Einstellung */
+export function tempo(id: string, lo: number | null, hi: number | null, rest: number, sec?: number | null): [number, number] { const e = ex(id)!; return cfg().tempo[id] ?? [e.hold ? sec ?? lo ?? 30 : e.work ?? workSeconds(lo, hi), rest]; }
+export const liveSteps = (l: Live) => autoPlan(l.items.map(x => { const [work, rest] = tempo(x.ex, x.lo, x.hi, x.rest, x.sec); return { sets: x.sets, done: doneOf(x), work, rest, ss: x.ss }; }), cfg().prep);
+export function beginAuto() {
+  const l = getLive(); if (!l) return; const p = liveSteps(l); if (!p.length) return; stopTimer();
+  setLive({ ...l, type: 'n', restFrom: undefined, cur: p[0].item, auto: { plan: p.flatMap((x, i) => (x.kind === 'work' ? [{ i, item: l.items[x.item].id, n: x.n, s: x.s }] : [])), ok: [] } });
+  startAuto(p.map(x => ({ kind: x.kind, s: x.s, item: l.items[x.item].id, n: x.n, text: nextText(l, x.item) })));
+}
+export const endAuto = () => { stopTimer(); upd(l => ({ ...l, auto: undefined, restFrom: undefined })); };
+/** Trägt einen gemachten Satz ein. Ohne v wird er weggelassen. Von selbst speichert die App hier nichts. */
+export function saveAuto(k: number, v?: { kg: number | null; reps: number | null; sec: number }): SaveResult | null {
+  const l = getLive(), w = l?.auto?.plan.find(x => x.i === k); if (!l?.auto || !w || l.auto.ok.includes(k)) return null; const auto = { ...l.auto, ok: [...l.auto.ok, k] }, i = l.items.findIndex(x => x.id === w.item); let r: SaveResult | null = null;
+  if (v && i >= 0) { const it = l.items[i], hold = ex(it.ex)?.hold; setLive({ ...l, cur: i, type: 'n', restFrom: undefined, items: l.items.map((x, n) => (n === i ? { ...x, kg: v.kg, reps: hold ? x.reps : v.reps } : x)) }); r = saveSet(hold ? v.sec : undefined, true); if (!r) return null; }
+  upd(x => ({ ...x, restFrom: undefined, auto })); return r;
+}
 export const recsOf = (w: Workout): string[] => (w as Workout & { recs?: string[] }).recs ?? [];
 export const avgRest = (w: Workout) => (w as Workout & { avgRest?: number }).avgRest;
 

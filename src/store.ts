@@ -11,10 +11,10 @@ const KINDS: Kind[] = ['workout', 'set', 'body', 'goal', 'plan', 'pause', 'exerc
 /** Fotos bleiben immer auf dem Handy. */
 export const LOCAL_ONLY: Kind[] = ['photo'];
 export type Vis = 'none' | 'crew' | 'duel';
-export type Settings = { name: string; avatar: number; goal: number; lang: string; theme: 'auto' | 'light' | 'dark'; sound: boolean; vibrate: boolean; awake: boolean; prep: number; onboarded: boolean; music: boolean; health: boolean; ai: boolean; favs: string[]; vis: { workouts: Vis; records: Vis; live: Vis; music: Vis }; url: string; key: string };
+export type Settings = { name: string; avatar: number; goal: number; lang: string; theme: 'auto' | 'light' | 'dark'; sound: boolean; vibrate: boolean; awake: boolean; prep: number; onboarded: boolean; music: boolean; health: boolean; ai: boolean; aiBody: boolean; speak: boolean; pic: string; picCrew: boolean; favs: string[]; tempo: Record<string, [number, number]>; say: boolean; toured: boolean; vis: { workouts: Vis; records: Vis; live: Vis; music: Vis }; url: string; key: string };
 export type LiveItem = { id: string; ex: string; sets: number; lo: number | null; hi: number | null; rest: number; note?: string; ss?: boolean; kg: number | null; reps: number | null; sec: number | null; why?: string };
-export type Live = { w: string; start: number; day?: string; items: LiveItem[]; cur: number; type: 'n' | 'w' | 'd'; restFrom?: number; rests: number[]; recs: string[] };
-const DEF: Settings = { name: '', avatar: 0, goal: 3, lang: '', theme: 'auto', sound: true, vibrate: true, awake: true, prep: 5, onboarded: false, music: false, health: false, ai: false, favs: [], vis: { workouts: 'crew', records: 'crew', live: 'none', music: 'none' }, url: '', key: '' };
+export type Live = { w: string; start: number; day?: string; items: LiveItem[]; cur: number; type: 'n' | 'w' | 'd'; restFrom?: number; rests: number[]; recs: string[]; auto?: { plan: { i: number; item: string; n: number; s: number }[]; ok: number[] } };
+const DEF: Settings = { name: '', avatar: 0, goal: 3, lang: '', theme: 'auto', sound: true, vibrate: true, awake: true, prep: 5, onboarded: false, music: false, health: false, ai: false, aiBody: false, speak: false, pic: '', picCrew: false, favs: [], tempo: {}, say: true, toured: false, vis: { workouts: 'crew', records: 'crew', live: 'none', music: 'none' }, url: '', key: '' };
 
 type State = { [K in Kind]: Map<string, Kinds[K]> };
 const empty = (): State => Object.fromEntries(KINDS.map(k => [k, new Map()])) as unknown as State;

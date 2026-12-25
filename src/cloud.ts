@@ -12,7 +12,7 @@ import { exName, lang, t, type Key } from './i18n';
 import { aiContext } from './core/report';
 import { level } from './badges';
 
-export type Profile = { id: string; name: string; avatar: number; level: number; fav: string | null; goal: number };
+export type Profile = { id: string; name: string; avatar: number; level: number; fav: string | null; goal: number; pic?: string | null };
 export type FeedItem = { id: string; user_id: string; kind: 'workout' | 'record'; at: string; data: { date: string; day?: string; min?: number; sets?: number; ex?: string[] | string; kg?: number | null; reps?: number | null; sec?: number | null }; reactions: { id: string; user_id: string; type: string; text: string | null }[] };
 export type Player = { user_id: string; team: number; accepted: boolean; points: number | null; place: number | null; confirmed_by: string[] };
 export type Duel = { id: string; crew_id: string; creator: string; kind: 'strength' | 'progress' | 'consistency' | 'reps'; ex: string | null; ex_name: string | null; starts: string; ends: string; stake: string | null; challenge: boolean; duel_players: Player[] };
@@ -63,17 +63,17 @@ export async function deleteAccount() { if (!sb) return; must(await sb.rpc('dele
 async function firstSync() {
   const id = me(); if (!id || !sb) return; if (getKv('uid') !== id) { setKv('uid', id); setKv('rev', '0'); allDirty(); }
   const g = c.session!.user.user_metadata as { full_name?: string; name?: string }; const old = (await sb.from('profiles').select('*').eq('id', id).maybeSingle()).data;
-  if (old) setCfg({ name: cfg().name || old.name, ...(cfg().name ? {} : { avatar: old.avatar, goal: old.goal, vis: { ...cfg().vis, ...old.vis } }) }); else if (!cfg().name) setCfg({ name: (g.full_name ?? g.name ?? '').split(' ')[0].slice(0, 40) });
+  if (old) setCfg({ name: cfg().name || old.name, ...(cfg().name ? {} : { avatar: old.avatar, ...(old.pic && !cfg().pic ? { pic: old.pic, picCrew: true } : {}), goal: old.goal, vis: { ...cfg().vis, ...old.vis } }) }); else if (!cfg().name) setCfg({ name: (g.full_name ?? g.name ?? '').split(' ')[0].slice(0, 40) });
   await saveProfile(); await sync();
 }
-export async function saveProfile() { const id = me(); if (!sb || !id) return; const s = cfg(), row = { name: s.name, avatar: s.avatar, level: level().n, goal: s.goal, fav: usedEx()[0] ? exName(ex(usedEx()[0])).slice(0, 80) : null, vis: s.vis }; const u = await sb.from('profiles').update(row).eq('id', id).select('id'); if (!u.error && !u.data.length) await sb.from('profiles').insert({ id, ...row }); }
+export async function saveProfile() { const id = me(); if (!sb || !id) return; const s = cfg(), row = { name: s.name, avatar: s.avatar, level: level().n, goal: s.goal, fav: usedEx()[0] ? exName(ex(usedEx()[0])).slice(0, 80) : null, vis: s.vis, pic: s.pic && s.picCrew ? s.pic : null }; const u = await sb.from('profiles').update(row).eq('id', id).select('id'); if (!u.error && !u.data.length) await sb.from('profiles').insert({ id, ...row }); }
 let running: Promise<void> | null = null, again = false;
 export function sync(): Promise<void> { if (!sb || !me()) return Promise.resolve(); if (running) { again = true; return running; } running = (async () => { set({ busy: true }); try { do { again = false; await up(); await down(); } while (again); await refresh(); set({ online: true, last: Date.now() }); } catch (e) { set({ online: false }); throw e; } finally { set({ busy: false }); running = null; } })(); return running; }
 async function up() { for (;;) { const r = dirtyDocs(200); if (!r.length) return; must(await sb!.rpc('push_rows', { items: r.map(x => ({ kind: x.kind, id: x.id, data: JSON.parse(x.data), upd: x.upd })) })); cleanDocs(r); } }
 async function down() { for (;;) { const rev = Number(getKv('rev') ?? 0), r = must(await sb!.from('rows').select('kind,id,data,upd,rev').gt('rev', rev).order('rev').limit(500)) ?? []; if (!r.length) return; merge(r.map(x => ({ kind: x.kind, id: x.id, data: x.data, upd: Number(x.upd) }))); setKv('rev', String(r[r.length - 1].rev)); if (r.length < 500) return; } }
 export async function refresh() {
   if (!sb || !me()) return; const mine = cloudDuels(); await Promise.all(mine.map(d => sb!.rpc('duel_refresh', { d: d.id })));
-  const [crews, members, people, feed, duels, live] = await Promise.all([sb.from('crews').select('id,name,code,owner').order('created_at'), sb.from('crew_members').select('crew_id,user_id'), sb.from('profiles').select('id,name,avatar,level,fav,goal'), sb.from('feed').select('id,user_id,kind,at,data,reactions(id,user_id,type,text)').order('at', { ascending: false }).limit(60), sb.from('duels').select('id,crew_id,creator,kind,ex,ex_name,starts,ends,stake,challenge,duel_players(user_id,team,accepted,points,place,confirmed_by)').order('ends', { ascending: false }).limit(40), sb.rpc('live_now')]);
+  const [crews, members, people, feed, duels, live] = await Promise.all([sb.from('crews').select('id,name,code,owner').order('created_at'), sb.from('crew_members').select('crew_id,user_id'), sb.from('profiles').select('id,name,avatar,level,fav,goal,pic'), sb.from('feed').select('id,user_id,kind,at,data,reactions(id,user_id,type,text)').order('at', { ascending: false }).limit(60), sb.from('duels').select('id,crew_id,creator,kind,ex,ex_name,starts,ends,stake,challenge,duel_players(user_id,team,accepted,points,place,confirmed_by)').order('ends', { ascending: false }).limit(40), sb.rpc('live_now')]);
   set({ crews: must(crews) ?? [], members: must(members) ?? [], people: Object.fromEntries((must(people) ?? []).map(p => [p.id, p])), feed: (must(feed) ?? []) as unknown as FeedItem[], duels: (must(duels) ?? []) as unknown as Duel[], live: (must(live) ?? []) as LiveRow[] });
 }
 const act = async (f: () => PromiseLike<{ data: any; error: unknown }>) => { if (!sb) throw new Oops(t('error')); let r; try { r = await f(); } catch (e) { return fail(e); } const d = must(r); await refresh().catch(() => {}); return d; };
@@ -95,9 +95,6 @@ export async function pulse() {
   let m: { title: string; artist: string; app: string } | null = null; if (cfg().music && cfg().vis.music !== 'none') try { m = N?.nowPlaying() ?? null; } catch {}
   sent = true; await sb.rpc('set_live', { s: new Date(l!.start).toISOString(), x: l!.items[l!.cur] ? exName(ex(l!.items[l!.cur].ex)) : null, mt: m?.title ?? null, ma: m?.artist ?? null, mp: m?.app ?? null });
 }
-/* KI über den eigenen Server */
-export const aiReady = () => !!sb && !!me() && cfg().ai;
+/* KI über den gemeinsamen Server */
 export type Change = { day: string; exercise: string; sets: number; reps_min: number; reps_max: number; reason: string };
-async function ai<T>(body: object): Promise<T> { if (!sb) throw new Oops(t('error')); const { data, error } = await sb.functions.invoke('coach', { body: { lang: lang(), ...body } }); if (error) { let k = ''; try { k = (await (error as { context?: Response }).context?.json())?.error ?? ''; } catch {} const m: Record<string, Key> = { limit: 'aiLimit', not_set_up: 'aiOff', key: 'aiOff', credit: 'aiCredit', busy: 'tooMany' }; throw new Oops(t(m[k] ?? (k ? 'aiFail' : 'offline'))); } return data as T; }
-export const aiCoach = (text: string, withBody: boolean) => ai<{ answer: string; changes: Change[] }>({ mode: 'coach', text, context: aiContext(withBody) });
-export const aiEntry = async (text: string) => (await ai<{ items: { exercise_id: string | null; said: string; kg: number | null; reps: number[] }[] }>({ mode: 'entry', text, exercises: [...new Set([...usedEx(), ...exercises().filter(e => !e.ext).map(e => e.id)])].slice(0, 400).map(id => [id, exName(ex(id))]) })).items;
+export async function aiServer<T>(body: object): Promise<T> { if (!sb) throw new Oops(t('error')); const { data, error } = await sb.functions.invoke('coach', { body: body as Record<string, unknown> }); if (error) { let k = ''; try { k = (await (error as { context?: Response }).context?.json())?.error ?? ''; } catch {} const m: Record<string, Key> = { limit: 'aiLimit', not_set_up: 'aiOff', key: 'aiOff', credit: 'aiCredit', busy: 'tooMany' }; throw new Oops(t(m[k] ?? (k ? 'aiFail' : 'offline'))); } return data as T; }

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, KeyboardAvoidingView, Modal, Pressable, ScrollView, StyleSheet, Text, TextInput, useWindowDimensions, View, type StyleProp, type TextInputProps, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
 import Animated, { Easing, FadeIn, FadeInDown, FadeInUp, interpolate, runOnJS, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring, withTiming } from 'react-native-reanimated';
 import { Gesture, GestureDetector, GestureHandlerRootView } from 'react-native-gesture-handler';
@@ -57,15 +57,20 @@ export function Chips<T extends string | number>({ items, value, onChange, dark,
 }
 /** Umschalter mit gleitendem Feld. */
 export function Seg<T extends string>({ items, value, onChange, fg, bg }: { items: [T, string][]; value: T; onChange: (v: T) => void; fg?: string; bg?: string }) {
-  const C = useC(), [w, setW] = useState(0), i = Math.max(0, items.findIndex(x => x[0] === value)), x = useSharedValue(i), one = w ? (w - 8) / items.length : 0;
-  useEffect(() => { x.value = withSpring(i, SPRING); }, [i]);
-  const a = useAnimatedStyle(() => ({ transform: [{ translateX: x.value * one }] }));
-  const f = fg ?? C.ink, b = bg ?? C.bg;
+  const C = useC(), n = items.length, [w, setW] = useState(0), i = Math.max(0, items.findIndex(x => x[0] === value)), x = useSharedValue(i), one = w ? (w - 8) / n : 0, near = useSharedValue(i), held = useSharedValue(0), [hot, setHot] = useState<number | null>(null);
+  useEffect(() => { near.value = i; x.value = withSpring(i, SPRING); }, [i]);
+  const a = useAnimatedStyle(() => ({ transform: [{ translateX: x.value * one }, { scale: 1 + held.value * 0.05 }] }));
+  const f = fg ?? C.ink, b = bg ?? C.bg, over = (k: number) => { buzz(); setHot(k); }, last = useRef({ items, value, onChange, i }); last.current = { items, value, onChange, i };
+  const end = (k: number, ok: boolean) => { const l = last.current; setHot(null); if (!ok) { near.value = l.i; x.value = withSpring(l.i, SPRING); } else if (l.items[k][0] !== l.value) l.onChange(l.items[k][0]); };
+  const pan = useMemo(() => Gesture.Pan().activeOffsetX([-10, 10]).failOffsetY([-14, 14]).onStart(() => { held.value = withSpring(1, SPRING); })
+    .onUpdate(e => { x.value = Math.max(0, Math.min(n - 1, (e.x - 4) / Math.max(1, one) - 0.5)); const k = Math.round(x.value); if (k !== near.value) { near.value = k; runOnJS(over)(k); } })
+    .onFinalize((_e, ok) => { held.value = withSpring(0, SPRING); x.value = withSpring(near.value, SPRING); runOnJS(end)(near.value, ok); }), [one, n]);
+  const sel = hot ?? i;
   return (
-    <View onLayout={e => setW(e.nativeEvent.layout.width)} style={{ direction: 'ltr', flexDirection: 'row', backgroundColor: fg ? 'rgba(0,0,0,.18)' : C.soft, borderRadius: 18, padding: 4 }}>
+    <GestureDetector gesture={pan}><View collapsable={false} onLayout={e => setW(e.nativeEvent.layout.width)} style={{ direction: 'ltr', flexDirection: 'row', backgroundColor: fg ? 'rgba(0,0,0,.18)' : C.soft, borderRadius: 18, padding: 4 }}>
       {one > 0 && <Animated.View style={[{ position: 'absolute', top: 4, left: 4, width: one, bottom: 4, borderRadius: 14, backgroundColor: f }, a]} />}
-      {items.map(([v, s]) => <Pressable key={v} accessibilityRole="tab" accessibilityState={{ selected: v === value }} onPress={() => { buzz(); onChange(v); }} style={{ flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}><Tx v="b" numberOfLines={1} adjustsFontSizeToFit c={v === value ? b : f} style={{ fontSize: 15 }}>{s}</Tx></Pressable>)}
-    </View>
+      {items.map(([v, s], k) => <Pressable key={v} accessibilityRole="tab" accessibilityState={{ selected: v === value }} onPress={() => { buzz(); onChange(v); }} style={{ flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}><Tx v="b" numberOfLines={1} adjustsFontSizeToFit c={k === sel ? b : f} style={{ fontSize: 15 }}>{s}</Tx></Pressable>)}
+    </View></GestureDetector>
   );
 }
 export function Toggle({ title, sub, on, onChange }: { title: string; sub?: string; on: boolean; onChange: (b: boolean) => void }) {

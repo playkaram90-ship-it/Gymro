@@ -5,6 +5,7 @@ create table profiles (
   id uuid primary key references auth.users on delete cascade,
   name text not null default '' check (char_length(name) <= 40),
   avatar int not null default 0, level int not null default 0, goal int not null default 3 check (goal between 1 and 7),
+  pic text check (char_length(pic) < 60000 and pic like 'data:image/jpeg;base64,%'), -- nur gefüllt, wenn der Nutzer sein Bild für die Crew freigibt
   fav text check (char_length(fav) <= 80), vis jsonb not null default '{"workouts":"crew","records":"crew","live":"none","music":"none"}',
   created_at timestamptz not null default now());
 
@@ -66,7 +67,7 @@ create policy l_del on live_status for delete to authenticated using (user_id = 
 
 revoke all on all tables in schema public from anon, authenticated;
 grant select on profiles, rows, crews, crew_members, duels, feed, reactions to authenticated;
-grant insert (id, name, avatar, level, goal, fav, vis), update (name, avatar, level, goal, fav, vis) on profiles to authenticated;
+grant insert (id, name, avatar, level, goal, fav, vis, pic), update (name, avatar, level, goal, fav, vis, pic) on profiles to authenticated;
 -- Startwert und Rohwert bleiben auf dem Server: daraus ließe sich das Körpergewicht zurückrechnen.
 grant select (duel_id, user_id, team, accepted, points, place, confirmed_by) on duel_players to authenticated;
 -- Musik läuft nur über live_now(), weil sie eine eigene Freigabe hat.

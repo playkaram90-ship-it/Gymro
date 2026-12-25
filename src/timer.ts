@@ -1,12 +1,12 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import N from '../modules/gymro-native';
 import { getKv, setKv } from './db';
-import { cfg } from './store';
+import { cfg, getLive, setLive } from './store';
 import { emom, guided, phaseAt, restTimer, tabata, type Phase, type PhaseKind } from './core/logic';
 import { t } from './i18n';
 /** Der Timer besteht nur aus festen Endzeitpunkten. Der Android-Dienst hält sie, auch wenn die App beendet wird. */
-export type TKind = 'rest' | 'guided' | 'tabata' | 'emom' | 'custom';
-type P = Phase & { title: string; text: string };
+export type TKind = 'rest' | 'guided' | 'tabata' | 'emom' | 'custom' | 'auto';
+type P = Phase & { title: string; text: string; i?: number; item?: string; n?: number; next?: string };
 export type TState = { kind: TKind; start: number; phases: P[]; len: number; all?: number; next?: string; skipped?: number; [k: string]: unknown };
 let S: TState | null = null; const subs = new Set<() => void>(); const bump = () => subs.forEach(f => f());
 const read = (s: string | null): TState | null => { try { const x = s ? JSON.parse(s) : null; return x?.phases?.length ? x : null; } catch { return null; } };
@@ -17,10 +17,18 @@ export const getTimer = () => S;
 export function useTick(on: boolean, ms = 200) { const [, set] = useState(0); useEffect(() => { if (!on) return; const i = setInterval(() => set(n => n + 1), ms); return () => clearInterval(i); }, [on, ms]); }
 const NAMES: Record<PhaseKind, () => string> = { prep: () => t('tPrep'), work: () => t('tWork'), rest: () => t('tRest') };
 function begin(kind: TKind, ph: Phase[], text: string, next?: string) {
+  const l = getLive(); if (l?.auto) setLive({ ...l, auto: undefined });
   const start = Date.now(), len = ph[0].end - start, c = cfg();
   const phases = ph.map((p, i) => ({ ...p, title: NAMES[p.kind](), text: kind === 'rest' ? text : `${text}${p.set ? ` · ${p.set}/${ph[ph.length - 1].set}` : ''}`, i }));
   S = { kind, start, phases, len, all: ph.length, next, sound: c.sound, vibrate: c.vibrate, channel: t('timer'), plus: '+15 s', skip: t('skip'), doneTitle: kind === 'rest' ? t('tGo') : t('tDone'), doneText: text, overTitle: t('tOver') };
   if (N) N.startTimer(JSON.stringify(S)); else setKv('timer', JSON.stringify(S)); bump();
+}
+/** Ganzes Training in einer Kette. Alle Zeiten stehen von Anfang an fest, damit es auch bei gesperrtem Handy weiterläuft. */
+export function startAuto(ph: { kind: PhaseKind; s: number; item: string; n: number; text: string }[]) {
+  if (!ph.length) return; const start = Date.now(), c = cfg(); let at = start;
+  const phases = ph.map((p, i) => ({ kind: p.kind, end: (at += p.s * 1000), title: p.kind === 'work' ? t('autoWork') : NAMES[p.kind](), text: p.text, item: p.item, n: p.n, i }));
+  S = { kind: 'auto', start, phases, len: ph[0].s * 1000, all: ph.length, sound: c.sound, vibrate: c.vibrate, channel: t('timer'), plus: '+15 s', skip: t('skip'), doneTitle: t('tDone'), doneText: t('allDone'), overTitle: t('tOver') };
+  save();
 }
 export const startRest = (s: number, text: string) => { if (s > 0) begin('rest', restTimer(Date.now(), s), text, text); else stopTimer(); };
 export const startGuided = (sets: number, work: number, rest: number, text: string) => begin('guided', guided(Date.now(), sets, work, rest, cfg().prep), text);

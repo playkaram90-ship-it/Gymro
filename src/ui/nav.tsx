@@ -12,6 +12,7 @@ export const nav = {
   push: (name: string, p?: Record<string, unknown>) => { if (inst.top()?.name === name && JSON.stringify(inst.top()?.p) === JSON.stringify(p)) return; stack = [...stack, { key: ++n, name, p }]; bump(); },
   replace: (name: string, p?: Record<string, unknown>) => { const t = inst.top(); stack = [...stack.map(s => (s === t ? { ...s, out: true } : s)), { key: ++n, name, p }]; bump(); },
   pop: () => { const t = inst.top(); if (!t) return false; stack = stack.map(s => (s === t ? { ...s, out: true } : s)); bump(); return true; },
+  has: (name: string) => stack.some(s => !s.out && s.name === name),
   home: () => { stack = stack.map(s => ({ ...s, out: true })); bump(); },
   gone: (key: number) => { stack = stack.filter(s => s.key !== key); bump(); },
 };
