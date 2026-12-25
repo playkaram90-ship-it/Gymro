@@ -1,0 +1,7 @@
+referenz/demo-privat.js
+referenz/bilder/
+daten/trainings-privat.json
+.env*
+*.jks
+*.keystore
+node_modules/
