@@ -121,13 +121,13 @@ tourOf|{a} von {b}|{a} of {b}|{a}/{b}|{a} من {b}|{a} sur {b}|{a} de {b}
 tourNext|Weiter|Next|İleri|التالي|Suivant|Siguiente
 tourSkip|Überspringen|Skip|Geç|تخطٍّ|Passer|Saltar
 tourStart|Hier startest du|Start here|Buradan başla|ابدأ من هنا|Commence ici|Empieza aquí
-tourStartT|Satz machen, einmal tippen, fertig. Die Pause läuft von selbst.|Do your set, tap once, done. The rest timer starts by itself.|Seti yap, bir kez dokun, tamam. Mola kendiliğinden başlar.|أدِّ المجموعة واضغط مرة واحدة. وتبدأ الراحة تلقائيًا.|Fais ta série, touche une fois, c'est tout. Le repos démarre seul.|Haz la serie, toca una vez y listo. El descanso empieza solo.
-tourAuto|Oder lass dich führen|Or let it guide you|Ya da yönlendirsin|أو دع التطبيق يقودك|Ou laisse-toi guider|O déjate guiar
-tourAutoT|Die App sagt dir Übung, Ausführung und Pause an. Die Zeiten kannst du vorher einstellen.|The app calls out exercise, lifting time and rest. You can set the times first.|Uygulama hareketi, süreyi ve molayı söyler. Süreleri önceden ayarlayabilirsin.|يخبرك التطبيق بالتمرين ومدة الأداء والراحة. ويمكنك ضبط الأوقات مسبقًا.|L'appli annonce l'exercice, l'effort et le repos. Tu peux régler les temps avant.|La app te dice ejercicio, ejecución y descanso. Puedes ajustar los tiempos antes.
+tourStartT|Ein Tipp, dann läuft die Uhr durchs ganze Training: Ausführung, Pause, nächste Übung.|One tap and the clock runs the whole workout: lift, rest, next exercise.|Bir dokunuş, saat tüm antrenmanı yürütür: uygula, dinlen, sonraki hareket.|ضغطة واحدة وتقودك الساعة في التمرين كله: أداء، راحة، التمرين التالي.|Un geste et le chrono gère toute la séance : effort, repos, exercice suivant.|Un toque y el reloj lleva todo el entreno: ejecución, descanso, siguiente ejercicio.
+tourAuto|Deine Zeiten|Your times|Sürelerin|أوقاتك|Tes temps|Tus tiempos
+tourAutoT|Hier stellst du Ausführung und Pause ein. Oder du lässt es die App bestimmen.|Set lifting time and rest here. Or let the app decide.|Uygulama ve mola sürelerini buradan ayarla. Ya da uygulama belirlesin.|اضبط مدة الأداء والراحة هنا، أو دع التطبيق يحددها.|Règle ici l'effort et le repos. Ou laisse l'appli décider.|Ajusta aquí la ejecución y el descanso. O deja que decida la app.
 tourTalk|Einfach reden|Just talk|Sadece konuş|تحدّث فقط|Parle, tout simplement|Solo habla
 tourTalkT|Sag, was du gemacht hast. Die App trägt es ein.|Say what you did. The app logs it.|Ne yaptığını söyle. Uygulama kaydeder.|قل ماذا فعلت، والتطبيق يسجّله.|Dis ce que tu as fait. L'appli le note.|Di lo que has hecho. La app lo apunta.
 tourProgress|Deine Werte|Your stats|Gelişimin|أرقامك|Tes progrès|Tus datos
-tourProgressT|Rekorde, Kurven und alle alten Trainings.|Records, charts and all past workouts.|Rekorlar, grafikler ve eski antrenmanların.|الأرقام القياسية والرسوم وكل تمارينك السابقة.|Records, courbes et toutes tes séances passées.|Récords, gráficas y todos tus entrenos pasados.
+tourProgressT|Bestwerte, geschätztes Maximum, Kurven und Körperanalyse.|Bests, estimated max, charts and body analysis.|En iyiler, tahmini maksimum, grafikler ve vücut analizi.|أفضل أرقامك والحد الأقصى التقديري والرسوم وتحليل الجسم.|Records, max estimé, courbes et analyse du corps.|Récords, máximo estimado, gráficas y análisis corporal.
 tourCrew|Deine Freunde|Your friends|Arkadaşların|أصدقاؤك|Tes amis|Tus amigos
 tourCrewT|Hier lädst du Freunde ein und siehst, wer trainiert hat.|Invite friends here and see who trained.|Arkadaşlarını buradan davet et, kim antrenman yaptı gör.|ادعُ أصدقاءك من هنا وشاهد من تمرّن.|Invite tes amis ici et vois qui s'est entraîné.|Invita a tus amigos aquí y mira quién ha entrenado.
 tourDuel|Gegeneinander|Head to head|Birbirinize karşı|واحد ضد واحد|Face à face|Cara a cara
@@ -136,3 +136,49 @@ tourPlan|Dein Plan|Your plan|Planın|خطتك|Ton programme|Tu plan
 tourPlanT|Tage, Übungen, Sätze und Pausen. Alles lässt sich ändern.|Days, exercises, sets and rests. You can change it all.|Günler, hareketler, setler ve molalar. Hepsi değiştirilebilir.|الأيام والتمارين والمجموعات والراحة. وكلها قابلة للتغيير.|Jours, exercices, séries et repos. Tout se modifie.|Días, ejercicios, series y descansos. Todo se puede cambiar.
 tourMe|Du und deine App|You and your app|Sen ve uygulaman|أنت وتطبيقك|Toi et ton appli|Tú y tu app
 tourMeT|Eigenes Bild oder Figur, Anmelden, Sprache und KI. Die Einführung findest du hier wieder.|Your photo or avatar, sign-in, language and AI. You can replay this tour here.|Kendi resmin veya karakterin, giriş, dil ve yapay zekâ. Bu turu da burada bulursun.|صورتك أو شخصيتك وتسجيل الدخول واللغة والذكاء الاصطناعي. وتجد هذه الجولة هنا أيضًا.|Ta photo ou ton avatar, connexion, langue et IA. Tu retrouves cette visite ici.|Tu foto o avatar, inicio de sesión, idioma e IA. Aquí puedes repetir esta visita.
+guideOn|Uhr läuft automatisch|Clock runs by itself|Saat kendiliğinden çalışır|الساعة تعمل تلقائيًا|Chrono automatique|El reloj va solo
+guideOnText|Bei „Training starten“ läuft gleich das ganze Training durch.|“Start workout” runs the whole workout for you.|“Antrenmanı başlat” tüm antrenmanı baştan sona yürütür.|عند بدء التمرين تعمل الساعة للتمرين كله.|« Démarrer » lance le chrono pour toute la séance.|Al empezar, el reloj guía todo el entreno.
+holdOn|Anhalten|Pause|Duraklat|إيقاف مؤقت|Pause|Pausar
+heldNow|Angehalten|Paused|Duraklatıldı|متوقف مؤقتًا|En pause|En pausa
+busyLater|Gerät besetzt, später|Machine busy, later|Alet dolu, sonra|الجهاز مشغول، لاحقًا|Machine prise, plus tard|Ocupada, luego
+busyDone|{x} kommt am Ende dran.|{x} comes at the end.|{x} sona alındı.|{x} في النهاية.|{x} passe à la fin.|{x} va al final.
+clockOn|Uhr für das ganze Training starten|Start the clock for the whole workout|Tüm antrenman için saati başlat|ابدأ الساعة للتمرين كله|Lancer le chrono pour toute la séance|Iniciar el reloj de todo el entreno
+clockOnDone|Die Uhr läuft jetzt durch.|The clock is running now.|Saat şimdi çalışıyor.|الساعة تعمل الآن.|Le chrono tourne.|El reloj ya corre.
+analysis|Analyse|Analysis|Analiz|تحليل|Analyse|Análisis
+bodyScan|Körperanalyse|Body analysis|Vücut analizi|تحليل الجسم|Analyse du corps|Análisis corporal
+recovery|Erholung|Recovery|Toparlanma|التعافي|Récup|Descanso
+recOk|erholt|recovered|toparlandı|متعافٍ|récupéré|recuperado
+recSoon|fast erholt|almost there|neredeyse|على وشك|presque|casi
+recTired|noch müde|still tired|hâlâ yorgun|ما زال متعبًا|encore fatigué|aún cansado
+recText|Geschätzt aus deinen Sätzen und der Zeit seitdem.|Estimated from your sets and the time since.|Setlerinden ve geçen süreden tahmin edildi.|تقدير من مجموعاتك والوقت المنقضي.|Estimé d'après tes séries et le temps écoulé.|Estimado por tus series y el tiempo pasado.
+recEst|erholt (geschätzt)|recovered (estimated)|toparlandı (tahmini)|متعافٍ (تقديري)|récupéré (estimé)|recuperado (estimado)
+setsWeek|Sätze pro Woche|sets per week|haftada set|مجموعات في الأسبوع|séries par semaine|series por semana
+noticed|Was auffällt|What stands out|Göze çarpanlar|ما يلفت النظر|Ce qui ressort|Lo que destaca
+noticedFew|Dafür braucht es mindestens 12 Sätze in 4 Wochen.|This needs at least 12 sets in 4 weeks.|Bunun için 4 haftada en az 12 set gerekir.|يلزم 12 مجموعة على الأقل في 4 أسابيع.|Il faut au moins 12 séries en 4 semaines.|Hacen falta al menos 12 series en 4 semanas.
+fNone|In den letzten 4 Wochen kein Satz: {x}.|No sets in the last 4 weeks: {x}.|Son 4 haftada hiç set yok: {x}.|لا مجموعات في آخر 4 أسابيع: {x}.|Aucune série en 4 semaines : {x}.|Ninguna serie en 4 semanas: {x}.
+fLow|{x}: nur {n} Sätze pro Woche.|{x}: only {n} sets per week.|{x}: haftada sadece {n} set.|{x}: فقط {n} مجموعات في الأسبوع.|{x} : seulement {n} séries par semaine.|{x}: solo {n} series por semana.
+fPush|Du drückst viel mehr, als du ziehst: {a} zu {b} Sätze.|You push far more than you pull: {a} to {b} sets.|İtişin çekişten çok fazla: {a} - {b} set.|تدفع أكثر بكثير مما تسحب: {a} مقابل {b} مجموعات.|Tu pousses bien plus que tu ne tires : {a} contre {b} séries.|Empujas mucho más de lo que tiras: {a} a {b} series.
+fPull|Du ziehst viel mehr, als du drückst: {b} zu {a} Sätze.|You pull far more than you push: {b} to {a} sets.|Çekişin itişten çok fazla: {b} - {a} set.|تسحب أكثر بكثير مما تدفع: {b} مقابل {a} مجموعات.|Tu tires bien plus que tu ne pousses : {b} contre {a} séries.|Tiras mucho más de lo que empujas: {b} a {a} series.
+fUp|{x}: Maximum in 90 Tagen um geschätzt {n} kg gestiegen.|{x}: max up an estimated {n} kg in 90 days.|{x}: maksimum 90 günde tahmini {n} kg arttı.|{x}: ارتفع الحد الأقصى بنحو {n} كجم تقديريًا في 90 يومًا.|{x} : max en hausse d'environ {n} kg (estimé) en 90 jours.|{x}: el máximo subió unos {n} kg (estimado) en 90 días.
+fGood|Alles gut verteilt.|Everything is well balanced.|Her şey dengeli.|كل شيء متوازن.|Tout est bien réparti.|Todo bien repartido.
+balance|Gleichgewicht|Balance|Denge|التوازن|Équilibre|Equilibrio
+balanceText|Deine eingetragenen Sätze der letzten 4 Wochen.|Your logged sets from the last 4 weeks.|Son 4 haftada kaydettiğin setler.|مجموعاتك المسجّلة في آخر 4 أسابيع.|Tes séries notées ces 4 dernières semaines.|Tus series anotadas en las últimas 4 semanas.
+mvPush|Drücken|Push|İtiş|دفع|Poussée|Empuje
+mvPull|Ziehen|Pull|Çekiş|سحب|Tirage|Tirón
+glance|Auf einen Blick|At a glance|Bir bakışta|نظرة سريعة|En un coup d'œil|De un vistazo
+repsWith|Wiederholungen dabei|Reps with it|Bununla tekrar|التكرارات به|Répétitions avec|Repeticiones con él
+allDoneSum|Bisher insgesamt|So far in total|Şimdiye kadar toplam|المجموع حتى الآن|Total jusqu'ici|Total hasta ahora
+exDetails|Alles zur Übung|All about this exercise|Hareketin tüm detayları|كل شيء عن التمرين|Tout sur l'exercice|Todo sobre el ejercicio
+hip|Hüftumfang|Hips|Kalça çevresi|محيط الورك|Tour de hanches|Cadera
+bodyCalc|Dein Körper in Zahlen|Your body in numbers|Sayılarla vücudun|جسمك بالأرقام|Ton corps en chiffres|Tu cuerpo en cifras
+bodyCalcText|Das Körperfett schätzt die App aus deinen Maßen. Es kann einige Prozentpunkte daneben liegen. Alles bleibt privat.|Body fat is estimated from your measurements and can be off by a few points. It all stays private.|Vücut yağı ölçülerinden tahmin edilir, birkaç puan sapabilir. Hepsi gizli kalır.|تُقدَّر نسبة الدهون من قياساتك وقد تختلف ببضع نقاط. ويبقى كل شيء خاصًا.|La masse grasse est estimée d'après tes mesures, à quelques points près. Tout reste privé.|La grasa se estima con tus medidas y puede variar unos puntos. Todo queda en privado.
+measured|gemessen|measured|ölçüldü|مقاس|mesuré|medido
+leanMass|Ohne Fett|Lean mass|Yağsız kütle|الكتلة بلا دهون|Masse maigre|Masa magra
+perWeek|Gewicht pro Woche|Weight per week|Haftalık kilo|الوزن في الأسبوع|Poids par semaine|Peso por semana
+formM|Männer-Formel|Men's formula|Erkek formülü|معادلة الرجال|Formule hommes|Fórmula hombres
+formW|Frauen-Formel|Women's formula|Kadın formülü|معادلة النساء|Formule femmes|Fórmula mujeres
+tall|Größe|Height|Boy|الطول|Taille|Altura
+noAi|Ohne KI|No AI|Yapay zekâ yok|بدون ذكاء اصطناعي|Sans IA|Sin IA
+withAi|KI verbunden|AI connected|Yapay zekâ bağlı|الذكاء الاصطناعي متصل|IA connectée|IA conectada
+estS|geschätzt|estimated|tahmini|تقديري|estimé|estimado
+fGaps|Bei einigen Trainings fehlen die Sätze. Darum vergleicht die App hier nicht weiter.|Some workouts have no sets logged, so the app doesn't compare further.|Bazı antrenmanlarda set yok, bu yüzden uygulama daha fazla karşılaştırmıyor.|بعض التمارين بلا مجموعات مسجّلة، لذلك لا يقارن التطبيق أكثر.|Certaines séances n'ont pas de séries notées, l'appli ne compare donc pas plus.|Faltan series en algunos entrenos, por eso la app no compara más.

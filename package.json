@@ -1,6 +1,6 @@
 {
   "name": "gymro",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "main": "index.ts",
   "dependencies": {
     "@supabase/supabase-js": "^2.121.0",
@@ -48,7 +48,7 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
-    "test": "tsx --test tests/logic.test.ts tests/parse.test.ts tests/talk.test.ts tests/ai.test.ts tests/auto.test.ts tests/server.test.ts"
+    "test": "tsx --test tests/logic.test.ts tests/parse.test.ts tests/talk.test.ts tests/ai.test.ts tests/auto.test.ts tests/analyze.test.ts tests/server.test.ts"
   },
   "private": true
 }

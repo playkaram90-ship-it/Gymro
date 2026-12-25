@@ -5,9 +5,14 @@ Für Crew, Duelle mit Freunden und den KI-Coach **in** der App machst du einmal 
 
 ## 1. Gemeinsamer Server (kostenlos, etwa 10 Minuten)
 
+**Der leichte Weg:** Konto auf https://supabase.com anlegen und in Claude unter **Einstellungen → Connectors** Supabase verbinden. Dann richtet Claude die Schritte unten für dich ein.
+
+**Von Hand:**
+
 1. Auf https://supabase.com anmelden und „New project“ drücken. Region: Frankfurt. Das Datenbank-Passwort in deinem Passwort-Manager speichern.
 2. Links **SQL Editor** öffnen. Den ganzen Inhalt von `supabase/migrations/0001_gymro.sql` einfügen und **Run** drücken.
 3. Unter **Authentication → URL Configuration → Redirect URLs** eintragen: `gymro://login`
+   Dann unter **Authentication → Sign In / Providers → Email** „Confirm email“ ausschalten. Supabase verschickt ohne eigenen Mail-Dienst nur sehr wenige E-Mails, sonst hängen deine Freunde bei der Bestätigung fest.
 4. Unter **Project Settings → API Keys** den **publishable** Schlüssel (oder „anon public“) kopieren, dazu die Projekt-Adresse `https://….supabase.co`.
 5. In der App: **Einstellungen → Konto → Server verbinden**, beides einfügen, speichern.
 

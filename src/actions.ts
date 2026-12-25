@@ -1,5 +1,6 @@
 import N from '../modules/gymro-native';
 import { autoPlan, workSeconds, isRecord, nextStep, phaseAt, rankDays, stalled, topSet, weightAt, e1rm, isWork, diffDays, type Session } from './core/logic';
+import { totals } from './core/analyze';
 import type { Exercise, PlanDay, PlanItem, SetRow, SetType, Workout } from './core/types';
 import { activePlan, all, cfg, ex, get, getLive, lastByGroup, put, remove, sessionsOf, setLive, setsOf, today, trainings, uuid, weekDates, type Live, type LiveItem } from './store';
 import { startAuto, getTimer, startRest, stopTimer } from './timer';
@@ -83,11 +84,30 @@ export function finishWorkout(): string | null {
 export function discardWorkout() { const l = getLive(); if (!l) return; for (const s of setsOf(l.w)) remove('set', s.id); remove('workout', l.w); stopTimer(); setLive(null); widget(); }
 /* Geführtes Training: Zeiten kommen aus dem Plan oder aus der eigenen Einstellung */
 export function tempo(id: string, lo: number | null, hi: number | null, rest: number, sec?: number | null): [number, number] { const e = ex(id)!; return cfg().tempo[id] ?? [e.hold ? sec ?? lo ?? 30 : e.work ?? workSeconds(lo, hi), rest]; }
-export const liveSteps = (l: Live) => autoPlan(l.items.map(x => { const [work, rest] = tempo(x.ex, x.lo, x.hi, x.rest, x.sec); return { sets: x.sets, done: doneOf(x), work, rest, ss: x.ss }; }), cfg().prep);
-export function beginAuto() {
-  const l = getLive(); if (!l) return; const p = liveSteps(l); if (!p.length) return; stopTimer();
-  setLive({ ...l, type: 'n', restFrom: undefined, cur: p[0].item, auto: { plan: p.flatMap((x, i) => (x.kind === 'work' ? [{ i, item: l.items[x.item].id, n: x.n, s: x.s }] : [])), ok: [] } });
+export const liveSteps = (l: Live, done = doneOf) => autoPlan(l.items.map(x => { const [work, rest] = tempo(x.ex, x.lo, x.hi, x.rest, x.sec); return { sets: x.sets, done: done(x), work, rest, ss: x.ss }; }), cfg().prep);
+type W = NonNullable<Live['auto']>['plan'][number];
+function runAuto(l: Live, p: ReturnType<typeof liveSteps>, open: W[] = []) {
+  setLive({ ...l, type: 'n', restFrom: undefined, cur: p[0].item, auto: { plan: [...open, ...p.flatMap((x, i) => (x.kind === 'work' ? [{ i, item: l.items[x.item].id, n: x.n, s: x.s }] : []))], ok: [] } });
   startAuto(p.map(x => ({ kind: x.kind, s: x.s, item: l.items[x.item].id, n: x.n, text: nextText(l, x.item) })));
+}
+/** Am Anfang gibt es mindestens 15 Sekunden, um zum Gerät zu gehen. */
+export function beginAuto() { const l = getLive(); if (!l) return; const p = liveSteps(l); if (!p.length) return; stopTimer(); if (p[0].kind === 'prep') p[0].s = Math.max(15, p[0].s); runAuto(l, p); }
+/** Bis wohin die Uhr schon ist. Alles davor ist gemacht oder wartet auf die Bestätigung. */
+export function autoAt(l: Live) { const h = l.auto?.hold, s = (h?.s ?? getTimer()) as ReturnType<typeof getTimer>; if (!s || s.kind !== 'auto') return Infinity; return s.phases[phaseAt(s.phases, h?.at ?? Date.now()).i]?.i ?? Infinity; }
+const groupOf = (l: Live, id: string) => { let a = l.items.findIndex(x => x.id === id), b = a; while (a > 0 && l.items[a - 1].ss) a--; while (l.items[b]?.ss && b < l.items.length - 1) b++; return [a, b]; };
+export function canLater(l: Live, id: string) { const at = autoAt(l), [a, b] = groupOf(l, id), g = l.items.slice(a, b + 1).map(x => x.id); return !!l.auto?.plan.some(w => w.i >= at && !g.includes(w.item)); }
+/** Gerät besetzt: Die Übung rutscht ans Ende, die Uhr geht mit der nächsten weiter. Noch nicht bestätigte Sätze bleiben stehen. */
+export function laterAuto(id: string) {
+  const l = getLive(); if (!l?.auto || !canLater(l, id)) return; const at = autoAt(l), gone = l.auto.plan.filter(w => w.i < at), open = gone.filter(w => !l.auto!.ok.includes(w.i)).map(w => ({ ...w, i: w.i - 1e4 }));
+  const [a, b] = groupOf(l, id), rest = [...l.items.slice(0, a), ...l.items.slice(b + 1)], cut = (x: LiveItem[]) => x.map((y, i) => (i === x.length - 1 && y.ss ? { ...y, ss: false } : y)), nl = { ...l, items: [...cut(rest), ...cut(l.items.slice(a, b + 1))] };
+  const p = liveSteps(nl, x => Math.max(doneOf(x), ...gone.filter(w => w.item === x.id).map(w => w.n))); if (!p.length) return; stopTimer(); if (p[0].kind === 'prep') p[0].s = Math.max(15, p[0].s); runAuto(nl, p, open);
+}
+/** Übung, um die es in der Führung gerade geht: erst offene Sätze, dann die laufende. */
+export function autoEx(l: Live) { const at = autoAt(l), w = l.auto?.plan.find(x => !l.auto!.ok.includes(x.i) && x.i < at) ?? l.auto?.plan.find(x => x.i >= at); return l.items.find(x => x.id === w?.item)?.ex; }
+/** Beim Reden während der Führung: trägt den ältesten noch nicht bestätigten Satz dieser Übung ein. Die Uhr läuft weiter. */
+export function sayAuto(exId: string, kg: number | null, reps: number): boolean {
+  const l = getLive(); if (!l?.auto) return false; const w = l.auto.plan.find(x => !l.auto!.ok.includes(x.i) && l.items.find(y => y.id === x.item)?.ex === exId), it = w && l.items.find(y => y.id === w.item); if (!w || !it) return false;
+  return !!saveAuto(w.i, { kg: kg ?? it.kg, reps, sec: reps });
 }
 export const endAuto = () => { stopTimer(); upd(l => ({ ...l, auto: undefined, restFrom: undefined })); };
 /** Trägt einen gemachten Satz ein. Ohne v wird er weggelassen. Von selbst speichert die App hier nichts. */
@@ -106,3 +126,7 @@ export const maxOf = (id: string, sets: SetRow[], date: string) => { const e = e
 export const bestSet = (id: string) => topSet(ex(id)!, sessionsOf(id).flatMap(s => s.sets));
 export const isStalled = (id: string) => stalled(ex(id)!, sessionsOf(id).filter(s => !s.start), bwAt);
 export const restDone = () => { const s = getTimer(); return !s || phaseAt(s.phases, Date.now()).i >= s.phases.length; };
+/** Alles zu einer Übung auf einen Blick. Startwerte zählen als Bestwert, aber nicht in den Summen. */
+export function overview(id: string) { const ss = sessionsOf(id), real = ss.filter(s => !s.start), top = ss.map(s => maxOf(id, s.sets, s.date)).filter(x => x != null).sort((a, b) => b.v - a.v)[0]; return { best: bestSet(id), max: top, n: real.length, ...totals(real.flatMap(s => s.sets)) }; }
+/** Wie viel das geschätzte Maximum in den letzten Tagen gestiegen ist. Braucht drei Trainings mit Werten. */
+export function gain(id: string, from: string) { const v = sessionsOf(id).filter(s => !s.start && s.date >= from).map(s => maxOf(id, s.sets, s.date)?.v).filter(x => x != null); return v.length < 3 ? null : Math.max(...v.slice(1)) - v[0]; }

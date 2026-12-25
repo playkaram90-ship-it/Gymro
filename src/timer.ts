@@ -40,6 +40,9 @@ export function shift(d: number) {
   S.len = Math.max(S.len, S.phases[Math.min(i, S.phases.length - 1)].end - now); save();
 }
 export function skipPhase() { if (!S) return; const now = Date.now(), { i, left } = phaseAt(S.phases, now); if (i >= S.phases.length - 1) return stopTimer(); const rest = S.phases.slice(i + 1).map(p => ({ ...p, end: p.end - left })); S = { ...S, start: now, phases: rest, len: rest[0].end - now, skipped: (S.skipped ?? 0) + i + 1 }; save(); }
+/** Anhalten: Die Uhr steht, der Stand liegt im Training und übersteht auch einen Neustart. */
+export function holdAuto() { const l = getLive(); if (!l?.auto || S?.kind !== 'auto' || phaseAt(S.phases, Date.now()).i >= S.phases.length) return; setLive({ ...l, auto: { ...l.auto, hold: { at: Date.now(), s: S } } }); stopTimer(); }
+export function resumeAuto() { const l = getLive(), h = l?.auto?.hold; if (!l?.auto || !h) return; const d = Date.now() - h.at, s = h.s as TState; setLive({ ...l, auto: { ...l.auto, hold: undefined } }); S = { ...s, start: s.start + d, phases: s.phases.map(p => ({ ...p, end: p.end + d })) }; save(); }
 function save() { if (N) N.startTimer(JSON.stringify(S)); else setKv('timer', JSON.stringify(S)); bump(); }
 /** Länge der laufenden Phase, für die Fläche, die sich leert. */
 export const phaseLen = (s: TState, i: number) => (i === 0 ? s.len : s.phases[i].end - s.phases[i - 1].end);

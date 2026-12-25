@@ -26,7 +26,7 @@ const short = (l: Line[]) => l.map(x => `${x.ex ? exName(ex(x.ex)) : x.said} ${l
 
 /** Mit der App reden. Sie versteht, zeigt sofort was sie eintragen will, und speichert nach einem Tipp. */
 export function TalkScreen({ to, auto }: { to?: string; auto?: boolean }) {
-  useStore(); const C = useC(), ins = useSafeAreaInsets(), live = getLive(), target = to ?? live?.w, cur = !to && live ? live.items[live.cur]?.ex : undefined, ix = useMemo(() => buildIndex(exercises(), usedEx()), []);
+  useStore(); const C = useC(), ins = useSafeAreaInsets(), live = getLive(), target = to ?? live?.w, cur = !to && live ? (live.auto ? A.autoEx(live) : live.items[live.cur]?.ex) : undefined, ix = useMemo(() => buildIndex(exercises(), usedEx()), []);
   const slot = target ?? 'neu', [st, setSt] = useState<TalkState>(() => { try { const x = JSON.parse(getKv('talk') ?? ''); if (x.slot === slot && x.on === today() && x.st.lines.length) return x.st; } catch {} return { lines: [], last: cur ?? null, day: 0 }; });
   const [chat, setChat] = useState<Msg[]>([]), [phase, setPhase_] = useState<Phase>('idle'), [part, setPart] = useState(''), [text, setText] = useState(''), [edit, setEdit] = useState<string>(), [alone, setAlone] = useState(false), level = useSharedValue(0), sc = useRef<any>(null);
   // Die Zuhör-Schleife läuft außerhalb von React, deshalb immer der neueste Stand über Refs
@@ -71,8 +71,10 @@ export function TalkScreen({ to, auto }: { to?: string; auto?: boolean }) {
   }, []);
 
   function save() {
-    const lines = S.current.lines.filter(l => l.ex && (l.reps.length || l.kg != null)); if (!lines.length) { setPhase('idle'); return toast(t('talkNothing')); } quiet(); loop.current = false; const now = Date.now(), one = lines[0], l = getLive();
-    if (!to && l && lines.length === 1 && one.reps.length === 1 && one.ex === cur && !ex(cur!)?.hold) { A.patchItem(l.cur, { kg: one.kg ?? l.items[l.cur].kg, reps: one.reps[0] }); A.saveSet(); } // ein Satz im Training: wie der große Knopf, mit Pause und Rekord
+    let lines = S.current.lines.filter(l => l.ex && (l.reps.length || l.kg != null)); if (!lines.length) { setPhase('idle'); return toast(t('talkNothing')); } quiet(); loop.current = false; const now = Date.now(), one = lines[0], l = getLive();
+    if (!to && l?.auto) lines = lines.map(x => ({ ...x, reps: x.reps.filter(r => !A.sayAuto(x.ex!, x.kg, r)) })).filter(x => x.reps.length); // geführt: hakt die Sätze im Ablauf ab
+    if (!lines.length) { /* alles schon eingetragen */ }
+    else if (!to && l && !l.auto && lines.length === 1 && one.reps.length === 1 && one.ex === cur && !ex(cur!)?.hold) { A.patchItem(l.cur, { kg: one.kg ?? l.items[l.cur].kg, reps: one.reps[0] }); A.saveSet(); } // ein Satz im Training: wie der große Knopf, mit Pause und Rekord
     else {
       let w = target ?? joins?.id; if (!w) { w = uuid(); put('workout', { id: w, date, end: now, dayId: day?.id, day: day?.name }); }
       let nr = setsOf(w).length; put('set', ...lines.flatMap(x => { const e = ex(x.ex!)!; return (x.reps.length ? x.reps : [null]).map(r => ({ id: uuid(), w: w!, ex: x.ex!, type: 'n' as const, kg: e.art === 'body' ? null : x.kg, nr: ++nr, reps: e.hold ? null : r, ...(e.hold && r ? { sec: r } : {}) })); }));
@@ -84,7 +86,7 @@ export function TalkScreen({ to, auto }: { to?: string; auto?: boolean }) {
   const ch = (id: string, p: Partial<Line>) => change({ ...S.current, lines: S.current.lines.map(l => (l.id === id ? { ...l, ...p } : l)) });
   const apply = (c: Change) => { const p = activePlan(), d = p?.days.find(x => x.name === c.day), id = [...usedEx(), ...exercises().map(e => e.id)].find(i => exName(ex(i)) === c.exercise); if (!p || !d || !id) return toast(t('cantApply')); const v = { sets: c.sets, lo: c.reps_min, hi: c.reps_max }, has = d.items.some(i => i.ex === id); saveDay(p, { ...d, items: has ? d.items.map(i => (i.ex === id ? { ...i, ...v } : i)) : [...d.items, { ...A.blankItem(id), ...v }] }); toast(t('planChanged')); };
   const send = (s: string) => { setText(''); if (phase === 'listen') quiet(); handle(s); }, E = st.lines.find(l => l.id === edit), Ee = E?.ex ? ex(E.ex) : undefined, empty = !chat.length && !st.lines.length;
-  return <View style={{ flex: 1 }}><Head title={t('talk')} right={<IconBtn label={`${t('speakUp')}: ${cfg().speak ? t('on') : t('off')}`} icon={cfg().speak ? <I.Volume color={C.ink} size={25} /> : <I.Mute color={C.mut} size={25} />} onPress={() => { setCfg({ speak: !cfg().speak }); toast(cfg().speak ? t('speakOn') : t('speakOff')); }} />} />
+  return <View style={{ flex: 1 }}><Head title={t('talk')} right={<><Tap label={`${t('talkAi')}: ${aiReady() ? t('withAi') : t('noAi')}`} onPress={() => nav.push('settings', { part: 'ai' })} style={{ minHeight: 40, borderRadius: 20, paddingHorizontal: 14, justifyContent: 'center', backgroundColor: aiReady() ? C.green : C.soft }}><Tx v="s" c={aiReady() ? '#fff' : C.ink}>{aiReady() ? t('withAi') : t('noAi')}</Tx></Tap><IconBtn label={`${t('speakUp')}: ${cfg().speak ? t('on') : t('off')}`} icon={cfg().speak ? <I.Volume color={C.ink} size={25} /> : <I.Mute color={C.mut} size={25} />} onPress={() => { setCfg({ speak: !cfg().speak }); toast(cfg().speak ? t('speakOn') : t('speakOff')); }} /></>} />
     <KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
       <ScrollView ref={sc} keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 18, gap: 12, flexGrow: 1 }}>
         {empty && <View style={{ gap: 12 }}><View style={{ backgroundColor: C.hero, borderRadius: 28, padding: 20, gap: 10 }}><Tx v="h2" c={INK}>{t('talkHi')}</Tx><Tx c={INK}>{t('talkHiText')}</Tx>{(['talkEx1', 'talkEx2'] as Key[]).map(k => <Row key={k} style={{ alignItems: 'flex-start' }}><I.Mic color={INK} size={18} /><Tx v="b" c={INK} style={{ flex: 1 }}>{t(k)}</Tx></Row>)}</View>

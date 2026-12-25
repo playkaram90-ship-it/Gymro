@@ -50,7 +50,7 @@ export default function Live() {
         <Row style={{ justifyContent: 'space-between', gap: 4 }}>
           <IconBtn label={t('back')} icon={<I.Down color={INK} size={28} />} onPress={() => nav.pop()} />
           <Tap label={t('allEx')} onPress={() => setList(true)} style={{ flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 48, paddingHorizontal: 10 }}><Tx v="b" c={INK}>{t('exOf', { a: l.cur + 1, b: l.items.length })}</Tx><I.Down color={INK} size={18} /></Tap>
-          <Row style={{ gap: 0 }}><Dur from={l.start} /><IconBtn label={t('more')} icon={<I.More color={INK} size={26} />} onPress={() => setMore(true)} /></Row>
+          <Row style={{ gap: 2 }}><Dur from={l.start} />{l.items.some(x => A.doneOf(x) < x.sets) && <IconBtn label={t('clockOn')} bg={INK} icon={<I.Play color="#ffd21f" fill="#ffd21f" size={18} />} onPress={() => { buzz('big'); A.beginAuto(); toast(t('clockOnDone')); }} />}<IconBtn label={t('more')} icon={<I.More color={INK} size={26} />} onPress={() => setMore(true)} /></Row>
         </Row>
         <Animated.View key={it.id} entering={FadeIn.duration(220)} style={{ flex: 1 }}>
           <Text maxFontSizeMultiplier={1.1} numberOfLines={2} adjustsFontSizeToFit style={{ fontFamily: F.b, fontSize: small ? 32 : 40, lineHeight: small ? 39 : 48, color: INK }}>{exName(e)}</Text>
