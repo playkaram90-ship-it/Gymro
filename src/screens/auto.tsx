@@ -48,7 +48,7 @@ let said = '';
 export function AutoRun({ l, onRec, onEnd, onOut }: { l: Live; onRec: (r: A.SaveResult['record']) => void; onEnd: () => void; onOut: () => void }) {
   const C = useC(), run = useTimer(), ins = useSafeAreaInsets(), { height } = useWindowDimensions(), y = useSharedValue(0); useTick(!!run, 200);
   const auto = l.auto!, held = auto.hold, s = (held?.s as TState | undefined) ?? run, now = held?.at ?? Date.now(), p = s ? phaseAt(s.phases, now) : null, over = !s || !p || p.i >= s.phases.length, cur = over ? null : s!.phases[p!.i], at = over ? Infinity : cur!.i ?? 0, work = cur?.kind === 'work', end = cur?.end ?? 0;
-  const open = auto.plan.filter(w => w.i < at && !auto.ok.includes(w.i)), it = l.items.find(x => x.id === cur?.item), e = it && ex(it.ex), small = height < 700;
+  const open = auto.plan.filter(w => w.i < at && !auto.ok.includes(w.i)), it = l.items.find(x => x.id === cur?.item), e = it && ex(it.ex), small = height - ins.top - ins.bottom < 720;
   useEffect(() => {
     if (!s || !cur) return; const len = phaseLen(s, p!.i), left = Math.max(0, end - (held?.at ?? Date.now())); y.value = Math.min(1, 1 - left / Math.max(1, len)); if (held) return; y.value = withTiming(1, { duration: left, easing: Easing.linear, reduceMotion: ReduceMotion.Never });
     const k = l.w + auto.plan.length + ':' + at; let h: ReturnType<typeof setTimeout> | undefined;
@@ -62,8 +62,8 @@ export function AutoRun({ l, onRec, onEnd, onOut }: { l: Live; onRec: (r: A.Save
   const card = !work && open.length > 0, foot = card ? 430 : 200, time = over ? '' : clock(p!.left), size = card && small ? 88 : card || small ? 118 : 156, left = auto.plan.filter(w => w.i >= at && !auto.ok.includes(w.i)).length, min = over ? 0 : Math.max(1, Math.round((s!.phases[s!.phases.length - 1].end - now) / 6e4)), later = !!it && A.canLater(l, it.id), pic = !!e && !card && height >= 700 && e.art !== 'body' && it!.kg != null;
   const goal = e && it ? ltr(it.kg == null && !e.hold && e.art !== 'body' ? `${repsText(it.reps)}×` : A.setText(e, { ...it, sec: e.hold ? auto.plan.find(w => w.item === it.id && w.n === cur!.n)?.s : undefined })) : '';
   const Face = ({ c }: { c: string }) => (
-    <View style={{ height, alignItems: 'center', justifyContent: 'center', paddingTop: ins.top + 40, paddingBottom: foot + ins.bottom, paddingHorizontal: 20 }}>
-      <Tx v="b" c={c} style={{ fontSize: 20, lineHeight: 26 }}>{over ? t('allDone') : held ? t('heldNow') : cur!.title}</Tx>
+    <View style={{ height, alignItems: 'center', justifyContent: 'center', paddingTop: ins.top + 60, paddingBottom: foot + ins.bottom, paddingHorizontal: 20 }}>
+      {(!card || height - ins.top - ins.bottom - 60 - foot > 185) && <Tx v="b" c={c} style={{ fontSize: 20, lineHeight: 26 }}>{over ? t('allDone') : held ? t('heldNow') : cur!.title}</Tx>}
       {!over && <View style={{ flexDirection: 'row', direction: 'ltr', marginVertical: 4 }}>{[...time].map((x, i) => <Text key={i} allowFontScaling={false} style={{ fontFamily: F.b, fontSize: size, lineHeight: size * 1.2, width: (x === ':' ? 0.26 : 0.47) * size, textAlign: 'center', color: c }}>{x}</Text>)}</View>}
       {!!e && <><Tx v="h2" c={c} center numberOfLines={2}>{work ? exName(e) : `${t('then')} ${exName(e)}`}</Tx><Tx v="b" c={c} center>{`${t('setOf', { a: cur!.n ?? 1, b: it!.sets })} · ${goal}`}</Tx>{pic && <View style={{ marginTop: 18 }}><ArtStill art={e.art} v={it!.kg!} bar={e.bar} height={small ? 80 : 112} /></View>}</>}
     </View>
