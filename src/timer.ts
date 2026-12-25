@@ -1,4 +1,4 @@
-import { useEffect, useSyncExternalStore } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import N from '../modules/gymro-native';
 import { getKv, setKv } from './db';
 import { cfg } from './store';
@@ -14,7 +14,7 @@ export function initTimer() { S = N ? read(N.getTimer()) : read(getKv('timer'));
 export const useTimer = () => useSyncExternalStore(f => { subs.add(f); return () => { subs.delete(f); }; }, () => S, () => S);
 export const getTimer = () => S;
 /** Zeichnet neu, solange ein Timer oder eine Stoppuhr läuft. */
-export function useTick(on: boolean, ms = 200) { const v = useSyncExternalStore(f => { if (!on) return () => {}; const i = setInterval(f, ms); return () => clearInterval(i); }, () => (on ? Math.floor(Date.now() / ms) : 0), () => 0); useEffect(() => {}, [v]); }
+export function useTick(on: boolean, ms = 200) { const [, set] = useState(0); useEffect(() => { if (!on) return; const i = setInterval(() => set(n => n + 1), ms); return () => clearInterval(i); }, [on, ms]); }
 const NAMES: Record<PhaseKind, () => string> = { prep: () => t('tPrep'), work: () => t('tWork'), rest: () => t('tRest') };
 function begin(kind: TKind, ph: Phase[], text: string, next?: string) {
   const start = Date.now(), len = ph[0].end - start, c = cfg();

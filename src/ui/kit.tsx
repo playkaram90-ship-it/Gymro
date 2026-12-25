@@ -13,8 +13,8 @@ export const buzz = (k: 'tap' | 'ok' | 'big' = 'tap') => { if (!cfg().vibrate) r
 
 type V = 'h1' | 'h2' | 'h3' | 'num' | 'b' | 'p' | 's';
 const TS: Record<V, TextStyle & { lineHeight: number }> = {
-  h1: { fontFamily: F.b, fontSize: 52, lineHeight: 55 }, h2: { fontFamily: F.b, fontSize: 32, lineHeight: 38 }, h3: { fontFamily: F.b, fontSize: 24, lineHeight: 28 },
-  num: { fontFamily: F.b, fontSize: 28, lineHeight: 32 }, b: { fontFamily: F.s, fontSize: 16, lineHeight: 21 }, p: { fontFamily: F.r, fontSize: 16, lineHeight: 22 }, s: { fontFamily: F.m, fontSize: 14, lineHeight: 19 },
+  h1: { fontFamily: F.b, fontSize: 52, lineHeight: 63 }, h2: { fontFamily: F.b, fontSize: 32, lineHeight: 39 }, h3: { fontFamily: F.b, fontSize: 24, lineHeight: 29 },
+  num: { fontFamily: F.b, fontSize: 28, lineHeight: 34 }, b: { fontFamily: F.s, fontSize: 16, lineHeight: 21 }, p: { fontFamily: F.r, fontSize: 16, lineHeight: 22 }, s: { fontFamily: F.m, fontSize: 14, lineHeight: 19 },
 };
 export function Tx({ v = 'p', c, mut, center, style, ...p }: TextProps & { v?: V; c?: string; mut?: boolean; center?: boolean }) {
   const C = useC(), ar = lang() === 'ar' ? { lineHeight: Math.round(((StyleSheet.flatten(style)?.lineHeight as number) ?? TS[v].lineHeight) * 1.25) } : null; // arabische Schrift ist höher
@@ -40,7 +40,7 @@ export function Btn({ title, onPress, kind = 'line', size = 'm', disabled, icon,
   return (
     <Tap testID={testID} label={title} onPress={() => { buzz(size === 'l' ? 'ok' : 'tap'); onPress(); }} disabled={disabled || busy} style={[{ minHeight: size === 'l' ? 68 : size === 's' ? 44 : 52, borderRadius: size === 'l' ? 20 : 16, backgroundColor: bg, borderWidth: 2, borderColor: bd, paddingHorizontal: size === 's' ? 10 : 16, paddingVertical: 6, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 }, style]}>
       {busy ? <ActivityIndicator color={fg} /> : icon}
-      <Text maxFontSizeMultiplier={1.2} numberOfLines={size === 's' && style ? 1 : 2} adjustsFontSizeToFit={size !== 'm'} style={{ flexShrink: 1, textAlign: 'center', color: fg, fontFamily: size === 'l' ? F.b : F.s, fontSize: size === 'l' ? 28 : 16, lineHeight: (size === 'l' ? 32 : 20) * (lang() === 'ar' ? 1.25 : 1) }}>{title}</Text>
+      <Text maxFontSizeMultiplier={1.2} numberOfLines={size === 's' && style ? 1 : 2} adjustsFontSizeToFit={size !== 'm'} style={{ flexShrink: 1, textAlign: 'center', color: fg, fontFamily: size === 'l' ? F.b : F.s, fontSize: size === 'l' ? 28 : 16, lineHeight: (size === 'l' ? 34 : 20) * (lang() === 'ar' ? 1.25 : 1) }}>{title}</Text>
     </Tap>
   );
 }
@@ -96,13 +96,13 @@ export function Stepper({ value, sub, onStep, label, big, on }: { value: string;
   const B = (d: 1 | -1) => (
     <Pressable accessibilityRole="button" accessibilityLabel={`${label} ${d > 0 ? '+' : '−'}`} onPress={() => { buzz(); fn.current(d); }} delayLongPress={350} onLongPress={() => { stop(); rep.current = setInterval(() => { buzz(); fn.current(d); }, 110); }} onPressOut={stop}
       style={({ pressed }) => ({ width: big ? 74 : 56, height: h, borderRadius: 18, backgroundColor: pressed ? C.line : on ? C.bg : C.soft, alignItems: 'center', justifyContent: 'center', transform: [{ scale: pressed ? 0.93 : 1 }] })}>
-      <Text allowFontScaling={false} style={{ fontFamily: F.b, fontSize: big ? 42 : 32, lineHeight: big ? 50 : 38, color: C.ink }}>{d > 0 ? '+' : '−'}</Text>
+      <Text allowFontScaling={false} style={{ fontFamily: F.b, fontSize: big ? 42 : 32, lineHeight: big ? 51 : 39, color: C.ink }}>{d > 0 ? '+' : '−'}</Text>
     </Pressable>
   );
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
       {B(-1)}
-      <View style={{ flex: 1, alignItems: 'center' }}><Text allowFontScaling={false} numberOfLines={1} adjustsFontSizeToFit style={{ writingDirection: 'ltr', fontFamily: F.b, fontSize: big ? 58 : 32, lineHeight: big ? 67 : 38, color: C.ink }}>{value}</Text><Tx v="s" mut numberOfLines={1} adjustsFontSizeToFit>{sub}</Tx></View>
+      <View style={{ flex: 1, alignItems: 'center' }}><Text allowFontScaling={false} numberOfLines={1} adjustsFontSizeToFit style={{ writingDirection: 'ltr', fontFamily: F.b, fontSize: big ? 58 : 32, lineHeight: big ? 70 : 39, color: C.ink }}>{value}</Text><Tx v="s" mut numberOfLines={1} adjustsFontSizeToFit>{sub}</Tx></View>
       {B(1)}
     </View>
   );

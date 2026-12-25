@@ -31,7 +31,7 @@ export default function Home() {
           <Row style={{ justifyContent: 'space-between', marginTop: 4 }}><Tx v="b" c={INK}>{t('weekOf', { n: dates.length, g: goal })}</Tx>{st > 0 ? <Row style={{ gap: 4 }}><I.Flame color={INK} size={18} /><Tx v="b" c={INK}>{t('weeksRow', { n: st })}</Tx></Row> : wk ? <Tx v="b" c={INK}>{t('planWeek', { a: wk.w, b: wk.of })}</Tx> : null}</Row>
           {wk?.light && <Tx v="s" c={INK}>{t('lightWeek')}</Tx>}{wk?.test && <Tx v="s" c={INK}>{t('testWeek')}</Tx>}
           <Animated.View key={live ? 'l' : day?.id} entering={FadeIn.duration(260)}>
-            <Tx v="h1" c={INK} numberOfLines={2} adjustsFontSizeToFit style={{ fontSize: 58, lineHeight: 64, marginTop: 12 }}>{live ? live.day ?? t('freeWorkout') : day?.name ?? t('noPlan')}</Tx>
+            <Tx v="h1" c={INK} numberOfLines={2} adjustsFontSizeToFit style={{ fontSize: 58, lineHeight: 70, marginTop: 12 }}>{live ? live.day ?? t('freeWorkout') : day?.name ?? t('noPlan')}</Tx>
             {(live || why || !day) && <Tx c={INK} style={{ marginTop: 6 }}>{live ? t('running') : day ? why : t('noPlanText')}</Tx>}
           </Animated.View>
           {!live && !!plan && plan.days.length > 1 && <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -18, marginTop: 16 }} contentContainerStyle={{ paddingHorizontal: 18, gap: 8 }}>{rank.map(x => { const d = plan.days[x.i]; return <Chip key={d.id} dark={INK} title={d.name} on={d.id === day?.id} onPress={() => setPick(d.id)} />; })}</ScrollView>}

@@ -52,7 +52,7 @@ export default function Live() {
           <Row style={{ gap: 0 }}><Dur from={l.start} /><IconBtn label={t('more')} icon={<I.More color={INK} size={26} />} onPress={() => setMore(true)} /></Row>
         </Row>
         <Animated.View key={it.id} entering={FadeIn.duration(220)} style={{ flex: 1 }}>
-          <Text maxFontSizeMultiplier={1.1} numberOfLines={2} adjustsFontSizeToFit style={{ fontFamily: F.b, fontSize: small ? 32 : 40, lineHeight: small ? 38 : 47, color: INK }}>{exName(e)}</Text>
+          <Text maxFontSizeMultiplier={1.1} numberOfLines={2} adjustsFontSizeToFit style={{ fontFamily: F.b, fontSize: small ? 32 : 40, lineHeight: small ? 39 : 48, color: INK }}>{exName(e)}</Text>
           {!!(it.why || it.note) && <Tx v="s" c={INK} numberOfLines={2}>{[it.why, it.note].filter(Boolean).join(' · ')}</Tx>}
           <ArtLive art={e.art} v={body ? (e.hold ? 0 : it.reps ?? 0) : it.kg ?? 0} bar={e.bar ?? 20} label={ltr(body ? repsText(it.reps) : kgText(e, it.kg))} />
           {e.hold && <HoldInfo item={it.ex} />}
@@ -105,13 +105,13 @@ function Ghost({ now, was, max, same }: { now: number; was: number | null; max: 
   const base = { position: 'absolute' as const, left: 0, right: 0, height: 8, borderRadius: 4, transformOrigin: '0% 50%' };
   return <View accessible accessibilityLabel={was ? `${t('lastTime')} ${was}` : t('lastNone')} style={{ height: 8, direction: 'ltr', marginHorizontal: 8 }}><View style={[base, { backgroundColor: C.soft }]} /><Animated.View style={[base, { backgroundColor: C.line }, G1]} /><Animated.View style={[base, { top: 2, height: 4, backgroundColor: same && was != null && now > was ? C.red : C.ink }, A1]} /></View>;
 }
-function HoldInfo({ item }: { item: string }) { const b = A.bestSet(item)?.sec; return <View style={{ position: 'absolute', left: 0, right: 0, top: '30%', alignItems: 'center' }}><Tx v="s" c={INK}>{t('bestTime')}</Tx><Text allowFontScaling={false} style={{ fontFamily: F.b, fontSize: 76, lineHeight: 90, color: INK }}>{secText(b)}</Text></View>; }
+function HoldInfo({ item }: { item: string }) { const b = A.bestSet(item)?.sec; return <View style={{ position: 'absolute', left: 0, right: 0, top: '30%', alignItems: 'center' }}><Tx v="s" c={INK}>{t('bestTime')}</Tx><Text allowFontScaling={false} style={{ fontFamily: F.b, fontSize: 76, lineHeight: 92, color: INK }}>{secText(b)}</Text></View>; }
 function Hold({ best, onSave, prep }: { best?: number; onSave: (s: number) => void; prep: number }) {
   const C = useC(), [t0, setT] = useState<number | null>(null); useTick(t0 != null, 100); const ms = t0 == null ? 0 : Date.now() - t0, pre = ms < 0;
   const beep = useRef(0); if (t0 != null) { const s = Math.floor(ms / 1000); if (s !== beep.current && (s <= 0 || s === best)) buzz(s === 0 || s === best ? 'big' : 'tap'); beep.current = s; }
   return (
     <View style={{ gap: 8 }}>
-      <View style={{ alignItems: 'center', paddingVertical: 6 }}><Text allowFontScaling={false} style={{ fontFamily: F.b, fontSize: 92, lineHeight: 108, color: !pre && best && ms / 1000 > best ? C.red : C.ink, fontVariant: ['tabular-nums'], writingDirection: 'ltr' }}>{t0 == null ? '0:00' : pre ? String(Math.ceil(-ms / 1000)) : clock(ms, true)}</Text><Tx v="s" mut>{t0 == null ? t('holdHint') : pre ? t('tPrep') : best && ms / 1000 > best ? t('newBest') : t('tWork')}</Tx></View>
+      <View style={{ alignItems: 'center', paddingVertical: 6 }}><Text allowFontScaling={false} style={{ fontFamily: F.b, fontSize: 92, lineHeight: 111, color: !pre && best && ms / 1000 > best ? C.red : C.ink, fontVariant: ['tabular-nums'], writingDirection: 'ltr' }}>{t0 == null ? '0:00' : pre ? String(Math.ceil(-ms / 1000)) : clock(ms, true)}</Text><Tx v="s" mut>{t0 == null ? t('holdHint') : pre ? t('tPrep') : best && ms / 1000 > best ? t('newBest') : t('tWork')}</Tx></View>
       <Btn kind="go" size="l" title={t0 == null ? t('start') : pre ? t('cancel') : t('stop')} onPress={() => { if (t0 == null) setT(Date.now() + prep * 1000); else { const s = Math.floor((Date.now() - t0) / 1000); setT(null); if (s > 0) onSave(s); } }} />
     </View>
   );
@@ -134,7 +134,7 @@ export function Rest({ onPeek, onSave, saved, plain, onDone }: { onPeek?: () => 
   const Face = ({ c }: { c: string }) => (
     <View style={{ height, alignItems: 'center', justifyContent: 'center', paddingTop: ins.top, paddingBottom: 230, paddingHorizontal: 20 }}>
       <Tx v="b" c={c} style={{ fontSize: 20, lineHeight: 26 }}>{label}</Tx>
-      <View style={{ flexDirection: 'row', direction: 'ltr', marginVertical: 10 }}>{[...time].map((x, i) => <Text key={i} allowFontScaling={false} style={{ fontFamily: F.b, fontSize: time.length > 5 ? 120 : 172, lineHeight: time.length > 5 ? 124 : 172, width: (x === ':' ? 0.26 : 0.47) * (time.length > 5 ? 120 : 172), textAlign: 'center', color: c }}>{x}</Text>)}</View>
+      <View style={{ flexDirection: 'row', direction: 'ltr', marginVertical: 10 }}>{[...time].map((x, i) => <Text key={i} allowFontScaling={false} style={{ fontFamily: F.b, fontSize: time.length > 5 ? 120 : time.length > 4 ? 144 : 172, lineHeight: time.length > 5 ? 124 : time.length > 4 ? 150 : 172, width: (x === ':' ? 0.26 : 0.47) * (time.length > 5 ? 120 : time.length > 4 ? 144 : 172), textAlign: 'center', color: c }}>{x}</Text>)}</View>
       <Tx v="p" c={c} center numberOfLines={2} style={{ fontSize: 19, lineHeight: 25 }}>{info[0]}</Tx>{!!info[1] && <Tx v="h2" c={c} center style={{ writingDirection: 'ltr' }}>{info[1]}</Tx>}
     </View>
   );
@@ -157,7 +157,7 @@ function Record({ r, onClose }: { r: NonNullable<A.SaveResult['record']>; onClos
   const { width } = useWindowDimensions(), kg = !r.ex.hold && r.ex.art !== 'body', same = kg && r.from === r.to, [ready, setReady] = useState(false);
   useEffect(() => { const a = setTimeout(() => setReady(true), 300), b = setTimeout(onClose, 1950); return () => { clearTimeout(a); clearTimeout(b); }; }, []);
   const load = kg ? plates(r.ex.art === 'bar' ? Math.max(0, (r.to - (r.ex.bar ?? 20)) / 2) : r.to) : [[0, '#ffd21f', 80] as [number, string, number]], f = (n: number) => (r.ex.hold ? secText(n) : kg ? kgText(r.ex, n) : n + '×');
-  const st = { fontFamily: F.b, fontSize: 96, lineHeight: 114, color: '#fff', textAlign: 'center' as const, writingDirection: 'ltr' as const };
+  const st = { fontFamily: F.b, fontSize: 96, lineHeight: 116, color: '#fff', textAlign: 'center' as const, writingDirection: 'ltr' as const };
   return (
     <Animated.View entering={FadeIn.duration(90)} exiting={FadeOut.duration(160)} style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: '#cf1b2b' }}>
       <Tap label={t('close')} scale={1} onPress={() => ready && onClose()} style={{ height: '100%', alignItems: 'center', justifyContent: 'center', padding: 20 }}>
