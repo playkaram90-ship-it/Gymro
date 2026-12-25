@@ -79,7 +79,7 @@ export function DuelTab() {
         {!c.session ? <Login /> : !c.crews.length ? <Empty title={t('noCrew')} text={t('duelNeeds')}><Btn kind="ink" title="Crew" onPress={() => nav.tab('crew')} /></Empty> : <Btn kind="go" size="l" title={t('newDuel')} onPress={() => nav.push('newduel', { crew: c.crews[0].id })} />}
       </View>
       {ask1.length > 0 && <Sec title={t('challenged')}>{ask1.map(d => <DuelCard key={d.id} d={d} />)}</Sec>}
-      {open.length > 0 && <Sec title={t('running')}>{open.map(d => <DuelCard key={d.id} d={d} />)}</Sec>}
+      {open.length > 0 && <Sec title={t('duelsRun')}>{open.map(d => <DuelCard key={d.id} d={d} />)}</Sec>}
       {old.length > 0 && <Sec title={t('results')}>{old.map(d => <DuelCard key={d.id} d={d} />)}</Sec>}
       <Sec title={t('howDuel')}>{(Object.keys(KIND) as K.Duel['kind'][]).map(k => <View key={k} style={{ borderBottomWidth: 1, borderColor: C.line, paddingBottom: 12 }}><Tx v="b">{t(KIND[k][0])}</Tx><Tx mut>{t(KIND[k][1])}</Tx></View>)}</Sec>
     </ScrollView>

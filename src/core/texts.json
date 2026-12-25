@@ -405,7 +405,7 @@
 "password":["Passwort","Password","Şifre","كلمة المرور","Mot de passe","Contraseña"],
 "pwHint":["Mindestens 8 Zeichen.","At least 8 characters.","En az 8 karakter.","8 أحرف على الأقل.","Au moins 8 caractères.","Mínimo 8 caracteres."],
 "forgot":["Passwort vergessen","Forgot password","Şifremi unuttum","نسيت كلمة المرور","Mot de passe oublié","Olvidé la contraseña"],
-"mailSent":["E-Mail ist unterwegs","Email is on its way","E-posta yolda","الرسالة في الطريق","E-mail envoyé","Correo enviado"],
+"mailSent":["E-Mail ist unterwegs. Der Link meldet dich an, dann änderst du das Passwort in den Einstellungen.","Email sent. The link signs you in, then change your password in settings.","E-posta gönderildi. Bağlantı girişini yapar, sonra ayarlardan şifreni değiştir.","أُرسلت الرسالة. يسجل الرابط دخولك ثم غيّر كلمة المرور من الإعدادات.","E-mail envoyé. Le lien te connecte, puis change le mot de passe dans les réglages.","Correo enviado. El enlace te conecta; luego cambia la contraseña en ajustes."],
 "crewText":["Deine Leute, ihre Trainings und Rekorde.","Your people, their workouts and records.","Arkadaşların, antrenmanları ve rekorları.","رفاقك وتمارينهم وأرقامهم.","Tes potes, leurs séances et records.","Tu gente, sus entrenos y récords."],
 "noCrew":["Noch keine Crew","No crew yet","Henüz ekip yok","لا فريق بعد","Pas encore d'équipe","Aún sin equipo"],
 "noCrewText":["Mach eine auf und schick den Code an deine Freunde.","Create one and send the code to your friends.","Bir ekip kur ve kodu arkadaşlarına gönder.","أنشئ فريقًا وأرسل الرمز لأصدقائك.","Crée-en une et envoie le code à tes amis.","Crea uno y envía el código a tus amigos."],
@@ -567,5 +567,7 @@
 "daysLeft1":["Noch {n} Tag","{n} day left","{n} gün kaldı","باقٍ يوم واحد","Encore {n} jour","Queda {n} día"],
 "duelsOn1":["{n} offenes Duell","{n} open duel","{n} açık düello","تحدٍّ واحد مفتوح","{n} duel en cours","{n} duelo abierto"],
 "nExercises1":["{n} Übung","{n} exercise","{n} hareket","تمرين واحد","{n} exercice","{n} ejercicio"],
-"nPoints1":["{n} Punkt","{n} point","{n} puan","نقطة واحدة","{n} point","{n} punto"]
+"nPoints1":["{n} Punkt","{n} point","{n} puan","نقطة واحدة","{n} point","{n} punto"],
+"duelsRun":["Laufende Duelle","Running duels","Süren düellolar","التحديات الجارية","Duels en cours","Duelos en curso"],
+"changePw":["Passwort ändern","Change password","Şifreyi değiştir","تغيير كلمة المرور","Changer le mot de passe","Cambiar contraseña"]
 }

@@ -55,8 +55,9 @@ export async function google() {
 /** Rückweg aus dem Browser. Auch falls Android die App dazwischen neu gestartet hat. */
 export async function finishLogin(url: string) { const code = Linking.parse(url).queryParams?.code; if (!sb || typeof code !== 'string') return; const { error } = await sb.auth.exchangeCodeForSession(code); if (error && !(await sb.auth.getSession()).data.session) fail(error); }
 export async function mail(email: string, password: string, isNew: boolean) { if (!sb) return; const r = isNew ? await sb.auth.signUp({ email: email.trim(), password, options: { emailRedirectTo: 'gymro://login' } }) : await sb.auth.signInWithPassword({ email: email.trim(), password }); if (r.error) fail(r.error); if (isNew && !r.data.session) throw new Oops(t('confirmMail')); }
-export async function resetPassword(email: string) { if (!sb) return; const { error } = await sb.auth.resetPasswordForEmail(email.trim()); if (error) fail(error); }
-export async function logout() { try { await N?.stopTimer; await sb?.rpc('set_live'); } catch {} await sb?.auth.signOut({ scope: 'local' }); setKv('rev', null); }
+export async function resetPassword(email: string) { if (!sb) return; const { error } = await sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: 'gymro://login' }); if (error) fail(error); }
+export async function newPassword(password: string) { if (!sb) return; const { error } = await sb.auth.updateUser({ password }); if (error) fail(error); }
+export async function logout() { try { if (sb && me()) await sb.from('live_status').delete().eq('user_id', me()!); } catch {} await sb?.auth.signOut({ scope: 'local' }); setKv('rev', null); }
 export async function deleteAccount() { if (!sb) return; must(await sb.rpc('delete_me')); await sb.auth.signOut({ scope: 'local' }); setKv('rev', null); setKv('uid', null); }
 
 async function firstSync() {

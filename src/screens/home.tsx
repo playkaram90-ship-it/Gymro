@@ -12,12 +12,13 @@ import * as I from '../ui/icons';
 import { Btn, Chip, IconBtn, In, Row, Tap, Tx } from '../ui/kit';
 import { nav } from '../ui/nav';
 import { INK, useC } from '../ui/theme';
-import { cloudDuels } from '../cloud';
+import { cloudDuels, useCloud } from '../cloud';
 
 export const Pic = ({ e, v, size = 46 }: { e: Exercise; v: number | null; size?: number }) => { const C = useC(); return <View style={{ backgroundColor: C.hero, borderRadius: 14, padding: 5, width: size * 1.54 + 10, alignItems: 'center' }}><ArtStill art={e.art} v={e.art === 'body' ? Math.min(v ?? 5, 10) : v ?? 0} bar={e.bar} height={size} /></View>; };
 export default function Home() {
   useStore(); const C = useC(), ins = useSafeAreaInsets(), plan = activePlan(), rank = A.ranked(), [pick, setPick] = useState<string | null>(null), live = getLive();
   const dates = weekDates(), goal = cfg().goal, wk = A.planWeek(), best = rank[0], day = plan?.days.find(d => d.id === pick) ?? plan?.days[best?.i ?? 0], r = rank.find(x => plan?.days[x.i]?.id === day?.id), st = streak(trainings().map(w => w.date), goal, all('pause'), today()), off = all('pause').find(p => p.from <= today() && p.to >= today());
+  useCloud();
   const go = () => { if (!live) A.startWorkout(day); nav.push('live'); }, items = day ? A.dayItems(day) : [], duels = cloudDuels();
   const why = off ? t('pauseNow', { d: ago(0) }) : !r ? '' : r.offer ? t('offer') : r.since == null ? t('firstTime') : r.i === best?.i ? t('longest', { d: ago(r.since) }) : t('wasOn', { d: ago(r.since) });
   return (
